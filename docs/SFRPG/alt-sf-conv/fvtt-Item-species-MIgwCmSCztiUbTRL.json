@@ -1,0 +1,133 @@
+{
+  "name": "Species",
+  "type": "race",
+  "img": "icons/svg/item-bag.svg",
+  "system": {
+    "attributes": {
+      "source": "",
+      "pubnsource": "",
+      "availability": "com"
+    },
+    "templates": [
+      "base",
+      "class"
+    ],
+    "usage": "",
+    "roll": "",
+    "description": {
+      "chat": "",
+      "gmnotes": "",
+      "short": "",
+      "value": "",
+      "unidentified": ""
+    },
+    "type": "humanoid",
+    "modifiers": [],
+    "hp": {
+      "value": 1,
+      "min": 1
+    },
+    "abilityMods": {
+      "parts": []
+    },
+    "broadSkills": {
+      "acrob": false,
+      "admin": false,
+      "animaha": false,
+      "armorop": false,
+      "athle": false,
+      "aware": false,
+      "busin": false,
+      "compusc": false,
+      "creat": false,
+      "cultu": false,
+      "decep": false,
+      "demol": false,
+      "enter": false,
+      "heavywe": false,
+      "interact": false,
+      "inves": false,
+      "knowl": false,
+      "law": false,
+      "leade": false,
+      "lifesc": false,
+      "manip": false,
+      "medicsc": false,
+      "meleewe": false,
+      "moderra": false,
+      "movem": false,
+      "navig": false,
+      "physisc": false,
+      "primira": false,
+      "resol": false,
+      "secur": false,
+      "stami": false,
+      "steal": false,
+      "streesm": false,
+      "survi": false,
+      "systeop": false,
+      "tacti": false,
+      "teach": false,
+      "technsc": false,
+      "unarmat": false,
+      "vehicop": false
+    },
+    "size": "Medium",
+    "subtype": "",
+    "abilities": {
+      "str": {
+        "min": 4,
+        "max": 14,
+        "formula": ""
+      },
+      "dex": {
+        "min": 4,
+        "max": 14,
+        "formula": ""
+      },
+      "con": {
+        "min": 4,
+        "max": 14,
+        "formula": ""
+      },
+      "int": {
+        "min": 4,
+        "max": 14,
+        "formula": ""
+      },
+      "wil": {
+        "min": 4,
+        "max": 14,
+        "formula": ""
+      },
+      "per": {
+        "min": 4,
+        "max": 14,
+        "formula": ""
+      }
+    }
+  },
+  "effects": [],
+  "folder": null,
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.363",
+    "systemId": "Alternityd100",
+    "systemVersion": "0.648",
+    "createdTime": 1781934204787,
+    "modifiedTime": 1781934204787,
+    "lastModifiedBy": "NYa3Jyp42ftwPd1O",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": {
+      "worldId": "echoes-of-volturnus",
+      "uuid": "Item.MIgwCmSCztiUbTRL",
+      "coreVersion": "14.363",
+      "systemId": "Alternityd100",
+      "systemVersion": "0.648"
+    }
+  },
+  "ownership": {
+    "default": 0
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "name": "Species",
+  "type": "race",
+  "img": "systems/sfrpg/icons/default/dna2.svg",
+  "system": {
+    "slug": "",
+    "modifiers": [],
+    "source": "",
+    "description": {
+      "value": "",
+      "chat": "",
+      "short": "",
+      "unidentified": "",
+      "gmNotes": ""
+    },
+    "abilityMods": {
+      "parts": []
+    },
+    "hp": {
+      "value": 1
+    },
+    "size": "medium",
+    "subtype": "",
+    "type": "Humanoid"
+  },
+  "effects": [],
+  "folder": null,
+  "flags": {
+    "sf-alternity": {
+      "overlay": {
+        "enabled": true,
+        "version": 1
+      },
+      "skillPointCost": {
+        "enabled": false,
+        "category": "race",
+        "base": 0,
+        "multiplier": 1,
+        "isFlaw": false
+      },
+      "archetypes": {
+        "fxPowerFactor": 1,
+        "psionicPowerFactor": 1,
+        "fxTalentSkillPointCost": 0,
+        "psionicTalentSkillPointCost": 0
+      },
+      "species": {
+        "maxSkillPointsAdjustment": 0
+      },
+      "spells": {
+        "type": {
+          "fx": false,
+          "psionic": false
+        }
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.363",
+    "systemId": "sfrpg",
+    "systemVersion": "14.0.1",
+    "createdTime": 1781933355379,
+    "modifiedTime": 1781933355400,
+    "lastModifiedBy": "WvOk8EzgQVPbHTCl",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": {
+      "worldId": "sfalternity-test-01",
+      "uuid": "Item.3jGHfhTiYYEkrQXZ",
+      "coreVersion": "14.363",
+      "systemId": "sfrpg",
+      "systemVersion": "14.0.1"
+    }
+  },
+  "ownership": {
+    "default": 0
+  }
+}

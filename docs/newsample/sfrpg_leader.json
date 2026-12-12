@@ -1,0 +1,5012 @@
+{
+  "name": "Pirate Leader",
+  "type": "npc2",
+  "img": "modules/alt_core/images/Tokens/marines/M03.png",
+  "folder": null,
+  "system": {
+    "abilities": {
+      "str": {
+        "base": 5
+      },
+      "dex": {
+        "base": 7
+      },
+      "con": {
+        "base": 5
+      },
+      "int": {
+        "base": 1
+      },
+      "wis": {
+        "base": 3
+      },
+      "cha": {
+        "base": 5
+      }
+    },
+    "attributes": {
+      "hp": {
+        "max": 40,
+        "value": 40,
+        "temp": null
+      },
+      "speed": {
+        "land": {
+          "base": 65
+        },
+        "flying": {
+          "base": 130,
+          "baseManeuverability": 0
+        },
+        "swimming": {
+          "base": 15
+        },
+        "burrowing": {
+          "base": 10
+        },
+        "climbing": {
+          "base": 15
+        },
+        "special": "",
+        "mainMovement": "land"
+      },
+      "arms": 2,
+      "init": {
+        "value": 0
+      },
+      "reach": "",
+      "space": "",
+      "abilityDC": {
+        "base": null
+      },
+      "baseSpellDC": {
+        "base": null
+      },
+      "eac": {
+        "base": 0
+      },
+      "kac": {
+        "base": 0
+      },
+      "rp": {
+        "max": 0,
+        "value": 0
+      },
+      "fort": {
+        "base": 0
+      },
+      "reflex": {
+        "base": 0
+      },
+      "will": {
+        "base": 0
+      }
+    },
+    "details": {
+      "biography": {
+        "gmNotes": "Imported weapon skills:\n- Heavy Weapons\n- Direct Fire\n- Indirect Fire\n- Melee Weapons\n- Blade rank 1\n- Bludgeon rank 1\n- Powered weapon rank 1\n- Unarmed Attack\n- Brawl\n- Power Martial Arts\n- Modern Ranged Weapons\n- Pistol rank 2\n- Rifle\n- SMG rank 1\n- Primitive Ranged Weapons\n- Bow\n- Crossbow\n- Flintlock\n- Sling\n- Area Effect",
+        "genderPronouns": "male",
+        "age": "",
+        "dateOfBirth": "",
+        "deity": "",
+        "fullBodyImage": "systems/sfrpg/images/mystery-body.webp",
+        "height": "",
+        "homeWorld": "",
+        "otherVisuals": "",
+        "public": "",
+        "value": "",
+        "weight": ""
+      },
+      "alignment": "",
+      "combatRole": "",
+      "cr": 1,
+      "environment": "",
+      "organization": "",
+      "organizationSize": {
+        "max": null,
+        "min": null
+      },
+      "raceAndGrafts": "",
+      "source": "",
+      "subtype": "",
+      "type": ""
+    },
+    "slug": "",
+    "modifiers": [],
+    "currency": {
+      "credit": 0,
+      "upb": 0
+    },
+    "skills": {
+      "acr": {
+        "ability": "dex",
+        "hasArmorCheckPenalty": true,
+        "isTrainedOnly": false,
+        "ranks": 8,
+        "enabled": true,
+        "misc": 0,
+        "notes": "",
+        "subname": "",
+        "value": 0
+      },
+      "ath": {
+        "ability": "str",
+        "hasArmorCheckPenalty": true,
+        "isTrainedOnly": false,
+        "ranks": 7,
+        "enabled": true,
+        "misc": 0,
+        "notes": "",
+        "subname": "",
+        "value": 0
+      },
+      "blu": {
+        "ability": "cha",
+        "hasArmorCheckPenalty": false,
+        "isTrainedOnly": false,
+        "ranks": 6,
+        "enabled": true,
+        "misc": 0,
+        "notes": "",
+        "subname": "",
+        "value": 0
+      },
+      "com": {
+        "ability": "int",
+        "hasArmorCheckPenalty": false,
+        "isTrainedOnly": false,
+        "ranks": 2,
+        "enabled": true,
+        "misc": 0,
+        "notes": "",
+        "subname": "",
+        "value": 0
+      },
+      "cul": {
+        "ability": "int",
+        "hasArmorCheckPenalty": false,
+        "isTrainedOnly": true,
+        "ranks": 2,
+        "enabled": true,
+        "misc": 0,
+        "notes": "",
+        "subname": "",
+        "value": 0
+      },
+      "dip": {
+        "ability": "cha",
+        "hasArmorCheckPenalty": false,
+        "isTrainedOnly": false,
+        "ranks": 6,
+        "enabled": true,
+        "misc": 0,
+        "notes": "",
+        "subname": "",
+        "value": 0
+      },
+      "dis": {
+        "ability": "cha",
+        "hasArmorCheckPenalty": false,
+        "isTrainedOnly": false,
+        "ranks": 0,
+        "enabled": false,
+        "misc": 0,
+        "notes": "",
+        "subname": "",
+        "value": 0
+      },
+      "eng": {
+        "ability": "int",
+        "hasArmorCheckPenalty": false,
+        "isTrainedOnly": true,
+        "ranks": 2,
+        "enabled": true,
+        "misc": 0,
+        "notes": "",
+        "subname": "",
+        "value": 0
+      },
+      "int": {
+        "ability": "cha",
+        "hasArmorCheckPenalty": false,
+        "isTrainedOnly": false,
+        "ranks": 0,
+        "enabled": false,
+        "misc": 0,
+        "notes": "",
+        "subname": "",
+        "value": 0
+      },
+      "lsc": {
+        "ability": "int",
+        "hasArmorCheckPenalty": false,
+        "isTrainedOnly": true,
+        "ranks": 2,
+        "enabled": true,
+        "misc": 0,
+        "notes": "",
+        "subname": "",
+        "value": 0
+      },
+      "med": {
+        "ability": "int",
+        "hasArmorCheckPenalty": false,
+        "isTrainedOnly": true,
+        "ranks": 2,
+        "enabled": true,
+        "misc": 0,
+        "notes": "",
+        "subname": "",
+        "value": 0
+      },
+      "mys": {
+        "ability": "wis",
+        "hasArmorCheckPenalty": false,
+        "isTrainedOnly": true,
+        "ranks": 0,
+        "enabled": false,
+        "misc": 0,
+        "notes": "",
+        "subname": "",
+        "value": 0
+      },
+      "per": {
+        "ability": "wis",
+        "hasArmorCheckPenalty": false,
+        "isTrainedOnly": false,
+        "ranks": 4,
+        "enabled": true,
+        "misc": 0,
+        "notes": "",
+        "subname": "",
+        "value": 0
+      },
+      "phs": {
+        "ability": "int",
+        "hasArmorCheckPenalty": false,
+        "isTrainedOnly": true,
+        "ranks": 2,
+        "enabled": true,
+        "misc": 0,
+        "notes": "",
+        "subname": "",
+        "value": 0
+      },
+      "pil": {
+        "ability": "dex",
+        "hasArmorCheckPenalty": false,
+        "isTrainedOnly": false,
+        "ranks": 8,
+        "enabled": true,
+        "misc": 0,
+        "notes": "",
+        "subname": "",
+        "value": 0
+      },
+      "pro": {
+        "ability": "int",
+        "hasArmorCheckPenalty": false,
+        "isTrainedOnly": true,
+        "ranks": 0,
+        "enabled": false,
+        "misc": 0,
+        "notes": "",
+        "subname": "",
+        "value": 0
+      },
+      "sen": {
+        "ability": "wis",
+        "hasArmorCheckPenalty": false,
+        "isTrainedOnly": false,
+        "ranks": 0,
+        "enabled": false,
+        "misc": 0,
+        "notes": "",
+        "subname": "",
+        "value": 0
+      },
+      "sle": {
+        "ability": "dex",
+        "hasArmorCheckPenalty": true,
+        "isTrainedOnly": true,
+        "ranks": 0,
+        "enabled": false,
+        "misc": 0,
+        "notes": "",
+        "subname": "",
+        "value": 0
+      },
+      "ste": {
+        "ability": "dex",
+        "hasArmorCheckPenalty": true,
+        "isTrainedOnly": false,
+        "ranks": 8,
+        "enabled": true,
+        "misc": 0,
+        "notes": "",
+        "subname": "",
+        "value": 0
+      },
+      "sur": {
+        "ability": "wis",
+        "hasArmorCheckPenalty": false,
+        "isTrainedOnly": false,
+        "ranks": 4,
+        "enabled": true,
+        "misc": 0,
+        "notes": "",
+        "subname": "",
+        "value": 0
+      },
+      "pro960": {
+        "ranks": 2,
+        "ability": "int",
+        "enabled": true,
+        "hasArmorCheckPenalty": false,
+        "isTrainedOnly": false,
+        "misc": 0,
+        "notes": "",
+        "value": 0,
+        "subname": "Tactics"
+      },
+      "pro970": {
+        "ranks": 6,
+        "ability": "str",
+        "enabled": true,
+        "hasArmorCheckPenalty": false,
+        "isTrainedOnly": false,
+        "misc": 0,
+        "notes": "",
+        "value": 0,
+        "subname": "Basic Melee"
+      },
+      "pro971": {
+        "ranks": 6,
+        "ability": "str",
+        "enabled": true,
+        "hasArmorCheckPenalty": false,
+        "isTrainedOnly": false,
+        "misc": 0,
+        "notes": "",
+        "value": 0,
+        "subname": "Advanced Melee"
+      },
+      "pro972": {
+        "ranks": 9,
+        "ability": "dex",
+        "enabled": true,
+        "hasArmorCheckPenalty": false,
+        "isTrainedOnly": false,
+        "misc": 0,
+        "notes": "",
+        "value": 0,
+        "subname": "Small Arms"
+      },
+      "pro973": {
+        "ranks": 0,
+        "ability": "dex",
+        "enabled": true,
+        "hasArmorCheckPenalty": false,
+        "isTrainedOnly": false,
+        "misc": 0,
+        "notes": "",
+        "value": 0,
+        "subname": "Long Arms"
+      },
+      "pro974": {
+        "ranks": 6,
+        "ability": "str",
+        "enabled": true,
+        "hasArmorCheckPenalty": false,
+        "isTrainedOnly": false,
+        "misc": 0,
+        "notes": "",
+        "value": 0,
+        "subname": "Heavy Weapons"
+      },
+      "pro975": {
+        "ranks": 0,
+        "ability": "dex",
+        "enabled": true,
+        "hasArmorCheckPenalty": false,
+        "isTrainedOnly": false,
+        "misc": 0,
+        "notes": "",
+        "value": 0,
+        "subname": "Sniper Weapons"
+      },
+      "pro977": {
+        "ranks": 8,
+        "ability": "dex",
+        "enabled": true,
+        "hasArmorCheckPenalty": false,
+        "isTrainedOnly": false,
+        "misc": 0,
+        "notes": "",
+        "value": 0,
+        "subname": "Ranged Weapons"
+      },
+      "pro978": {
+        "ranks": 0,
+        "ability": "dex",
+        "enabled": true,
+        "hasArmorCheckPenalty": false,
+        "isTrainedOnly": false,
+        "misc": 0,
+        "notes": "",
+        "value": 0,
+        "subname": "Spell Weapons"
+      },
+      "pro990": {
+        "ranks": 7,
+        "ability": "con",
+        "enabled": true,
+        "hasArmorCheckPenalty": false,
+        "isTrainedOnly": false,
+        "misc": 0,
+        "notes": "",
+        "value": 0,
+        "subname": "Stamina"
+      },
+      "pro991": {
+        "ranks": 4,
+        "ability": "wis",
+        "enabled": true,
+        "hasArmorCheckPenalty": false,
+        "isTrainedOnly": false,
+        "misc": 0,
+        "notes": "",
+        "value": 0,
+        "subname": "Resolve"
+      }
+    },
+    "traits": {
+      "ci": {
+        "custom": "",
+        "value": []
+      },
+      "di": {
+        "custom": "",
+        "value": []
+      },
+      "dv": {
+        "custom": "",
+        "value": []
+      },
+      "languages": {
+        "custom": "",
+        "value": []
+      },
+      "senses": "",
+      "size": "medium",
+      "sr": 0
+    },
+    "conditions": {
+      "asleep": false,
+      "bleeding": false,
+      "blinded": false,
+      "broken": false,
+      "burning": false,
+      "confused": false,
+      "cowering": false,
+      "dazed": false,
+      "dazzled": false,
+      "dead": false,
+      "deafened": false,
+      "dying": false,
+      "encumbered": false,
+      "entangled": false,
+      "exhausted": false,
+      "fascinated": false,
+      "fatigued": false,
+      "flat-footed": false,
+      "frightened": false,
+      "grappled": false,
+      "helpless": false,
+      "invisible": false,
+      "nauseated": false,
+      "off-kilter": false,
+      "off-target": false,
+      "overburdened": false,
+      "panicked": false,
+      "paralyzed": false,
+      "pinned": false,
+      "prone": false,
+      "shaken": false,
+      "sickened": false,
+      "stable": false,
+      "staggered": false,
+      "stunned": false,
+      "unconscious": false
+    },
+    "spells": {
+      "spell0": {
+        "value": 0,
+        "max": 0
+      },
+      "spell1": {
+        "value": 0,
+        "max": 0
+      },
+      "spell2": {
+        "value": 0,
+        "max": 0
+      },
+      "spell3": {
+        "value": 0,
+        "max": 0
+      },
+      "spell4": {
+        "value": 0,
+        "max": 0
+      },
+      "spell5": {
+        "value": 0,
+        "max": 0
+      },
+      "spell6": {
+        "value": 0,
+        "max": 0
+      }
+    }
+  },
+  "flags": {
+    "alternityd100-importer": {
+      "sourceFormat": "foundry-json",
+      "importedAt": "2026-12-06T04:23:46.006Z",
+      "sourceSystemId": "Alternityd100",
+      "sourceActorType": "character",
+      "targetActorType": "npc2",
+      "warnings": [
+        "Imported Alternity character as SFRPG npc2 by user option.",
+        "Matched equipment Battle Vest to SFRPG compendium entry.",
+        "Matched weapon Pistol, stutter to SFRPG compendium entry.",
+        "Matched weapon Pistol, 9mm to SFRPG compendium entry.",
+        "Matched race Human to SFRPG compendium entry.",
+        "Matched weapon Grenade to SFRPG compendium entry.",
+        "Matched weapon Combat Knife to SFRPG compendium entry."
+      ]
+    },
+    "sf-alternity": {
+      "skills": {
+        "acr": {
+          "ranks": 8,
+          "ability": "dex",
+          "enabled": true,
+          "hasArmorCheckPenalty": true,
+          "isTrainedOnly": false,
+          "misc": 0,
+          "notes": "",
+          "subname": "",
+          "value": 0,
+          "mod": 8,
+          "tooltip": [
+            "Skill Ranks: NaN"
+          ],
+          "rolledMods": [
+            {
+              "mod": "-1",
+              "bonus": {
+                "_id": "sf-alternity-unskilled-acr",
+                "name": "Unskilled",
+                "modifier": "-1",
+                "type": "untyped",
+                "modifierType": "formula",
+                "effectType": "skill",
+                "valueAffected": "acr",
+                "enabled": true,
+                "source": "",
+                "notes": "",
+                "subtab": "misc",
+                "condition": "",
+                "max": 0,
+                "customValue": ""
+              }
+            }
+          ],
+          "abilityLabel": "Dex",
+          "icon": "<i class=\"far fa-circle\"></i>",
+          "label": "Acrobatics",
+          "hover": ""
+        },
+        "ath": {
+          "ranks": 7,
+          "ability": "str",
+          "enabled": true,
+          "hasArmorCheckPenalty": true,
+          "isTrainedOnly": false,
+          "misc": 0,
+          "notes": "",
+          "subname": "",
+          "value": 0,
+          "mod": 7,
+          "tooltip": [
+            "Skill Ranks: NaN"
+          ],
+          "rolledMods": [
+            {
+              "mod": "-1",
+              "bonus": {
+                "_id": "sf-alternity-unskilled-ath",
+                "name": "Unskilled",
+                "modifier": "-1",
+                "type": "untyped",
+                "modifierType": "formula",
+                "effectType": "skill",
+                "valueAffected": "ath",
+                "enabled": true,
+                "source": "",
+                "notes": "",
+                "subtab": "misc",
+                "condition": "",
+                "max": 0,
+                "customValue": ""
+              }
+            }
+          ],
+          "abilityLabel": "Str",
+          "icon": "<i class=\"far fa-circle\"></i>",
+          "label": "Athletics",
+          "hover": ""
+        },
+        "blu": {
+          "ranks": 6,
+          "ability": "cha",
+          "enabled": true,
+          "hasArmorCheckPenalty": false,
+          "isTrainedOnly": false,
+          "misc": 0,
+          "notes": "",
+          "subname": "",
+          "value": 0,
+          "mod": 6,
+          "tooltip": [
+            "Skill Ranks: NaN"
+          ],
+          "rolledMods": [
+            {
+              "mod": "-1",
+              "bonus": {
+                "_id": "sf-alternity-unskilled-blu",
+                "name": "Unskilled",
+                "modifier": "-1",
+                "type": "untyped",
+                "modifierType": "formula",
+                "effectType": "skill",
+                "valueAffected": "blu",
+                "enabled": true,
+                "source": "",
+                "notes": "",
+                "subtab": "misc",
+                "condition": "",
+                "max": 0,
+                "customValue": ""
+              }
+            }
+          ],
+          "abilityLabel": "Cha",
+          "icon": "<i class=\"far fa-circle\"></i>",
+          "label": "Bluff",
+          "hover": ""
+        },
+        "com": {
+          "ranks": 2,
+          "ability": "int",
+          "enabled": true,
+          "hasArmorCheckPenalty": false,
+          "isTrainedOnly": false,
+          "misc": 0,
+          "notes": "",
+          "subname": "",
+          "value": 0,
+          "mod": 2,
+          "tooltip": [
+            "Skill Ranks: NaN"
+          ],
+          "rolledMods": [
+            {
+              "mod": "-1",
+              "bonus": {
+                "_id": "sf-alternity-unskilled-com",
+                "name": "Unskilled",
+                "modifier": "-1",
+                "type": "untyped",
+                "modifierType": "formula",
+                "effectType": "skill",
+                "valueAffected": "com",
+                "enabled": true,
+                "source": "",
+                "notes": "",
+                "subtab": "misc",
+                "condition": "",
+                "max": 0,
+                "customValue": ""
+              }
+            }
+          ],
+          "abilityLabel": "Int",
+          "icon": "<i class=\"far fa-circle\"></i>",
+          "label": "Computers",
+          "hover": ""
+        },
+        "cul": {
+          "ranks": 2,
+          "ability": "int",
+          "enabled": true,
+          "hasArmorCheckPenalty": false,
+          "isTrainedOnly": true,
+          "misc": 0,
+          "notes": "",
+          "subname": "",
+          "value": 0,
+          "mod": 2,
+          "tooltip": [
+            "Skill Ranks: NaN"
+          ],
+          "rolledMods": [
+            {
+              "mod": "-1",
+              "bonus": {
+                "_id": "sf-alternity-unskilled-cul",
+                "name": "Unskilled",
+                "modifier": "-1",
+                "type": "untyped",
+                "modifierType": "formula",
+                "effectType": "skill",
+                "valueAffected": "cul",
+                "enabled": true,
+                "source": "",
+                "notes": "",
+                "subtab": "misc",
+                "condition": "",
+                "max": 0,
+                "customValue": ""
+              }
+            }
+          ],
+          "abilityLabel": "Int",
+          "icon": "<i class=\"far fa-circle\"></i>",
+          "label": "Culture",
+          "hover": ""
+        },
+        "dip": {
+          "ranks": 6,
+          "ability": "cha",
+          "enabled": true,
+          "hasArmorCheckPenalty": false,
+          "isTrainedOnly": false,
+          "misc": 0,
+          "notes": "",
+          "subname": "",
+          "value": 0,
+          "mod": 6,
+          "tooltip": [
+            "Skill Ranks: NaN"
+          ],
+          "rolledMods": [
+            {
+              "mod": "-1",
+              "bonus": {
+                "_id": "sf-alternity-unskilled-dip",
+                "name": "Unskilled",
+                "modifier": "-1",
+                "type": "untyped",
+                "modifierType": "formula",
+                "effectType": "skill",
+                "valueAffected": "dip",
+                "enabled": true,
+                "source": "",
+                "notes": "",
+                "subtab": "misc",
+                "condition": "",
+                "max": 0,
+                "customValue": ""
+              }
+            }
+          ],
+          "abilityLabel": "Cha",
+          "icon": "<i class=\"far fa-circle\"></i>",
+          "label": "Diplomacy",
+          "hover": ""
+        },
+        "dis": {
+          "ranks": 0,
+          "ability": "cha",
+          "enabled": false,
+          "hasArmorCheckPenalty": false,
+          "isTrainedOnly": false,
+          "misc": 0,
+          "notes": "",
+          "subname": "",
+          "value": 0,
+          "mod": 0,
+          "tooltip": [
+            "Skill Ranks: NaN"
+          ],
+          "rolledMods": [
+            {
+              "mod": "-1",
+              "bonus": {
+                "_id": "sf-alternity-unskilled-dis",
+                "name": "Unskilled",
+                "modifier": "-1",
+                "type": "untyped",
+                "modifierType": "formula",
+                "effectType": "skill",
+                "valueAffected": "dis",
+                "enabled": true,
+                "source": "",
+                "notes": "",
+                "subtab": "misc",
+                "condition": "",
+                "max": 0,
+                "customValue": ""
+              }
+            }
+          ],
+          "abilityLabel": "Cha",
+          "icon": "<i class=\"far fa-circle\"></i>",
+          "label": "Disguise",
+          "hover": ""
+        },
+        "eng": {
+          "ranks": 2,
+          "ability": "int",
+          "enabled": true,
+          "hasArmorCheckPenalty": false,
+          "isTrainedOnly": true,
+          "misc": 0,
+          "notes": "",
+          "subname": "",
+          "value": 0,
+          "mod": 2,
+          "tooltip": [
+            "Skill Ranks: NaN"
+          ],
+          "rolledMods": [
+            {
+              "mod": "-1",
+              "bonus": {
+                "_id": "sf-alternity-unskilled-eng",
+                "name": "Unskilled",
+                "modifier": "-1",
+                "type": "untyped",
+                "modifierType": "formula",
+                "effectType": "skill",
+                "valueAffected": "eng",
+                "enabled": true,
+                "source": "",
+                "notes": "",
+                "subtab": "misc",
+                "condition": "",
+                "max": 0,
+                "customValue": ""
+              }
+            }
+          ],
+          "abilityLabel": "Int",
+          "icon": "<i class=\"far fa-circle\"></i>",
+          "label": "Engineering",
+          "hover": ""
+        },
+        "int": {
+          "ranks": 0,
+          "ability": "cha",
+          "enabled": false,
+          "hasArmorCheckPenalty": false,
+          "isTrainedOnly": false,
+          "misc": 0,
+          "notes": "",
+          "subname": "",
+          "value": 0,
+          "mod": 0,
+          "tooltip": [
+            "Skill Ranks: NaN"
+          ],
+          "rolledMods": [
+            {
+              "mod": "-1",
+              "bonus": {
+                "_id": "sf-alternity-unskilled-int",
+                "name": "Unskilled",
+                "modifier": "-1",
+                "type": "untyped",
+                "modifierType": "formula",
+                "effectType": "skill",
+                "valueAffected": "int",
+                "enabled": true,
+                "source": "",
+                "notes": "",
+                "subtab": "misc",
+                "condition": "",
+                "max": 0,
+                "customValue": ""
+              }
+            }
+          ],
+          "abilityLabel": "Cha",
+          "icon": "<i class=\"far fa-circle\"></i>",
+          "label": "Intimidate",
+          "hover": ""
+        },
+        "lsc": {
+          "ranks": 2,
+          "ability": "int",
+          "enabled": true,
+          "hasArmorCheckPenalty": false,
+          "isTrainedOnly": true,
+          "misc": 0,
+          "notes": "",
+          "subname": "",
+          "value": 0,
+          "mod": 2,
+          "tooltip": [
+            "Skill Ranks: NaN"
+          ],
+          "rolledMods": [
+            {
+              "mod": "-1",
+              "bonus": {
+                "_id": "sf-alternity-unskilled-lsc",
+                "name": "Unskilled",
+                "modifier": "-1",
+                "type": "untyped",
+                "modifierType": "formula",
+                "effectType": "skill",
+                "valueAffected": "lsc",
+                "enabled": true,
+                "source": "",
+                "notes": "",
+                "subtab": "misc",
+                "condition": "",
+                "max": 0,
+                "customValue": ""
+              }
+            }
+          ],
+          "abilityLabel": "Int",
+          "icon": "<i class=\"far fa-circle\"></i>",
+          "label": "Life Science",
+          "hover": ""
+        },
+        "med": {
+          "ranks": 2,
+          "ability": "int",
+          "enabled": true,
+          "hasArmorCheckPenalty": false,
+          "isTrainedOnly": true,
+          "misc": 0,
+          "notes": "",
+          "subname": "",
+          "value": 0,
+          "mod": 2,
+          "tooltip": [
+            "Skill Ranks: NaN"
+          ],
+          "rolledMods": [
+            {
+              "mod": "-1",
+              "bonus": {
+                "_id": "sf-alternity-unskilled-med",
+                "name": "Unskilled",
+                "modifier": "-1",
+                "type": "untyped",
+                "modifierType": "formula",
+                "effectType": "skill",
+                "valueAffected": "med",
+                "enabled": true,
+                "source": "",
+                "notes": "",
+                "subtab": "misc",
+                "condition": "",
+                "max": 0,
+                "customValue": ""
+              }
+            }
+          ],
+          "abilityLabel": "Int",
+          "icon": "<i class=\"far fa-circle\"></i>",
+          "label": "Medicine",
+          "hover": ""
+        },
+        "mys": {
+          "ranks": 0,
+          "ability": "wis",
+          "enabled": false,
+          "hasArmorCheckPenalty": false,
+          "isTrainedOnly": true,
+          "misc": 0,
+          "notes": "",
+          "subname": "",
+          "value": 0,
+          "mod": 0,
+          "tooltip": [
+            "Skill Ranks: NaN"
+          ],
+          "rolledMods": [
+            {
+              "mod": "-1",
+              "bonus": {
+                "_id": "sf-alternity-unskilled-mys",
+                "name": "Unskilled",
+                "modifier": "-1",
+                "type": "untyped",
+                "modifierType": "formula",
+                "effectType": "skill",
+                "valueAffected": "mys",
+                "enabled": true,
+                "source": "",
+                "notes": "",
+                "subtab": "misc",
+                "condition": "",
+                "max": 0,
+                "customValue": ""
+              }
+            }
+          ],
+          "abilityLabel": "Wis",
+          "icon": "<i class=\"far fa-circle\"></i>",
+          "label": "Mysticism",
+          "hover": ""
+        },
+        "per": {
+          "ranks": 4,
+          "ability": "wis",
+          "enabled": true,
+          "hasArmorCheckPenalty": false,
+          "isTrainedOnly": false,
+          "misc": 0,
+          "notes": "",
+          "subname": "",
+          "value": 0,
+          "mod": 4,
+          "tooltip": [
+            "Skill Ranks: NaN"
+          ],
+          "rolledMods": [
+            {
+              "mod": "-1",
+              "bonus": {
+                "_id": "sf-alternity-unskilled-per",
+                "name": "Unskilled",
+                "modifier": "-1",
+                "type": "untyped",
+                "modifierType": "formula",
+                "effectType": "skill",
+                "valueAffected": "per",
+                "enabled": true,
+                "source": "",
+                "notes": "",
+                "subtab": "misc",
+                "condition": "",
+                "max": 0,
+                "customValue": ""
+              }
+            }
+          ],
+          "abilityLabel": "Wis",
+          "icon": "<i class=\"far fa-circle\"></i>",
+          "label": "Perception",
+          "hover": ""
+        },
+        "phs": {
+          "ranks": 2,
+          "ability": "int",
+          "enabled": true,
+          "hasArmorCheckPenalty": false,
+          "isTrainedOnly": true,
+          "misc": 0,
+          "notes": "",
+          "subname": "",
+          "value": 0,
+          "mod": 2,
+          "tooltip": [
+            "Skill Ranks: NaN"
+          ],
+          "rolledMods": [
+            {
+              "mod": "-1",
+              "bonus": {
+                "_id": "sf-alternity-unskilled-phs",
+                "name": "Unskilled",
+                "modifier": "-1",
+                "type": "untyped",
+                "modifierType": "formula",
+                "effectType": "skill",
+                "valueAffected": "phs",
+                "enabled": true,
+                "source": "",
+                "notes": "",
+                "subtab": "misc",
+                "condition": "",
+                "max": 0,
+                "customValue": ""
+              }
+            }
+          ],
+          "abilityLabel": "Int",
+          "icon": "<i class=\"far fa-circle\"></i>",
+          "label": "Physical Science",
+          "hover": ""
+        },
+        "pil": {
+          "ranks": 8,
+          "ability": "dex",
+          "enabled": true,
+          "hasArmorCheckPenalty": false,
+          "isTrainedOnly": false,
+          "misc": 0,
+          "notes": "",
+          "subname": "",
+          "value": 0,
+          "mod": 8,
+          "tooltip": [
+            "Skill Ranks: NaN"
+          ],
+          "rolledMods": [
+            {
+              "mod": "-1",
+              "bonus": {
+                "_id": "sf-alternity-unskilled-pil",
+                "name": "Unskilled",
+                "modifier": "-1",
+                "type": "untyped",
+                "modifierType": "formula",
+                "effectType": "skill",
+                "valueAffected": "pil",
+                "enabled": true,
+                "source": "",
+                "notes": "",
+                "subtab": "misc",
+                "condition": "",
+                "max": 0,
+                "customValue": ""
+              }
+            }
+          ],
+          "abilityLabel": "Dex",
+          "icon": "<i class=\"far fa-circle\"></i>",
+          "label": "Piloting",
+          "hover": ""
+        },
+        "pro": {
+          "ranks": 0,
+          "ability": "int",
+          "enabled": false,
+          "hasArmorCheckPenalty": false,
+          "isTrainedOnly": true,
+          "misc": 0,
+          "notes": "",
+          "subname": "",
+          "value": 0,
+          "mod": 0,
+          "tooltip": [
+            "Skill Ranks: NaN"
+          ],
+          "rolledMods": [
+            {
+              "mod": "-1",
+              "bonus": {
+                "_id": "sf-alternity-unskilled-pro",
+                "name": "Unskilled",
+                "modifier": "-1",
+                "type": "untyped",
+                "modifierType": "formula",
+                "effectType": "skill",
+                "valueAffected": "pro",
+                "enabled": true,
+                "source": "",
+                "notes": "",
+                "subtab": "misc",
+                "condition": "",
+                "max": 0,
+                "customValue": ""
+              }
+            }
+          ],
+          "abilityLabel": "Int",
+          "icon": "<i class=\"far fa-circle\"></i>",
+          "label": "Profession",
+          "hover": ""
+        },
+        "sen": {
+          "ranks": 0,
+          "ability": "wis",
+          "enabled": false,
+          "hasArmorCheckPenalty": false,
+          "isTrainedOnly": false,
+          "misc": 0,
+          "notes": "",
+          "subname": "",
+          "value": 0,
+          "mod": 0,
+          "tooltip": [
+            "Skill Ranks: NaN"
+          ],
+          "rolledMods": [
+            {
+              "mod": "-1",
+              "bonus": {
+                "_id": "sf-alternity-unskilled-sen",
+                "name": "Unskilled",
+                "modifier": "-1",
+                "type": "untyped",
+                "modifierType": "formula",
+                "effectType": "skill",
+                "valueAffected": "sen",
+                "enabled": true,
+                "source": "",
+                "notes": "",
+                "subtab": "misc",
+                "condition": "",
+                "max": 0,
+                "customValue": ""
+              }
+            }
+          ],
+          "abilityLabel": "Wis",
+          "icon": "<i class=\"far fa-circle\"></i>",
+          "label": "Sense Motive",
+          "hover": ""
+        },
+        "sle": {
+          "ranks": 0,
+          "ability": "dex",
+          "enabled": false,
+          "hasArmorCheckPenalty": true,
+          "isTrainedOnly": true,
+          "misc": 0,
+          "notes": "",
+          "subname": "",
+          "value": 0,
+          "mod": 0,
+          "tooltip": [
+            "Skill Ranks: NaN"
+          ],
+          "rolledMods": [
+            {
+              "mod": "-1",
+              "bonus": {
+                "_id": "sf-alternity-unskilled-sle",
+                "name": "Unskilled",
+                "modifier": "-1",
+                "type": "untyped",
+                "modifierType": "formula",
+                "effectType": "skill",
+                "valueAffected": "sle",
+                "enabled": true,
+                "source": "",
+                "notes": "",
+                "subtab": "misc",
+                "condition": "",
+                "max": 0,
+                "customValue": ""
+              }
+            }
+          ],
+          "abilityLabel": "Dex",
+          "icon": "<i class=\"far fa-circle\"></i>",
+          "label": "Sleight of Hand",
+          "hover": ""
+        },
+        "ste": {
+          "ranks": 8,
+          "ability": "dex",
+          "enabled": true,
+          "hasArmorCheckPenalty": true,
+          "isTrainedOnly": false,
+          "misc": 0,
+          "notes": "",
+          "subname": "",
+          "value": 0,
+          "mod": 8,
+          "tooltip": [
+            "Skill Ranks: NaN"
+          ],
+          "rolledMods": [
+            {
+              "mod": "-1",
+              "bonus": {
+                "_id": "sf-alternity-unskilled-ste",
+                "name": "Unskilled",
+                "modifier": "-1",
+                "type": "untyped",
+                "modifierType": "formula",
+                "effectType": "skill",
+                "valueAffected": "ste",
+                "enabled": true,
+                "source": "",
+                "notes": "",
+                "subtab": "misc",
+                "condition": "",
+                "max": 0,
+                "customValue": ""
+              }
+            }
+          ],
+          "abilityLabel": "Dex",
+          "icon": "<i class=\"far fa-circle\"></i>",
+          "label": "Stealth",
+          "hover": ""
+        },
+        "sur": {
+          "ranks": 4,
+          "ability": "wis",
+          "enabled": true,
+          "hasArmorCheckPenalty": false,
+          "isTrainedOnly": false,
+          "misc": 0,
+          "notes": "",
+          "subname": "",
+          "value": 0,
+          "mod": 4,
+          "tooltip": [
+            "Skill Ranks: NaN"
+          ],
+          "rolledMods": [
+            {
+              "mod": "-1",
+              "bonus": {
+                "_id": "sf-alternity-unskilled-sur",
+                "name": "Unskilled",
+                "modifier": "-1",
+                "type": "untyped",
+                "modifierType": "formula",
+                "effectType": "skill",
+                "valueAffected": "sur",
+                "enabled": true,
+                "source": "",
+                "notes": "",
+                "subtab": "misc",
+                "condition": "",
+                "max": 0,
+                "customValue": ""
+              }
+            }
+          ],
+          "abilityLabel": "Wis",
+          "icon": "<i class=\"far fa-circle\"></i>",
+          "label": "Survival",
+          "hover": ""
+        },
+        "pro960": {
+          "ranks": 2,
+          "ability": "int",
+          "enabled": true,
+          "hasArmorCheckPenalty": false,
+          "isTrainedOnly": false,
+          "misc": 0,
+          "notes": "",
+          "subname": "Tactics",
+          "value": 0,
+          "mod": 2,
+          "tooltip": [
+            "Skill Ranks: NaN"
+          ],
+          "rolledMods": [
+            {
+              "mod": "-1",
+              "bonus": {
+                "_id": "sf-alternity-unskilled-pro960",
+                "name": "Unskilled",
+                "modifier": "-1",
+                "type": "untyped",
+                "modifierType": "formula",
+                "effectType": "skill",
+                "valueAffected": "pro960",
+                "enabled": true,
+                "source": "",
+                "notes": "",
+                "subtab": "misc",
+                "condition": "",
+                "max": 0,
+                "customValue": ""
+              }
+            }
+          ],
+          "abilityLabel": "Int",
+          "icon": "<i class=\"far fa-circle\"></i>",
+          "label": "Profession (Tactics)",
+          "hover": ""
+        },
+        "pro970": {
+          "ranks": 6,
+          "ability": "str",
+          "enabled": true,
+          "hasArmorCheckPenalty": false,
+          "isTrainedOnly": false,
+          "misc": 0,
+          "notes": "",
+          "subname": "Basic Melee",
+          "value": 0,
+          "mod": 6,
+          "tooltip": [
+            "Skill Ranks: NaN"
+          ],
+          "rolledMods": [
+            {
+              "mod": "-1",
+              "bonus": {
+                "_id": "sf-alternity-unskilled-pro970",
+                "name": "Unskilled",
+                "modifier": "-1",
+                "type": "untyped",
+                "modifierType": "formula",
+                "effectType": "skill",
+                "valueAffected": "pro970",
+                "enabled": true,
+                "source": "",
+                "notes": "",
+                "subtab": "misc",
+                "condition": "",
+                "max": 0,
+                "customValue": ""
+              }
+            }
+          ],
+          "abilityLabel": "Str",
+          "icon": "<i class=\"far fa-circle\"></i>",
+          "label": "Profession (Basic Melee)",
+          "hover": ""
+        },
+        "pro971": {
+          "ranks": 6,
+          "ability": "str",
+          "enabled": true,
+          "hasArmorCheckPenalty": false,
+          "isTrainedOnly": false,
+          "misc": 0,
+          "notes": "",
+          "subname": "Advanced Melee",
+          "value": 0,
+          "mod": 6,
+          "tooltip": [
+            "Skill Ranks: NaN"
+          ],
+          "rolledMods": [
+            {
+              "mod": "-1",
+              "bonus": {
+                "_id": "sf-alternity-unskilled-pro971",
+                "name": "Unskilled",
+                "modifier": "-1",
+                "type": "untyped",
+                "modifierType": "formula",
+                "effectType": "skill",
+                "valueAffected": "pro971",
+                "enabled": true,
+                "source": "",
+                "notes": "",
+                "subtab": "misc",
+                "condition": "",
+                "max": 0,
+                "customValue": ""
+              }
+            }
+          ],
+          "abilityLabel": "Str",
+          "icon": "<i class=\"far fa-circle\"></i>",
+          "label": "Profession (Advanced Melee)",
+          "hover": ""
+        },
+        "pro972": {
+          "ranks": 9,
+          "ability": "dex",
+          "enabled": true,
+          "hasArmorCheckPenalty": false,
+          "isTrainedOnly": false,
+          "misc": 0,
+          "notes": "",
+          "subname": "Small Arms",
+          "value": 0,
+          "mod": 9,
+          "tooltip": [
+            "Skill Ranks: NaN"
+          ],
+          "rolledMods": [
+            {
+              "mod": "-1",
+              "bonus": {
+                "_id": "sf-alternity-unskilled-pro972",
+                "name": "Unskilled",
+                "modifier": "-1",
+                "type": "untyped",
+                "modifierType": "formula",
+                "effectType": "skill",
+                "valueAffected": "pro972",
+                "enabled": true,
+                "source": "",
+                "notes": "",
+                "subtab": "misc",
+                "condition": "",
+                "max": 0,
+                "customValue": ""
+              }
+            }
+          ],
+          "abilityLabel": "Dex",
+          "icon": "<i class=\"far fa-circle\"></i>",
+          "label": "Profession (Small Arms)",
+          "hover": ""
+        },
+        "pro973": {
+          "ranks": 0,
+          "ability": "dex",
+          "enabled": true,
+          "hasArmorCheckPenalty": false,
+          "isTrainedOnly": false,
+          "misc": 0,
+          "notes": "",
+          "subname": "Long Arms",
+          "value": 0,
+          "mod": 0,
+          "tooltip": [
+            "Skill Ranks: NaN"
+          ],
+          "rolledMods": [
+            {
+              "mod": "-1",
+              "bonus": {
+                "_id": "sf-alternity-unskilled-pro973",
+                "name": "Unskilled",
+                "modifier": "-1",
+                "type": "untyped",
+                "modifierType": "formula",
+                "effectType": "skill",
+                "valueAffected": "pro973",
+                "enabled": true,
+                "source": "",
+                "notes": "",
+                "subtab": "misc",
+                "condition": "",
+                "max": 0,
+                "customValue": ""
+              }
+            }
+          ],
+          "abilityLabel": "Dex",
+          "icon": "<i class=\"far fa-circle\"></i>",
+          "label": "Profession (Long Arms)",
+          "hover": ""
+        },
+        "pro974": {
+          "ranks": 6,
+          "ability": "str",
+          "enabled": true,
+          "hasArmorCheckPenalty": false,
+          "isTrainedOnly": false,
+          "misc": 0,
+          "notes": "",
+          "subname": "Heavy Weapons",
+          "value": 0,
+          "mod": 6,
+          "tooltip": [
+            "Skill Ranks: NaN"
+          ],
+          "rolledMods": [
+            {
+              "mod": "-1",
+              "bonus": {
+                "_id": "sf-alternity-unskilled-pro974",
+                "name": "Unskilled",
+                "modifier": "-1",
+                "type": "untyped",
+                "modifierType": "formula",
+                "effectType": "skill",
+                "valueAffected": "pro974",
+                "enabled": true,
+                "source": "",
+                "notes": "",
+                "subtab": "misc",
+                "condition": "",
+                "max": 0,
+                "customValue": ""
+              }
+            }
+          ],
+          "abilityLabel": "Str",
+          "icon": "<i class=\"far fa-circle\"></i>",
+          "label": "Profession (Heavy Weapons)",
+          "hover": ""
+        },
+        "pro975": {
+          "ranks": 0,
+          "ability": "dex",
+          "enabled": true,
+          "hasArmorCheckPenalty": false,
+          "isTrainedOnly": false,
+          "misc": 0,
+          "notes": "",
+          "subname": "Sniper Weapons",
+          "value": 0,
+          "mod": 0,
+          "tooltip": [
+            "Skill Ranks: NaN"
+          ],
+          "rolledMods": [
+            {
+              "mod": "-1",
+              "bonus": {
+                "_id": "sf-alternity-unskilled-pro975",
+                "name": "Unskilled",
+                "modifier": "-1",
+                "type": "untyped",
+                "modifierType": "formula",
+                "effectType": "skill",
+                "valueAffected": "pro975",
+                "enabled": true,
+                "source": "",
+                "notes": "",
+                "subtab": "misc",
+                "condition": "",
+                "max": 0,
+                "customValue": ""
+              }
+            }
+          ],
+          "abilityLabel": "Dex",
+          "icon": "<i class=\"far fa-circle\"></i>",
+          "label": "Profession (Sniper Weapons)",
+          "hover": ""
+        },
+        "pro977": {
+          "ranks": 8,
+          "ability": "dex",
+          "enabled": true,
+          "hasArmorCheckPenalty": false,
+          "isTrainedOnly": false,
+          "misc": 0,
+          "notes": "",
+          "subname": "Ranged Weapons",
+          "value": 0,
+          "mod": 8,
+          "tooltip": [
+            "Skill Ranks: NaN"
+          ],
+          "rolledMods": [
+            {
+              "mod": "-1",
+              "bonus": {
+                "_id": "sf-alternity-unskilled-pro977",
+                "name": "Unskilled",
+                "modifier": "-1",
+                "type": "untyped",
+                "modifierType": "formula",
+                "effectType": "skill",
+                "valueAffected": "pro977",
+                "enabled": true,
+                "source": "",
+                "notes": "",
+                "subtab": "misc",
+                "condition": "",
+                "max": 0,
+                "customValue": ""
+              }
+            }
+          ],
+          "abilityLabel": "Dex",
+          "icon": "<i class=\"far fa-circle\"></i>",
+          "label": "Profession (Ranged Weapons)",
+          "hover": ""
+        },
+        "pro978": {
+          "ranks": 0,
+          "ability": "dex",
+          "enabled": true,
+          "hasArmorCheckPenalty": false,
+          "isTrainedOnly": false,
+          "misc": 0,
+          "notes": "",
+          "subname": "Spell Weapons",
+          "value": 0,
+          "mod": 0,
+          "tooltip": [
+            "Skill Ranks: NaN"
+          ],
+          "rolledMods": [
+            {
+              "mod": "-1",
+              "bonus": {
+                "_id": "sf-alternity-unskilled-pro978",
+                "name": "Unskilled",
+                "modifier": "-1",
+                "type": "untyped",
+                "modifierType": "formula",
+                "effectType": "skill",
+                "valueAffected": "pro978",
+                "enabled": true,
+                "source": "",
+                "notes": "",
+                "subtab": "misc",
+                "condition": "",
+                "max": 0,
+                "customValue": ""
+              }
+            }
+          ],
+          "abilityLabel": "Dex",
+          "icon": "<i class=\"far fa-circle\"></i>",
+          "label": "Profession (Spell Weapons)",
+          "hover": ""
+        },
+        "pro990": {
+          "ranks": 7,
+          "ability": "con",
+          "enabled": true,
+          "hasArmorCheckPenalty": false,
+          "isTrainedOnly": false,
+          "misc": 0,
+          "notes": "",
+          "subname": "Stamina",
+          "value": 0,
+          "mod": 7,
+          "tooltip": [
+            "Skill Ranks: NaN"
+          ],
+          "rolledMods": [
+            {
+              "mod": "-1",
+              "bonus": {
+                "_id": "sf-alternity-unskilled-pro990",
+                "name": "Unskilled",
+                "modifier": "-1",
+                "type": "untyped",
+                "modifierType": "formula",
+                "effectType": "skill",
+                "valueAffected": "pro990",
+                "enabled": true,
+                "source": "",
+                "notes": "",
+                "subtab": "misc",
+                "condition": "",
+                "max": 0,
+                "customValue": ""
+              }
+            }
+          ],
+          "abilityLabel": "Con",
+          "icon": "<i class=\"far fa-circle\"></i>",
+          "label": "Profession (Stamina)",
+          "hover": ""
+        },
+        "pro991": {
+          "ranks": 4,
+          "ability": "wis",
+          "enabled": true,
+          "hasArmorCheckPenalty": false,
+          "isTrainedOnly": false,
+          "misc": 0,
+          "notes": "",
+          "subname": "Resolve",
+          "value": 0,
+          "mod": 4,
+          "tooltip": [
+            "Skill Ranks: NaN"
+          ],
+          "rolledMods": [
+            {
+              "mod": "-1",
+              "bonus": {
+                "_id": "sf-alternity-unskilled-pro991",
+                "name": "Unskilled",
+                "modifier": "-1",
+                "type": "untyped",
+                "modifierType": "formula",
+                "effectType": "skill",
+                "valueAffected": "pro991",
+                "enabled": true,
+                "source": "",
+                "notes": "",
+                "subtab": "misc",
+                "condition": "",
+                "max": 0,
+                "customValue": ""
+              }
+            }
+          ],
+          "abilityLabel": "Wis",
+          "icon": "<i class=\"far fa-circle\"></i>",
+          "label": "Profession (Resolve)",
+          "hover": ""
+        }
+      },
+      "skillPoints": {
+        "tooltip": [
+          "Acrobatics: Ranks 8, Cost 7",
+          "Athletics: Ranks 7, Cost 5",
+          "Bluff: Ranks 6, Cost 5",
+          "Computers: Ranks 2, Cost 7",
+          "Culture: Ranks 2, Cost 5",
+          "Diplomacy: Ranks 6, Cost 4",
+          "Engineering: Ranks 2, Cost 6",
+          "Life Science: Ranks 2, Cost 7",
+          "Medicine: Ranks 2, Cost 7",
+          "Perception: Ranks 4, Cost 3",
+          "Physical Science: Ranks 2, Cost 4",
+          "Piloting: Ranks 8, Cost 5",
+          "Stealth: Ranks 8, Cost 7",
+          "Survival: Ranks 4, Cost 5",
+          "Profession (Tactics): Ranks 2, Cost 4",
+          "Profession (Basic Melee): Ranks 6, Cost 19",
+          "Profession (Advanced Melee): Ranks 6, Cost 19",
+          "Profession (Small Arms): Ranks 9, Cost 28",
+          "Profession (Heavy Weapons): Ranks 6, Cost 19",
+          "Profession (Ranged Weapons): Ranks 8, Cost 25",
+          "Profession (Stamina): Ranks 7, Cost 7",
+          "Profession (Resolve): Ranks 4, Cost 4",
+          "Total Used: 202",
+          "Remaining: -152"
+        ],
+        "available": 50,
+        "used": 202,
+        "remaining": -152,
+        "breakdown": {
+          "actorLevel": 1,
+          "intelligenceScore": 12,
+          "startingBase": 20,
+          "intelligenceBonus": 30,
+          "levelProgression": 0,
+          "speciesAdjustment": 0,
+          "flawBonus": 0,
+          "skills": [
+            {
+              "key": "acr",
+              "label": "Acrobatics",
+              "ranks": 8,
+              "ability": "dex",
+              "abilityMod": 7,
+              "actualRanks": 1,
+              "baseCost": 4,
+              "rankCost": 3,
+              "cost": 7
+            },
+            {
+              "key": "ath",
+              "label": "Athletics",
+              "ranks": 7,
+              "ability": "str",
+              "abilityMod": 5,
+              "actualRanks": 2,
+              "baseCost": 1,
+              "rankCost": 2,
+              "cost": 5
+            },
+            {
+              "key": "blu",
+              "label": "Bluff",
+              "ranks": 6,
+              "ability": "cha",
+              "abilityMod": 5,
+              "actualRanks": 1,
+              "baseCost": 2,
+              "rankCost": 3,
+              "cost": 5
+            },
+            {
+              "key": "com",
+              "label": "Computers",
+              "ranks": 2,
+              "ability": "int",
+              "abilityMod": 1,
+              "actualRanks": 1,
+              "baseCost": 3,
+              "rankCost": 4,
+              "cost": 7
+            },
+            {
+              "key": "cul",
+              "label": "Culture",
+              "ranks": 2,
+              "ability": "int",
+              "abilityMod": 1,
+              "actualRanks": 1,
+              "baseCost": 3,
+              "rankCost": 2,
+              "cost": 5
+            },
+            {
+              "key": "dip",
+              "label": "Diplomacy",
+              "ranks": 6,
+              "ability": "cha",
+              "abilityMod": 5,
+              "actualRanks": 1,
+              "baseCost": 1,
+              "rankCost": 3,
+              "cost": 4
+            },
+            {
+              "key": "dis",
+              "label": "Disguise",
+              "ranks": 0,
+              "ability": "cha",
+              "abilityMod": 5,
+              "actualRanks": 0,
+              "baseCost": 0,
+              "rankCost": 0,
+              "cost": 0
+            },
+            {
+              "key": "eng",
+              "label": "Engineering",
+              "ranks": 2,
+              "ability": "int",
+              "abilityMod": 1,
+              "actualRanks": 1,
+              "baseCost": 3,
+              "rankCost": 3,
+              "cost": 6
+            },
+            {
+              "key": "int",
+              "label": "Intimidate",
+              "ranks": 0,
+              "ability": "cha",
+              "abilityMod": 5,
+              "actualRanks": 0,
+              "baseCost": 0,
+              "rankCost": 0,
+              "cost": 0
+            },
+            {
+              "key": "lsc",
+              "label": "Life Science",
+              "ranks": 2,
+              "ability": "int",
+              "abilityMod": 1,
+              "actualRanks": 1,
+              "baseCost": 4,
+              "rankCost": 3,
+              "cost": 7
+            },
+            {
+              "key": "med",
+              "label": "Medicine",
+              "ranks": 2,
+              "ability": "int",
+              "abilityMod": 1,
+              "actualRanks": 1,
+              "baseCost": 4,
+              "rankCost": 3,
+              "cost": 7
+            },
+            {
+              "key": "mys",
+              "label": "Mysticism",
+              "ranks": 0,
+              "ability": "wis",
+              "abilityMod": 3,
+              "actualRanks": 0,
+              "baseCost": 0,
+              "rankCost": 0,
+              "cost": 0
+            },
+            {
+              "key": "per",
+              "label": "Perception",
+              "ranks": 4,
+              "ability": "wis",
+              "abilityMod": 3,
+              "actualRanks": 1,
+              "baseCost": 1,
+              "rankCost": 2,
+              "cost": 3
+            },
+            {
+              "key": "phs",
+              "label": "Physical Science",
+              "ranks": 2,
+              "ability": "int",
+              "abilityMod": 1,
+              "actualRanks": 1,
+              "baseCost": 2,
+              "rankCost": 2,
+              "cost": 4
+            },
+            {
+              "key": "pil",
+              "label": "Piloting",
+              "ranks": 8,
+              "ability": "dex",
+              "abilityMod": 7,
+              "actualRanks": 1,
+              "baseCost": 1,
+              "rankCost": 4,
+              "cost": 5
+            },
+            {
+              "key": "pro",
+              "label": "Profession",
+              "ranks": 0,
+              "ability": "int",
+              "abilityMod": 1,
+              "actualRanks": 0,
+              "baseCost": 0,
+              "rankCost": 0,
+              "cost": 0
+            },
+            {
+              "key": "sen",
+              "label": "Sense Motive",
+              "ranks": 0,
+              "ability": "wis",
+              "abilityMod": 3,
+              "actualRanks": 0,
+              "baseCost": 0,
+              "rankCost": 0,
+              "cost": 0
+            },
+            {
+              "key": "sle",
+              "label": "Sleight of Hand",
+              "ranks": 0,
+              "ability": "dex",
+              "abilityMod": 7,
+              "actualRanks": 0,
+              "baseCost": 0,
+              "rankCost": 0,
+              "cost": 0
+            },
+            {
+              "key": "ste",
+              "label": "Stealth",
+              "ranks": 8,
+              "ability": "dex",
+              "abilityMod": 7,
+              "actualRanks": 1,
+              "baseCost": 3,
+              "rankCost": 4,
+              "cost": 7
+            },
+            {
+              "key": "sur",
+              "label": "Survival",
+              "ranks": 4,
+              "ability": "wis",
+              "abilityMod": 3,
+              "actualRanks": 1,
+              "baseCost": 2,
+              "rankCost": 3,
+              "cost": 5
+            },
+            {
+              "key": "pro960",
+              "label": "Profession (Tactics)",
+              "ranks": 2,
+              "ability": "int",
+              "abilityMod": 1,
+              "actualRanks": 1,
+              "baseCost": 1,
+              "rankCost": 3,
+              "cost": 4
+            },
+            {
+              "key": "pro970",
+              "label": "Profession (Basic Melee)",
+              "ranks": 6,
+              "ability": "str",
+              "abilityMod": 5,
+              "actualRanks": 6,
+              "baseCost": 1,
+              "rankCost": 3,
+              "cost": 19
+            },
+            {
+              "key": "pro971",
+              "label": "Profession (Advanced Melee)",
+              "ranks": 6,
+              "ability": "str",
+              "abilityMod": 5,
+              "actualRanks": 6,
+              "baseCost": 1,
+              "rankCost": 3,
+              "cost": 19
+            },
+            {
+              "key": "pro972",
+              "label": "Profession (Small Arms)",
+              "ranks": 9,
+              "ability": "dex",
+              "abilityMod": 7,
+              "actualRanks": 9,
+              "baseCost": 1,
+              "rankCost": 3,
+              "cost": 28
+            },
+            {
+              "key": "pro973",
+              "label": "Profession (Long Arms)",
+              "ranks": 0,
+              "ability": "dex",
+              "abilityMod": 7,
+              "actualRanks": 0,
+              "baseCost": 0,
+              "rankCost": 0,
+              "cost": 0
+            },
+            {
+              "key": "pro974",
+              "label": "Profession (Heavy Weapons)",
+              "ranks": 6,
+              "ability": "str",
+              "abilityMod": 5,
+              "actualRanks": 6,
+              "baseCost": 1,
+              "rankCost": 3,
+              "cost": 19
+            },
+            {
+              "key": "pro975",
+              "label": "Profession (Sniper Weapons)",
+              "ranks": 0,
+              "ability": "dex",
+              "abilityMod": 7,
+              "actualRanks": 0,
+              "baseCost": 0,
+              "rankCost": 0,
+              "cost": 0
+            },
+            {
+              "key": "pro977",
+              "label": "Profession (Ranged Weapons)",
+              "ranks": 8,
+              "ability": "dex",
+              "abilityMod": 7,
+              "actualRanks": 8,
+              "baseCost": 1,
+              "rankCost": 3,
+              "cost": 25
+            },
+            {
+              "key": "pro978",
+              "label": "Profession (Spell Weapons)",
+              "ranks": 0,
+              "ability": "dex",
+              "abilityMod": 7,
+              "actualRanks": 0,
+              "baseCost": 0,
+              "rankCost": 0,
+              "cost": 0
+            },
+            {
+              "key": "pro990",
+              "label": "Profession (Stamina)",
+              "ranks": 7,
+              "ability": "con",
+              "abilityMod": 5,
+              "actualRanks": 2,
+              "baseCost": 1,
+              "rankCost": 3,
+              "cost": 7
+            },
+            {
+              "key": "pro991",
+              "label": "Profession (Resolve)",
+              "ranks": 4,
+              "ability": "wis",
+              "abilityMod": 3,
+              "actualRanks": 1,
+              "baseCost": 1,
+              "rankCost": 3,
+              "cost": 4
+            }
+          ],
+          "items": [],
+          "settings": {
+            "startingSkillPointsBase": 20,
+            "intelligenceMultiplier": 2.5,
+            "levelSkillPointBase": 4,
+            "levelSkillPointIncrement": 1,
+            "specialtySkillRule2C": true,
+            "npc2Formula": "startingSkillPointsBase + (intelligenceMultiplier * INT) + (5 * (CR - 1)) + triangularNumber(CR - 1)"
+          }
+        }
+      },
+      "overlay": {
+        "enabled": true,
+        "version": 1
+      }
+    }
+  },
+  "prototypeToken": {
+    "name": "Pirate Leader",
+    "displayName": 50,
+    "actorLink": true,
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "texture": {
+      "src": "modules/alt_core/images/Tokens/marines/M03.png",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "scaleX": 1,
+      "scaleY": 1,
+      "tint": "#ffffff",
+      "alphaThreshold": 0.75
+    },
+    "lockRotation": true,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": -1,
+    "displayBars": 50,
+    "bar1": {
+      "attribute": "attributes.hp"
+    },
+    "bar2": {
+      "attribute": null
+    },
+    "light": {
+      "negative": false,
+      "priority": 0,
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      }
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": {},
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 0,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    },
+    "turnMarker": {
+      "mode": 1,
+      "animation": null,
+      "src": null,
+      "disposition": false
+    },
+    "movementAction": "walk",
+    "flags": {
+      "monks-tokenbar": {
+        "include": "default"
+      }
+    },
+    "randomImg": false,
+    "appendNumber": false,
+    "prependAdjective": false
+  },
+  "items": [
+    {
+      "name": "Battle vest",
+      "type": "equipment",
+      "system": {
+        "description": {
+          "value": "<p>Battle vest imported from Core.</p>\n<ul>\n<li>Action Check Penalty: 0</li>\n<li>Toughness: 1</li>\n<li>LI/HI/En: d6-3 / d6-2 / d4-2</li>\n</ul>",
+          "chat": "",
+          "short": "",
+          "unidentified": "",
+          "gmNotes": ""
+        },
+        "attributes": {
+          "ac": {
+            "value": ""
+          },
+          "customBuilt": false,
+          "dex": {
+            "mod": ""
+          },
+          "hardness": {
+            "value": ""
+          },
+          "hp": {
+            "max": "",
+            "value": null
+          },
+          "size": "medium",
+          "sturdy": true
+        },
+        "quantity": 1,
+        "bulk": "3",
+        "price": 600,
+        "equipped": true,
+        "modifiers": [],
+        "armor": {
+          "speedAdjust": null,
+          "type": "light",
+          "eac": 1,
+          "kac": 2,
+          "dex": null,
+          "acp": 0
+        },
+        "slug": "",
+        "source": "Core",
+        "level": 5,
+        "equippable": true,
+        "identified": true,
+        "isEquipment": true,
+        "proficient": true,
+        "ability": "",
+        "actionTarget": "",
+        "actionType": "",
+        "attackBonus": null,
+        "critical": {
+          "parts": []
+        },
+        "damage": {
+          "parts": [],
+          "primaryGroup": null
+        },
+        "descriptors": {},
+        "formula": "",
+        "skillCheck": {
+          "dc": "",
+          "type": "",
+          "variable": false
+        },
+        "properties": {},
+        "save": null,
+        "weaponCategory": "uncategorized",
+        "weaponType": "basicM",
+        "activation": {
+          "cost": null,
+          "type": "",
+          "condition": ""
+        },
+        "area": {
+          "effect": "",
+          "shapable": false,
+          "shape": "",
+          "units": "ft",
+          "value": ""
+        },
+        "duration": {
+          "units": "instantaneous",
+          "value": ""
+        },
+        "isActive": false,
+        "range": {
+          "units": "none",
+          "value": ""
+        },
+        "target": {
+          "value": ""
+        },
+        "uses": {
+          "max": "",
+          "per": "",
+          "value": null
+        },
+        "container": {
+          "contents": [],
+          "includeContentsInWealthCalculation": true,
+          "isOpen": true,
+          "storage": []
+        },
+        "ammunitionType": "",
+        "capacity": {
+          "max": null,
+          "value": null
+        },
+        "usage": {
+          "per": "",
+          "value": null
+        },
+        "magic": false,
+        "quantityPerPack": 1,
+        "specialMaterials": {
+          "abysium": false,
+          "adamantine": false,
+          "coldiron": false,
+          "diatha": false,
+          "djezet": false,
+          "horacalcum": false,
+          "inubrix": false,
+          "khefak": false,
+          "noqual": false,
+          "nyblantine": false,
+          "purplecores": false,
+          "siccatite": false,
+          "silver": false,
+          "voidglass": false
+        },
+        "equippedBulkMultiplier": 1,
+        "speed": {
+          "land": {
+            "base": 30
+          },
+          "flying": {
+            "base": 0,
+            "baseManeuverability": 0
+          },
+          "swimming": {
+            "base": 0
+          },
+          "burrowing": {
+            "base": 0
+          },
+          "climbing": {
+            "base": 0
+          },
+          "special": "",
+          "mainMovement": "land"
+        },
+        "reach": ""
+      },
+      "flags": {
+        "alternityd100-importer": {
+          "sourceItemType": "equipment",
+          "importedFromFoundryJson": true,
+          "compendiumSource": "Compendium.sf-alternity.sfa_items.Item.NJS3vWxZpLT8jbwJ"
+        },
+        "sf-alternity": {
+          "overlay": {
+            "enabled": true,
+            "version": 1
+          },
+          "skillPointCost": {
+            "enabled": false,
+            "category": "equipment",
+            "base": 0,
+            "multiplier": 1,
+            "isFlaw": false
+          },
+          "species": {
+            "maxSkillPointsAdjustment": 0,
+            "abilityRanges": {
+              "str": {
+                "min": 0,
+                "max": 0,
+                "formula": ""
+              },
+              "dex": {
+                "min": 0,
+                "max": 0,
+                "formula": ""
+              },
+              "con": {
+                "min": 0,
+                "max": 0,
+                "formula": ""
+              },
+              "int": {
+                "min": 0,
+                "max": 0,
+                "formula": ""
+              },
+              "wil": {
+                "min": 0,
+                "max": 0,
+                "formula": ""
+              },
+              "per": {
+                "min": 0,
+                "max": 0,
+                "formula": ""
+              }
+            }
+          },
+          "spells": {
+            "type": {
+              "fx": false,
+              "psionic": false
+            }
+          },
+          "archetypes": {
+            "fxPowerFactor": 1,
+            "psionicPowerFactor": 1,
+            "fxTalentSkillPointCost": 0,
+            "psionicTalentSkillPointCost": 0
+          }
+        },
+        "sfrpg": {
+          "expanded": {
+            "PGQVON34gJqsrGF4": false
+          }
+        }
+      },
+      "img": "modules/sf-alternity/images/equipment/armor/core/battle_vest_300.webp",
+      "_stats": {
+        "coreVersion": "14.369",
+        "systemId": "sfrpg",
+        "systemVersion": "14.0.2",
+        "createdTime": 1796531026475,
+        "modifiedTime": 1796531038035,
+        "lastModifiedBy": "PGQVON34gJqsrGF4",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_id": "n9dJplkmlOXIt9dS",
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0,
+        "PGQVON34gJqsrGF4": 3
+      }
+    },
+    {
+      "name": "Pistol, stutter",
+      "type": "weapon",
+      "system": {
+        "description": {
+          "value": "<p>Pistol, stutter imported from Core.</p>\n<ul>\n<li>Skill ID: 31</li>\n<li>Damage: d6+2s/d8+2s/d8+4s</li>\n<li>Range: 6/12/30</li>\n<li>Mode: F</li>\n</ul>",
+          "chat": "",
+          "short": "",
+          "unidentified": "",
+          "gmNotes": ""
+        },
+        "attributes": {
+          "ac": {
+            "value": ""
+          },
+          "customBuilt": false,
+          "dex": {
+            "mod": ""
+          },
+          "hardness": {
+            "value": ""
+          },
+          "hp": {
+            "max": "",
+            "value": null
+          },
+          "size": "medium",
+          "sturdy": true
+        },
+        "quantity": 1,
+        "bulk": "1",
+        "price": 500,
+        "equipped": true,
+        "weaponType": "smallA",
+        "range": {
+          "units": "ft",
+          "value": "15"
+        },
+        "capacity": {
+          "value": 0,
+          "max": 10
+        },
+        "damage": {
+          "parts": [
+            {
+              "name": "Ordinary (Subdual)",
+              "formula": "1d6+2",
+              "types": {
+                "acid": false,
+                "cold": false,
+                "electricity": false,
+                "fire": false,
+                "sonic": false,
+                "bludgeoning": true,
+                "piercing": false,
+                "slashing": false,
+                "healing": false,
+                "radiation": false,
+                "nonlethal": false
+              },
+              "group": 1,
+              "isPrimarySection": true
+            },
+            {
+              "name": "Good (Subdual)",
+              "formula": "1d8+2",
+              "types": {
+                "acid": false,
+                "cold": false,
+                "electricity": false,
+                "fire": false,
+                "sonic": false,
+                "bludgeoning": true,
+                "piercing": false,
+                "slashing": false,
+                "healing": false,
+                "radiation": false,
+                "nonlethal": false
+              },
+              "group": 1,
+              "isPrimarySection": true
+            },
+            {
+              "name": "Amazing (Subdual)",
+              "formula": "1d8+4",
+              "types": {
+                "acid": false,
+                "cold": false,
+                "electricity": false,
+                "fire": false,
+                "sonic": false,
+                "bludgeoning": true,
+                "piercing": false,
+                "slashing": false,
+                "healing": false,
+                "radiation": false,
+                "nonlethal": false
+              },
+              "group": 1,
+              "isPrimarySection": true
+            }
+          ],
+          "primaryGroup": null
+        },
+        "slug": "",
+        "modifiers": [
+          {
+            "name": "Good Quality Weapon",
+            "modifier": "+4",
+            "type": "untyped",
+            "modifierType": "constant",
+            "effectType": "all-damage",
+            "valueAffected": "",
+            "enabled": false,
+            "source": "",
+            "notes": "Good Weapon",
+            "subtab": "misc",
+            "condition": "",
+            "customValue": "",
+            "limitTo": "parent",
+            "_id": "bb3dce5a-c70b-489e-9740-986f59ecf69f",
+            "max": 0
+          },
+          {
+            "name": "Amazing Quality Weapon",
+            "modifier": "+8",
+            "type": "untyped",
+            "modifierType": "constant",
+            "effectType": "all-damage",
+            "valueAffected": "",
+            "enabled": false,
+            "source": "",
+            "notes": "Amazing Weapon",
+            "subtab": "misc",
+            "condition": "",
+            "customValue": "",
+            "limitTo": "parent",
+            "_id": "e0bc961a-3165-40af-8056-993294f67e6a",
+            "max": 0
+          }
+        ],
+        "source": "Core",
+        "level": 7,
+        "equippable": true,
+        "identified": true,
+        "isEquipment": true,
+        "proficient": true,
+        "weaponCategory": "uncategorized",
+        "actionType": "rwak",
+        "ability": "",
+        "actionTarget": "kac",
+        "usage": {
+          "per": "shot",
+          "value": 1
+        },
+        "properties": {
+          "stun": {
+            "value": true,
+            "extension": ""
+          },
+          "one": {
+            "value": false,
+            "extension": ""
+          },
+          "two": {
+            "value": false,
+            "extension": ""
+          },
+          "amm": {
+            "value": false,
+            "extension": ""
+          },
+          "aeon": {
+            "value": false,
+            "extension": ""
+          },
+          "analog": {
+            "value": false,
+            "extension": ""
+          },
+          "antibiological": {
+            "value": false,
+            "extension": ""
+          },
+          "archaic": {
+            "value": false,
+            "extension": ""
+          },
+          "aurora": {
+            "value": false,
+            "extension": ""
+          },
+          "automatic": {
+            "value": false,
+            "extension": ""
+          },
+          "blast": {
+            "value": false,
+            "extension": ""
+          },
+          "block": {
+            "value": false,
+            "extension": ""
+          },
+          "boost": {
+            "value": false,
+            "extension": ""
+          },
+          "breach": {
+            "value": false,
+            "extension": ""
+          },
+          "breakdown": {
+            "value": false,
+            "extension": ""
+          },
+          "bright": {
+            "value": false,
+            "extension": ""
+          },
+          "buttressing": {
+            "value": false,
+            "extension": ""
+          },
+          "cluster": {
+            "value": false,
+            "extension": ""
+          },
+          "conceal": {
+            "value": false,
+            "extension": ""
+          },
+          "deconstruct": {
+            "value": false,
+            "extension": ""
+          },
+          "deflect": {
+            "value": false,
+            "extension": ""
+          },
+          "disarm": {
+            "value": false,
+            "extension": ""
+          },
+          "double": {
+            "value": false,
+            "extension": ""
+          },
+          "drainCharge": {
+            "value": false,
+            "extension": ""
+          },
+          "echo": {
+            "value": false,
+            "extension": ""
+          },
+          "entangle": {
+            "value": false,
+            "extension": ""
+          },
+          "explode": {
+            "value": false,
+            "extension": ""
+          },
+          "extinguish": {
+            "value": true,
+            "extension": ""
+          },
+          "feint": {
+            "value": false,
+            "extension": ""
+          },
+          "fiery": {
+            "value": false,
+            "extension": ""
+          },
+          "firstArc": {
+            "value": false,
+            "extension": ""
+          },
+          "flexibleLine": {
+            "value": false,
+            "extension": ""
+          },
+          "force": {
+            "value": false,
+            "extension": ""
+          },
+          "freeHands": {
+            "value": false,
+            "extension": ""
+          },
+          "fueled": {
+            "value": false,
+            "extension": ""
+          },
+          "gearArray": {
+            "value": false,
+            "extension": ""
+          },
+          "grapple": {
+            "value": false,
+            "extension": ""
+          },
+          "gravitation": {
+            "value": false,
+            "extension": ""
+          },
+          "guided": {
+            "value": false,
+            "extension": ""
+          },
+          "harrying": {
+            "value": false,
+            "extension": ""
+          },
+          "healing": {
+            "value": false,
+            "extension": ""
+          },
+          "holyWater": {
+            "value": false,
+            "extension": ""
+          },
+          "hybrid": {
+            "value": false,
+            "extension": ""
+          },
+          "hydrodynamic": {
+            "value": false,
+            "extension": ""
+          },
+          "ignite": {
+            "value": false,
+            "extension": ""
+          },
+          "indirect": {
+            "value": false,
+            "extension": ""
+          },
+          "injection": {
+            "value": false,
+            "extension": ""
+          },
+          "instrumental": {
+            "value": false,
+            "extension": ""
+          },
+          "integrated": {
+            "value": false,
+            "extension": ""
+          },
+          "line": {
+            "value": false,
+            "extension": ""
+          },
+          "living": {
+            "value": false,
+            "extension": ""
+          },
+          "lockdown": {
+            "value": false,
+            "extension": ""
+          },
+          "mind-affecting": {
+            "value": false,
+            "extension": ""
+          },
+          "mine": {
+            "value": false,
+            "extension": ""
+          },
+          "mire": {
+            "value": false,
+            "extension": ""
+          },
+          "modal": {
+            "value": false,
+            "extension": ""
+          },
+          "necrotic": {
+            "value": false,
+            "extension": ""
+          },
+          "nonlethal": {
+            "value": false,
+            "extension": ""
+          },
+          "operative": {
+            "value": false,
+            "extension": ""
+          },
+          "penetrating": {
+            "value": false,
+            "extension": ""
+          },
+          "polarize": {
+            "value": false,
+            "extension": ""
+          },
+          "polymorphic": {
+            "value": false,
+            "extension": ""
+          },
+          "powered": {
+            "value": false,
+            "extension": ""
+          },
+          "professional": {
+            "value": false,
+            "extension": ""
+          },
+          "propel": {
+            "value": false,
+            "extension": ""
+          },
+          "punchGun": {
+            "value": false,
+            "extension": ""
+          },
+          "qreload": {
+            "value": false,
+            "extension": ""
+          },
+          "radioactive": {
+            "value": false,
+            "extension": ""
+          },
+          "reach": {
+            "value": false,
+            "extension": ""
+          },
+          "recall": {
+            "value": false,
+            "extension": ""
+          },
+          "regrowth": {
+            "value": false,
+            "extension": ""
+          },
+          "relic": {
+            "value": false,
+            "extension": ""
+          },
+          "reposition": {
+            "value": false,
+            "extension": ""
+          },
+          "scramble": {
+            "value": false,
+            "extension": ""
+          },
+          "shape": {
+            "value": false,
+            "extension": ""
+          },
+          "shatter": {
+            "value": false,
+            "extension": ""
+          },
+          "shells": {
+            "value": false,
+            "extension": ""
+          },
+          "shield": {
+            "value": false,
+            "extension": ""
+          },
+          "sniper": {
+            "value": false,
+            "extension": ""
+          },
+          "subtle": {
+            "value": false,
+            "extension": ""
+          },
+          "sunder": {
+            "value": false,
+            "extension": ""
+          },
+          "swarm": {
+            "value": false,
+            "extension": ""
+          },
+          "tail": {
+            "value": false,
+            "extension": ""
+          },
+          "teleportive": {
+            "value": false,
+            "extension": ""
+          },
+          "thought": {
+            "value": false,
+            "extension": ""
+          },
+          "throttle": {
+            "value": false,
+            "extension": ""
+          },
+          "thrown": {
+            "value": false,
+            "extension": ""
+          },
+          "thruster": {
+            "value": false,
+            "extension": ""
+          },
+          "trip": {
+            "value": false,
+            "extension": ""
+          },
+          "unbalancing": {
+            "value": false,
+            "extension": ""
+          },
+          "underwater": {
+            "value": false,
+            "extension": ""
+          },
+          "unwieldy": {
+            "value": false,
+            "extension": ""
+          },
+          "variantBoost": {
+            "value": false,
+            "extension": ""
+          },
+          "wideLine": {
+            "value": false,
+            "extension": ""
+          }
+        },
+        "attackBonus": null,
+        "critical": {
+          "parts": [],
+          "effect": ""
+        },
+        "descriptors": {
+          "acid": false,
+          "air": false,
+          "auditory": false,
+          "calling": false,
+          "chaotic": false,
+          "charm": false,
+          "cold": false,
+          "compulsion": false,
+          "creation": false,
+          "curse": false,
+          "darkness": false,
+          "death": false,
+          "disease": false,
+          "earth": false,
+          "electricity": false,
+          "emotion": false,
+          "evil": false,
+          "fear": false,
+          "fire": false,
+          "force": false,
+          "good": false,
+          "healing": false,
+          "illusion": false,
+          "language-dependent": false,
+          "lawful": false,
+          "light": false,
+          "mind-affecting": false,
+          "pain": false,
+          "poison": false,
+          "polymorph": false,
+          "radiation": false,
+          "scrying": false,
+          "sense-dependent": false,
+          "shadow": false,
+          "sonic": false,
+          "summoning": false,
+          "teleportation": false,
+          "water": false
+        },
+        "formula": "",
+        "skillCheck": {
+          "dc": "",
+          "type": "",
+          "variable": false
+        },
+        "save": {
+          "dc": "",
+          "type": "",
+          "descriptor": "negate"
+        },
+        "activation": {
+          "cost": null,
+          "type": "action",
+          "condition": ""
+        },
+        "area": {
+          "effect": "",
+          "shapable": false,
+          "shape": "",
+          "units": "ft",
+          "value": ""
+        },
+        "duration": {
+          "units": "instantaneous",
+          "value": ""
+        },
+        "isActive": false,
+        "target": {
+          "value": ""
+        },
+        "uses": {
+          "max": "",
+          "per": "",
+          "value": null
+        },
+        "container": {
+          "contents": [],
+          "includeContentsInWealthCalculation": true,
+          "isOpen": true,
+          "storage": [
+            {
+              "acceptsType": [
+                "fusion"
+              ],
+              "affectsEncumbrance": true,
+              "amount": 0,
+              "subtype": "fusion",
+              "type": "slot",
+              "weightProperty": "level"
+            },
+            {
+              "acceptsType": [
+                "ammunition"
+              ],
+              "affectsEncumbrance": true,
+              "amount": 10,
+              "subtype": "ammunitionSlot",
+              "type": "slot",
+              "weightProperty": ""
+            }
+          ]
+        },
+        "ammunitionType": "",
+        "magic": false,
+        "quantityPerPack": 1,
+        "specialMaterials": {
+          "abysium": false,
+          "adamantine": false,
+          "coldiron": false,
+          "diatha": false,
+          "djezet": false,
+          "horacalcum": false,
+          "inubrix": false,
+          "khefak": false,
+          "noqual": false,
+          "nyblantine": false,
+          "purplecores": false,
+          "siccatite": false,
+          "silver": false,
+          "voidglass": false
+        },
+        "equippedBulkMultiplier": 1,
+        "special": "",
+        "chatFlavor": "",
+        "rollNotes": "",
+        "damageNotes": ""
+      },
+      "flags": {
+        "alternityd100-importer": {
+          "sourceItemType": "weapon",
+          "importedFromFoundryJson": true,
+          "compendiumSource": "Compendium.sf-alternity.sfa_items.Item.HWQOhfv6cyob5k2A"
+        },
+        "sf-alternity": {
+          "overlay": {
+            "enabled": true,
+            "version": 1
+          },
+          "skillPointCost": {
+            "enabled": false,
+            "category": "weapon",
+            "base": 0,
+            "multiplier": 1,
+            "isFlaw": false
+          },
+          "species": {
+            "maxSkillPointsAdjustment": 0,
+            "abilityRanges": {
+              "str": {
+                "min": 0,
+                "max": 0,
+                "formula": ""
+              },
+              "dex": {
+                "min": 0,
+                "max": 0,
+                "formula": ""
+              },
+              "con": {
+                "min": 0,
+                "max": 0,
+                "formula": ""
+              },
+              "int": {
+                "min": 0,
+                "max": 0,
+                "formula": ""
+              },
+              "wil": {
+                "min": 0,
+                "max": 0,
+                "formula": ""
+              },
+              "per": {
+                "min": 0,
+                "max": 0,
+                "formula": ""
+              }
+            }
+          },
+          "spells": {
+            "type": {
+              "fx": false,
+              "psionic": false
+            }
+          },
+          "archetypes": {
+            "fxPowerFactor": 1,
+            "psionicPowerFactor": 1,
+            "fxTalentSkillPointCost": 0,
+            "psionicTalentSkillPointCost": 0
+          }
+        },
+        "sfrpg": {
+          "expanded": {
+            "PGQVON34gJqsrGF4": false
+          }
+        }
+      },
+      "img": "modules/sf-alternity/images/equipment/weapons/small_arms/PL-7_Stutter_Pistol_300.webp",
+      "_stats": {
+        "coreVersion": "14.369",
+        "systemId": "sfrpg",
+        "systemVersion": "14.0.2",
+        "createdTime": 1796531026477,
+        "modifiedTime": 1796531038042,
+        "lastModifiedBy": "PGQVON34gJqsrGF4",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_id": "mdoGSrMqFMoukG8s",
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0,
+        "PGQVON34gJqsrGF4": 3
+      }
+    },
+    {
+      "name": "Human",
+      "type": "race",
+      "img": "modules/sf-alternity/images/actors/species/Human_01-600.webp",
+      "system": {
+        "type": "humanoid",
+        "abilityMods": {
+          "parts": []
+        },
+        "description": {
+          "chat": "",
+          "short": "",
+          "unidentified": "",
+          "value": "<p class=\"MsoNormal\">In the ALTERNITY game, members of the human species come in a variety of shades, sizes, and body types, but they all look like the people around us.</p><h3>Special Abilities</h3><h4>Skill Bonus: </h4><p class=\"MsoNormal\">As a by-product of their anatomical versatility and their cultural diversity, humans in the ALTERNITY game begin with 5 more skill points than members of other species do, and are allowed to start with one more broad skill. TABLE P5: HERO STARTING SKILL POINTS on page 34 gives the number of skill points and the maximum number of broad skills that a starting hero can have, based on his or her Intelligence score. For a human hero, increase those numbers by 5 and 1, respectively.</p><h3>History</h3><p class=\"MsoNormal\">The history of humanity is well documented and doesn't need to be repeated here. For the purposes of this science fiction roleplaying game, two events will come to pass in humanity's future: The species will develop the means to expand beyond its homeworld and colonize the solar system. And eventually it will become capable of traveling beyond the solar system and establishing communities of humans in other star</p>",
+          "gmNotes": ""
+        },
+        "hp": {
+          "value": 0
+        },
+        "modifiers": [
+          {
+            "name": "Human HP",
+            "modifier": "@abilities.con.value",
+            "type": "racial",
+            "modifierType": "constant",
+            "effectType": "hit-points",
+            "valueAffected": "",
+            "enabled": true,
+            "source": "",
+            "notes": "",
+            "subtab": "misc",
+            "condition": "",
+            "_id": "b9107b83-2521-42bd-ba5f-77873f158428",
+            "max": 0,
+            "customValue": "",
+            "limitTo": ""
+          },
+          {
+            "name": "Human Stamina",
+            "modifier": "@abilities.con.value - (@abilities.con.mod * @details.level.value)",
+            "type": "racial",
+            "modifierType": "constant",
+            "effectType": "stamina-points",
+            "valueAffected": "",
+            "enabled": true,
+            "source": "",
+            "notes": "",
+            "subtab": "misc",
+            "condition": "",
+            "_id": "75df129e-7012-4bfd-b8ac-085d5b5d0460",
+            "max": 0,
+            "customValue": "",
+            "limitTo": ""
+          }
+        ],
+        "size": "medium",
+        "slug": "",
+        "source": "CRB pg. 44",
+        "subtype": "human"
+      },
+      "_stats": {
+        "coreVersion": "14.369",
+        "systemId": "sfrpg",
+        "systemVersion": "14.0.2",
+        "createdTime": 1796531026478,
+        "modifiedTime": 1796531038048,
+        "lastModifiedBy": "PGQVON34gJqsrGF4",
+        "compendiumSource": "Compendium.sfrpg.races.Item.AMBcyDZDtJ1OOzh3",
+        "duplicateSource": "Item.AMBcyDZDtJ1OOzh3",
+        "exportSource": null
+      },
+      "flags": {
+        "sf-alternity": {
+          "overlay": {
+            "enabled": true,
+            "version": 1
+          },
+          "skillPointCost": {
+            "enabled": false,
+            "category": "race",
+            "base": 0,
+            "multiplier": 1,
+            "isFlaw": false
+          },
+          "spells": {
+            "type": {
+              "fx": false,
+              "psionic": false
+            }
+          },
+          "species": {
+            "abilityRanges": {
+              "str": {
+                "min": 4,
+                "max": 14,
+                "formula": ""
+              },
+              "dex": {
+                "min": 4,
+                "max": 14,
+                "formula": ""
+              },
+              "con": {
+                "min": 4,
+                "max": 14,
+                "formula": ""
+              },
+              "int": {
+                "min": 4,
+                "max": 14,
+                "formula": ""
+              },
+              "wil": {
+                "min": 4,
+                "max": 14,
+                "formula": ""
+              },
+              "per": {
+                "min": 4,
+                "max": 14,
+                "formula": ""
+              }
+            },
+            "maxSkillPointsAdjustment": 6
+          },
+          "archetypes": {
+            "fxPowerFactor": 1,
+            "psionicPowerFactor": 1,
+            "fxTalentSkillPointCost": 0,
+            "psionicTalentSkillPointCost": 0
+          }
+        },
+        "sfrpg": {
+          "expanded": {
+            "WvOk8EzgQVPbHTCl": false,
+            "PGQVON34gJqsrGF4": false
+          }
+        },
+        "alternityd100-importer": {
+          "sourceItemType": "race",
+          "importedFromFoundryJson": true,
+          "compendiumSource": "Compendium.sf-alternity.sfa_items.Item.9fEeC7VKdf95Nkd9"
+        }
+      },
+      "_id": "cQrVxR5IqJlhs6EQ",
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0,
+        "PGQVON34gJqsrGF4": 3
+      }
+    },
+    {
+      "name": "Pistol, 9mm",
+      "type": "weapon",
+      "system": {
+        "description": {
+          "value": "<p>Pistol, 9mm imported from Core.</p>\n<ul>\n<li>Skill ID: 31</li>\n<li>Damage: d4+1w/d4+2w/d4m</li>\n<li>Range: 6/12/50</li>\n<li>Mode: F</li>\n</ul>",
+          "chat": "",
+          "short": "",
+          "unidentified": "",
+          "gmNotes": ""
+        },
+        "attributes": {
+          "ac": {
+            "value": ""
+          },
+          "customBuilt": false,
+          "dex": {
+            "mod": ""
+          },
+          "hardness": {
+            "value": ""
+          },
+          "hp": {
+            "max": "",
+            "value": null
+          },
+          "size": "medium",
+          "sturdy": true
+        },
+        "quantity": 1,
+        "bulk": "1",
+        "price": 300,
+        "equipped": true,
+        "weaponType": "smallA",
+        "range": {
+          "units": "ft",
+          "value": "15"
+        },
+        "capacity": {
+          "value": 0,
+          "max": 15
+        },
+        "damage": {
+          "parts": [
+            {
+              "name": "Ordinary (Wound)",
+              "formula": "1d4+1",
+              "types": {
+                "acid": false,
+                "cold": false,
+                "electricity": false,
+                "fire": false,
+                "sonic": false,
+                "bludgeoning": false,
+                "piercing": true,
+                "slashing": false,
+                "radiation": false,
+                "nonlethal": false,
+                "healing": false
+              },
+              "group": 1,
+              "isPrimarySection": true
+            },
+            {
+              "name": "Good (Wound)",
+              "formula": "1d4+2",
+              "types": {
+                "acid": false,
+                "cold": false,
+                "electricity": false,
+                "fire": false,
+                "sonic": false,
+                "bludgeoning": false,
+                "piercing": true,
+                "slashing": false,
+                "radiation": false,
+                "nonlethal": false,
+                "healing": false
+              },
+              "group": 1,
+              "isPrimarySection": true
+            },
+            {
+              "name": "Amazing (Mortal)",
+              "formula": "1d4 + 6",
+              "types": {
+                "acid": false,
+                "cold": false,
+                "electricity": false,
+                "fire": false,
+                "sonic": false,
+                "bludgeoning": false,
+                "piercing": true,
+                "slashing": false,
+                "radiation": false,
+                "nonlethal": false,
+                "healing": false
+              },
+              "group": 1,
+              "isPrimarySection": true
+            }
+          ],
+          "primaryGroup": null
+        },
+        "slug": "",
+        "modifiers": [
+          {
+            "name": "Good Quality Weapon",
+            "modifier": "+4",
+            "type": "untyped",
+            "modifierType": "constant",
+            "effectType": "all-damage",
+            "valueAffected": "",
+            "enabled": false,
+            "source": "",
+            "notes": "Good Weapon",
+            "subtab": "misc",
+            "condition": "",
+            "customValue": "",
+            "limitTo": "parent",
+            "_id": "4f2606da-4efc-4313-bbb8-3c1df14cfc2c",
+            "max": 0
+          },
+          {
+            "name": "Amazing Quality Weapon",
+            "modifier": "+8",
+            "type": "untyped",
+            "modifierType": "constant",
+            "effectType": "all-damage",
+            "valueAffected": "",
+            "enabled": false,
+            "source": "",
+            "notes": "Amazing Weapon",
+            "subtab": "misc",
+            "condition": "",
+            "customValue": "",
+            "limitTo": "parent",
+            "_id": "c2252d5b-7a25-467f-978c-b9e6a5b90b28",
+            "max": 0
+          }
+        ],
+        "source": "Core",
+        "level": 5,
+        "equippable": true,
+        "identified": true,
+        "isEquipment": true,
+        "proficient": true,
+        "weaponCategory": "uncategorized",
+        "actionType": "rwak",
+        "ability": "dex",
+        "actionTarget": "kac",
+        "usage": {
+          "per": "shot",
+          "value": 1
+        },
+        "properties": {
+          "harrying": {
+            "extension": "",
+            "value": false
+          },
+          "extinguish": {
+            "extension": "",
+            "value": true
+          }
+        },
+        "attackBonus": null,
+        "critical": {
+          "parts": [],
+          "effect": ""
+        },
+        "descriptors": {
+          "acid": false,
+          "air": false,
+          "auditory": false,
+          "calling": false,
+          "chaotic": false,
+          "charm": false,
+          "cold": false,
+          "compulsion": false,
+          "creation": false,
+          "curse": false,
+          "darkness": false,
+          "death": false,
+          "disease": false,
+          "earth": false,
+          "electricity": false,
+          "emotion": false,
+          "evil": false,
+          "fear": false,
+          "fire": false,
+          "force": false,
+          "good": false,
+          "healing": false,
+          "illusion": false,
+          "language-dependent": false,
+          "lawful": false,
+          "light": false,
+          "mind-affecting": false,
+          "pain": false,
+          "poison": false,
+          "polymorph": false,
+          "radiation": false,
+          "scrying": false,
+          "sense-dependent": false,
+          "shadow": false,
+          "sonic": false,
+          "summoning": false,
+          "teleportation": false,
+          "water": false
+        },
+        "formula": "",
+        "skillCheck": {
+          "dc": "",
+          "type": "",
+          "variable": false
+        },
+        "save": {
+          "dc": "",
+          "type": "",
+          "descriptor": "negate"
+        },
+        "activation": {
+          "cost": null,
+          "type": "action",
+          "condition": ""
+        },
+        "area": {
+          "effect": "",
+          "shapable": false,
+          "shape": "",
+          "units": "ft",
+          "value": ""
+        },
+        "duration": {
+          "units": "instantaneous",
+          "value": ""
+        },
+        "isActive": false,
+        "target": {
+          "value": ""
+        },
+        "uses": {
+          "max": "",
+          "per": "",
+          "value": null
+        },
+        "container": {
+          "contents": [],
+          "includeContentsInWealthCalculation": true,
+          "isOpen": true,
+          "storage": [
+            {
+              "acceptsType": [
+                "fusion"
+              ],
+              "affectsEncumbrance": true,
+              "amount": 0,
+              "subtype": "fusion",
+              "type": "slot",
+              "weightProperty": "level"
+            },
+            {
+              "acceptsType": [
+                "ammunition"
+              ],
+              "affectsEncumbrance": true,
+              "amount": 15,
+              "subtype": "ammunitionSlot",
+              "type": "slot",
+              "weightProperty": ""
+            }
+          ]
+        },
+        "ammunitionType": "",
+        "magic": false,
+        "quantityPerPack": 1,
+        "specialMaterials": {
+          "abysium": false,
+          "adamantine": false,
+          "coldiron": false,
+          "diatha": false,
+          "djezet": false,
+          "horacalcum": false,
+          "inubrix": false,
+          "khefak": false,
+          "noqual": false,
+          "nyblantine": false,
+          "purplecores": false,
+          "siccatite": false,
+          "silver": false,
+          "voidglass": false
+        },
+        "equippedBulkMultiplier": 1,
+        "special": "",
+        "chatFlavor": "",
+        "rollNotes": "",
+        "damageNotes": ""
+      },
+      "flags": {
+        "alternityd100-importer": {
+          "sourceItemType": "weapon",
+          "importedFromFoundryJson": true,
+          "compendiumSource": "Compendium.sf-alternity.sfa_items.Item.YJ2EmD36Vq1yf2Uf"
+        },
+        "sf-alternity": {
+          "overlay": {
+            "enabled": true,
+            "version": 1
+          },
+          "skillPointCost": {
+            "enabled": false,
+            "category": "weapon",
+            "base": 0,
+            "multiplier": 1,
+            "isFlaw": false
+          },
+          "species": {
+            "maxSkillPointsAdjustment": 0,
+            "abilityRanges": {
+              "str": {
+                "min": 0,
+                "max": 0,
+                "formula": ""
+              },
+              "dex": {
+                "min": 0,
+                "max": 0,
+                "formula": ""
+              },
+              "con": {
+                "min": 0,
+                "max": 0,
+                "formula": ""
+              },
+              "int": {
+                "min": 0,
+                "max": 0,
+                "formula": ""
+              },
+              "wil": {
+                "min": 0,
+                "max": 0,
+                "formula": ""
+              },
+              "per": {
+                "min": 0,
+                "max": 0,
+                "formula": ""
+              }
+            }
+          },
+          "spells": {
+            "type": {
+              "fx": false,
+              "psionic": false
+            }
+          },
+          "archetypes": {
+            "fxPowerFactor": 1,
+            "psionicPowerFactor": 1,
+            "fxTalentSkillPointCost": 0,
+            "psionicTalentSkillPointCost": 0
+          }
+        },
+        "sfrpg": {
+          "expanded": {
+            "PGQVON34gJqsrGF4": false
+          }
+        }
+      },
+      "img": "icons/weapons/guns/pistol-handgun-medium.webp",
+      "_stats": {
+        "coreVersion": "14.369",
+        "systemId": "sfrpg",
+        "systemVersion": "14.0.2",
+        "createdTime": 1796531026479,
+        "modifiedTime": 1796531038054,
+        "lastModifiedBy": "PGQVON34gJqsrGF4",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_id": "uef1HkOw7MON0PzP",
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0,
+        "PGQVON34gJqsrGF4": 3
+      }
+    },
+    {
+      "name": "Grenade, frag.",
+      "type": "weapon",
+      "system": {
+        "description": {
+          "value": "<p>Grenade, frag. imported from Core.</p><p>All targets within 2 meters of a frag grenade's explosion suffer Amazing damage (d6+2w); targets within 6 meters suffer Good damage (d4+2w); and targets within 10 meters suffer Ordinary damage (d4w). Anything farther than 10 meters away isn't affected by the blast.</p><ul><li><p>Damage: d4w/d4+2w/d6+2w</p></li><li><p>Range: Per STR</p></li><li><p>Mode: F</p></li></ul>",
+          "chat": "",
+          "short": "",
+          "unidentified": "",
+          "gmNotes": ""
+        },
+        "attributes": {
+          "ac": {
+            "value": ""
+          },
+          "customBuilt": false,
+          "dex": {
+            "mod": ""
+          },
+          "hardness": {
+            "value": ""
+          },
+          "hp": {
+            "max": "",
+            "value": null
+          },
+          "size": "medium",
+          "sturdy": true
+        },
+        "quantity": 1,
+        "bulk": "1",
+        "price": 75,
+        "equipped": true,
+        "weaponType": "grenade",
+        "range": {
+          "units": "ft",
+          "value": "@abilities.str.value * 3"
+        },
+        "capacity": {
+          "value": 0,
+          "max": 0
+        },
+        "damage": {
+          "parts": [
+            {
+              "name": "Ordinary (Wound)",
+              "formula": "1d4",
+              "types": {
+                "acid": false,
+                "cold": false,
+                "electricity": false,
+                "fire": false,
+                "sonic": false,
+                "bludgeoning": false,
+                "piercing": true,
+                "slashing": false,
+                "healing": false,
+                "radiation": false,
+                "nonlethal": false
+              },
+              "group": 1,
+              "isPrimarySection": true
+            },
+            {
+              "name": "Good (Wound)",
+              "formula": "1d4+2",
+              "types": {
+                "acid": false,
+                "cold": false,
+                "electricity": false,
+                "fire": false,
+                "sonic": false,
+                "bludgeoning": false,
+                "piercing": true,
+                "slashing": false,
+                "healing": false,
+                "radiation": false,
+                "nonlethal": false
+              },
+              "group": 2,
+              "isPrimarySection": true
+            },
+            {
+              "name": "Amazing (Wound)",
+              "formula": "1d6+2",
+              "types": {
+                "acid": false,
+                "cold": false,
+                "electricity": false,
+                "fire": false,
+                "sonic": false,
+                "bludgeoning": false,
+                "piercing": true,
+                "slashing": false,
+                "healing": false,
+                "radiation": false,
+                "nonlethal": false
+              },
+              "group": 3,
+              "isPrimarySection": true
+            }
+          ],
+          "primaryGroup": null
+        },
+        "slug": "",
+        "modifiers": [
+          {
+            "name": "Good Quality Weapon",
+            "modifier": "+4",
+            "type": "untyped",
+            "modifierType": "constant",
+            "effectType": "all-damage",
+            "valueAffected": "",
+            "enabled": true,
+            "source": "",
+            "notes": "Good Weapon",
+            "subtab": "misc",
+            "condition": "",
+            "customValue": "",
+            "limitTo": "parent",
+            "_id": "c58b9a10-4610-40a3-9577-bc10250b0df9",
+            "max": 0
+          },
+          {
+            "name": "Amazing Quality Weapon",
+            "modifier": "+8",
+            "type": "untyped",
+            "modifierType": "constant",
+            "effectType": "all-damage",
+            "valueAffected": "",
+            "enabled": false,
+            "source": "",
+            "notes": "Amazing Weapon",
+            "subtab": "misc",
+            "condition": "",
+            "customValue": "",
+            "limitTo": "parent",
+            "_id": "2958b544-f3f2-42bf-8c1f-89e8ac288e66",
+            "max": 0
+          }
+        ],
+        "source": "Core",
+        "level": 4,
+        "equippable": true,
+        "identified": true,
+        "isEquipment": true,
+        "proficient": true,
+        "weaponCategory": "uncategorized",
+        "actionType": "mwak",
+        "ability": "",
+        "actionTarget": "ac15",
+        "usage": {
+          "per": "",
+          "value": null
+        },
+        "properties": {
+          "harrying": {
+            "extension": "",
+            "value": false
+          },
+          "extinguish": {
+            "extension": "",
+            "value": false
+          },
+          "one": {
+            "value": false,
+            "extension": ""
+          },
+          "two": {
+            "value": false,
+            "extension": ""
+          },
+          "amm": {
+            "value": false,
+            "extension": ""
+          },
+          "aeon": {
+            "value": false,
+            "extension": ""
+          },
+          "analog": {
+            "value": false,
+            "extension": ""
+          },
+          "antibiological": {
+            "value": false,
+            "extension": ""
+          },
+          "archaic": {
+            "value": false,
+            "extension": ""
+          },
+          "aurora": {
+            "value": false,
+            "extension": ""
+          },
+          "automatic": {
+            "value": false,
+            "extension": ""
+          },
+          "blast": {
+            "value": false,
+            "extension": ""
+          },
+          "block": {
+            "value": false,
+            "extension": ""
+          },
+          "boost": {
+            "value": false,
+            "extension": ""
+          },
+          "breach": {
+            "value": false,
+            "extension": ""
+          },
+          "breakdown": {
+            "value": false,
+            "extension": ""
+          },
+          "bright": {
+            "value": false,
+            "extension": ""
+          },
+          "buttressing": {
+            "value": false,
+            "extension": ""
+          },
+          "cluster": {
+            "value": false,
+            "extension": ""
+          },
+          "conceal": {
+            "value": false,
+            "extension": ""
+          },
+          "deconstruct": {
+            "value": false,
+            "extension": ""
+          },
+          "deflect": {
+            "value": false,
+            "extension": ""
+          },
+          "disarm": {
+            "value": false,
+            "extension": ""
+          },
+          "double": {
+            "value": false,
+            "extension": ""
+          },
+          "drainCharge": {
+            "value": false,
+            "extension": ""
+          },
+          "echo": {
+            "value": false,
+            "extension": ""
+          },
+          "entangle": {
+            "value": false,
+            "extension": ""
+          },
+          "explode": {
+            "value": false,
+            "extension": ""
+          },
+          "feint": {
+            "value": false,
+            "extension": ""
+          },
+          "fiery": {
+            "value": false,
+            "extension": ""
+          },
+          "firstArc": {
+            "value": false,
+            "extension": ""
+          },
+          "flexibleLine": {
+            "value": false,
+            "extension": ""
+          },
+          "force": {
+            "value": false,
+            "extension": ""
+          },
+          "freeHands": {
+            "value": false,
+            "extension": ""
+          },
+          "fueled": {
+            "value": false,
+            "extension": ""
+          },
+          "gearArray": {
+            "value": false,
+            "extension": ""
+          },
+          "grapple": {
+            "value": false,
+            "extension": ""
+          },
+          "gravitation": {
+            "value": false,
+            "extension": ""
+          },
+          "guided": {
+            "value": false,
+            "extension": ""
+          },
+          "healing": {
+            "value": false,
+            "extension": ""
+          },
+          "holyWater": {
+            "value": false,
+            "extension": ""
+          },
+          "hybrid": {
+            "value": false,
+            "extension": ""
+          },
+          "hydrodynamic": {
+            "value": false,
+            "extension": ""
+          },
+          "ignite": {
+            "value": false,
+            "extension": ""
+          },
+          "indirect": {
+            "value": false,
+            "extension": ""
+          },
+          "injection": {
+            "value": false,
+            "extension": ""
+          },
+          "instrumental": {
+            "value": false,
+            "extension": ""
+          },
+          "integrated": {
+            "value": false,
+            "extension": ""
+          },
+          "line": {
+            "value": false,
+            "extension": ""
+          },
+          "living": {
+            "value": false,
+            "extension": ""
+          },
+          "lockdown": {
+            "value": false,
+            "extension": ""
+          },
+          "mind-affecting": {
+            "value": false,
+            "extension": ""
+          },
+          "mine": {
+            "value": false,
+            "extension": ""
+          },
+          "mire": {
+            "value": false,
+            "extension": ""
+          },
+          "modal": {
+            "value": false,
+            "extension": ""
+          },
+          "necrotic": {
+            "value": false,
+            "extension": ""
+          },
+          "nonlethal": {
+            "value": false,
+            "extension": ""
+          },
+          "operative": {
+            "value": false,
+            "extension": ""
+          },
+          "penetrating": {
+            "value": false,
+            "extension": ""
+          },
+          "polarize": {
+            "value": false,
+            "extension": ""
+          },
+          "polymorphic": {
+            "value": false,
+            "extension": ""
+          },
+          "powered": {
+            "value": false,
+            "extension": ""
+          },
+          "professional": {
+            "value": false,
+            "extension": ""
+          },
+          "propel": {
+            "value": false,
+            "extension": ""
+          },
+          "punchGun": {
+            "value": false,
+            "extension": ""
+          },
+          "qreload": {
+            "value": false,
+            "extension": ""
+          },
+          "radioactive": {
+            "value": false,
+            "extension": ""
+          },
+          "reach": {
+            "value": false,
+            "extension": ""
+          },
+          "recall": {
+            "value": false,
+            "extension": ""
+          },
+          "regrowth": {
+            "value": false,
+            "extension": ""
+          },
+          "relic": {
+            "value": false,
+            "extension": ""
+          },
+          "reposition": {
+            "value": false,
+            "extension": ""
+          },
+          "scramble": {
+            "value": false,
+            "extension": ""
+          },
+          "shape": {
+            "value": false,
+            "extension": ""
+          },
+          "shatter": {
+            "value": false,
+            "extension": ""
+          },
+          "shells": {
+            "value": false,
+            "extension": ""
+          },
+          "shield": {
+            "value": false,
+            "extension": ""
+          },
+          "sniper": {
+            "value": false,
+            "extension": ""
+          },
+          "stun": {
+            "value": false,
+            "extension": ""
+          },
+          "subtle": {
+            "value": false,
+            "extension": ""
+          },
+          "sunder": {
+            "value": false,
+            "extension": ""
+          },
+          "swarm": {
+            "value": false,
+            "extension": ""
+          },
+          "tail": {
+            "value": false,
+            "extension": ""
+          },
+          "teleportive": {
+            "value": false,
+            "extension": ""
+          },
+          "thought": {
+            "value": false,
+            "extension": ""
+          },
+          "throttle": {
+            "value": false,
+            "extension": ""
+          },
+          "thrown": {
+            "value": false,
+            "extension": ""
+          },
+          "thruster": {
+            "value": false,
+            "extension": ""
+          },
+          "trip": {
+            "value": false,
+            "extension": ""
+          },
+          "unbalancing": {
+            "value": false,
+            "extension": ""
+          },
+          "underwater": {
+            "value": false,
+            "extension": ""
+          },
+          "unwieldy": {
+            "value": false,
+            "extension": ""
+          },
+          "variantBoost": {
+            "value": false,
+            "extension": ""
+          },
+          "wideLine": {
+            "value": false,
+            "extension": ""
+          }
+        },
+        "attackBonus": -1,
+        "critical": {
+          "parts": [],
+          "effect": ""
+        },
+        "descriptors": {
+          "acid": false,
+          "air": false,
+          "auditory": false,
+          "calling": false,
+          "chaotic": false,
+          "charm": false,
+          "cold": false,
+          "compulsion": false,
+          "creation": false,
+          "curse": false,
+          "darkness": false,
+          "death": false,
+          "disease": false,
+          "earth": false,
+          "electricity": false,
+          "emotion": false,
+          "evil": false,
+          "fear": false,
+          "fire": false,
+          "force": false,
+          "good": false,
+          "healing": false,
+          "illusion": false,
+          "language-dependent": false,
+          "lawful": false,
+          "light": false,
+          "mind-affecting": false,
+          "pain": false,
+          "poison": false,
+          "polymorph": false,
+          "radiation": false,
+          "scrying": false,
+          "sense-dependent": false,
+          "shadow": false,
+          "sonic": false,
+          "summoning": false,
+          "teleportation": false,
+          "water": false
+        },
+        "formula": "",
+        "skillCheck": {
+          "dc": "",
+          "type": "",
+          "variable": false
+        },
+        "save": {
+          "dc": "",
+          "type": "",
+          "descriptor": "negate"
+        },
+        "activation": {
+          "cost": null,
+          "type": "action",
+          "condition": ""
+        },
+        "area": {
+          "effect": "burst",
+          "shapable": false,
+          "shape": "sphere",
+          "units": "ft",
+          "value": "25"
+        },
+        "duration": {
+          "units": "instantaneous",
+          "value": ""
+        },
+        "isActive": false,
+        "target": {
+          "value": ""
+        },
+        "uses": {
+          "max": "",
+          "per": "",
+          "value": null
+        },
+        "container": {
+          "contents": [],
+          "includeContentsInWealthCalculation": true,
+          "isOpen": true,
+          "storage": [
+            {
+              "acceptsType": [
+                "fusion"
+              ],
+              "affectsEncumbrance": true,
+              "amount": 0,
+              "subtype": "fusion",
+              "type": "slot",
+              "weightProperty": "level"
+            }
+          ]
+        },
+        "ammunitionType": "",
+        "magic": false,
+        "quantityPerPack": 1,
+        "specialMaterials": {
+          "abysium": false,
+          "adamantine": false,
+          "coldiron": false,
+          "diatha": false,
+          "djezet": false,
+          "horacalcum": false,
+          "inubrix": false,
+          "khefak": false,
+          "noqual": false,
+          "nyblantine": false,
+          "purplecores": false,
+          "siccatite": false,
+          "silver": false,
+          "voidglass": false
+        },
+        "equippedBulkMultiplier": 1,
+        "special": "",
+        "chatFlavor": "",
+        "rollNotes": "",
+        "damageNotes": ""
+      },
+      "flags": {
+        "alternityd100-importer": {
+          "sourceItemType": "weapon",
+          "importedFromFoundryJson": true,
+          "compendiumSource": "Compendium.sf-alternity.sfa_items.Item.DZgqDFPmd0CRhqsF"
+        },
+        "sf-alternity": {
+          "overlay": {
+            "enabled": true,
+            "version": 1
+          },
+          "skillPointCost": {
+            "enabled": false,
+            "category": "weapon",
+            "base": 0,
+            "multiplier": 1,
+            "isFlaw": false
+          },
+          "species": {
+            "maxSkillPointsAdjustment": 0,
+            "abilityRanges": {
+              "str": {
+                "min": 0,
+                "max": 0,
+                "formula": ""
+              },
+              "dex": {
+                "min": 0,
+                "max": 0,
+                "formula": ""
+              },
+              "con": {
+                "min": 0,
+                "max": 0,
+                "formula": ""
+              },
+              "int": {
+                "min": 0,
+                "max": 0,
+                "formula": ""
+              },
+              "wil": {
+                "min": 0,
+                "max": 0,
+                "formula": ""
+              },
+              "per": {
+                "min": 0,
+                "max": 0,
+                "formula": ""
+              }
+            }
+          },
+          "spells": {
+            "type": {
+              "fx": false,
+              "psionic": false
+            }
+          },
+          "archetypes": {
+            "fxPowerFactor": 1,
+            "psionicPowerFactor": 1,
+            "fxTalentSkillPointCost": 0,
+            "psionicTalentSkillPointCost": 0
+          }
+        },
+        "sfrpg": {
+          "expanded": {
+            "PGQVON34gJqsrGF4": false
+          }
+        }
+      },
+      "img": "icons/weapons/thrown/grenade-frag-green.webp",
+      "_stats": {
+        "coreVersion": "14.369",
+        "systemId": "sfrpg",
+        "systemVersion": "14.0.2",
+        "createdTime": 1796531026480,
+        "modifiedTime": 1796531038059,
+        "lastModifiedBy": "PGQVON34gJqsrGF4",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_id": "lEPKEGCj5efYZTU4",
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0,
+        "PGQVON34gJqsrGF4": 3
+      }
+    },
+    {
+      "name": "Combat knife",
+      "type": "weapon",
+      "system": {
+        "description": {
+          "value": "<p>Combat knife imported from Core.</p>\n<ul>\n<li>Skill ID: 12</li>\n<li>Damage: d4+1w/d4+2w/d4+3w</li>\n<li>Range: Per STR</li>\n<li>Mode: -</li>\n</ul>",
+          "chat": "",
+          "short": "",
+          "unidentified": "",
+          "gmNotes": ""
+        },
+        "attributes": {
+          "ac": {
+            "value": ""
+          },
+          "customBuilt": false,
+          "dex": {
+            "mod": ""
+          },
+          "hardness": {
+            "value": ""
+          },
+          "hp": {
+            "max": "",
+            "value": null
+          },
+          "size": "medium",
+          "sturdy": true
+        },
+        "quantity": 1,
+        "bulk": "1",
+        "price": 35,
+        "equipped": true,
+        "weaponType": "basicM",
+        "range": {
+          "units": "none",
+          "value": ""
+        },
+        "capacity": {
+          "value": 0,
+          "max": 0
+        },
+        "damage": {
+          "parts": [
+            {
+              "name": "Ordinary (Wound)",
+              "formula": "1d4+1 + @abilities.str.mod",
+              "types": {
+                "acid": false,
+                "cold": false,
+                "electricity": false,
+                "fire": false,
+                "sonic": false,
+                "bludgeoning": false,
+                "piercing": true,
+                "slashing": true,
+                "healing": false,
+                "radiation": false,
+                "nonlethal": false
+              },
+              "group": 1,
+              "isPrimarySection": true
+            },
+            {
+              "name": "Good (Wound)",
+              "formula": "1d4+2 + @abilities.str.mod",
+              "types": {
+                "acid": false,
+                "cold": false,
+                "electricity": false,
+                "fire": false,
+                "sonic": false,
+                "bludgeoning": false,
+                "piercing": true,
+                "slashing": true,
+                "healing": false,
+                "radiation": false,
+                "nonlethal": false
+              },
+              "group": 1,
+              "isPrimarySection": true
+            },
+            {
+              "name": "Amazing (Wound)",
+              "formula": "1d4+3 + @abilities.str.mod",
+              "types": {
+                "acid": false,
+                "cold": false,
+                "electricity": false,
+                "fire": false,
+                "sonic": false,
+                "bludgeoning": false,
+                "piercing": true,
+                "slashing": true,
+                "healing": false,
+                "radiation": false,
+                "nonlethal": false
+              },
+              "group": 1,
+              "isPrimarySection": true
+            }
+          ],
+          "primaryGroup": null
+        },
+        "slug": "",
+        "modifiers": [
+          {
+            "name": "Good Quality Weapon",
+            "modifier": "+4",
+            "type": "untyped",
+            "modifierType": "constant",
+            "effectType": "all-damage",
+            "valueAffected": "",
+            "enabled": false,
+            "source": "",
+            "notes": "Good Weapon",
+            "subtab": "misc",
+            "condition": "",
+            "customValue": "",
+            "limitTo": "parent",
+            "_id": "4f2606da-4efc-4313-bbb8-3c1df14cfc2c",
+            "max": 0
+          },
+          {
+            "name": "Amazing Quality Weapon",
+            "modifier": "+8",
+            "type": "untyped",
+            "modifierType": "constant",
+            "effectType": "all-damage",
+            "valueAffected": "",
+            "enabled": false,
+            "source": "",
+            "notes": "Amazing Weapon",
+            "subtab": "misc",
+            "condition": "",
+            "customValue": "",
+            "limitTo": "parent",
+            "_id": "c2252d5b-7a25-467f-978c-b9e6a5b90b28",
+            "max": 0
+          }
+        ],
+        "source": "Core",
+        "level": 5,
+        "equippable": true,
+        "identified": true,
+        "isEquipment": true,
+        "proficient": true,
+        "weaponCategory": "uncategorized",
+        "actionType": "mwak",
+        "ability": "",
+        "actionTarget": "kac",
+        "usage": {
+          "per": "",
+          "value": null
+        },
+        "properties": {
+          "harrying": {
+            "extension": "",
+            "value": false
+          },
+          "extinguish": {
+            "extension": "",
+            "value": false
+          }
+        },
+        "attackBonus": null,
+        "critical": {
+          "parts": [],
+          "effect": ""
+        },
+        "descriptors": {
+          "acid": false,
+          "air": false,
+          "auditory": false,
+          "calling": false,
+          "chaotic": false,
+          "charm": false,
+          "cold": false,
+          "compulsion": false,
+          "creation": false,
+          "curse": false,
+          "darkness": false,
+          "death": false,
+          "disease": false,
+          "earth": false,
+          "electricity": false,
+          "emotion": false,
+          "evil": false,
+          "fear": false,
+          "fire": false,
+          "force": false,
+          "good": false,
+          "healing": false,
+          "illusion": false,
+          "language-dependent": false,
+          "lawful": false,
+          "light": false,
+          "mind-affecting": false,
+          "pain": false,
+          "poison": false,
+          "polymorph": false,
+          "radiation": false,
+          "scrying": false,
+          "sense-dependent": false,
+          "shadow": false,
+          "sonic": false,
+          "summoning": false,
+          "teleportation": false,
+          "water": false
+        },
+        "formula": "",
+        "skillCheck": {
+          "dc": "",
+          "type": "",
+          "variable": false
+        },
+        "save": {
+          "dc": "",
+          "type": "",
+          "descriptor": "negate"
+        },
+        "activation": {
+          "cost": null,
+          "type": "action",
+          "condition": ""
+        },
+        "area": {
+          "effect": "",
+          "shapable": false,
+          "shape": "",
+          "units": "ft",
+          "value": ""
+        },
+        "duration": {
+          "units": "instantaneous",
+          "value": ""
+        },
+        "isActive": false,
+        "target": {
+          "value": ""
+        },
+        "uses": {
+          "max": "",
+          "per": "",
+          "value": null
+        },
+        "container": {
+          "contents": [],
+          "includeContentsInWealthCalculation": true,
+          "isOpen": true,
+          "storage": [
+            {
+              "acceptsType": [
+                "fusion"
+              ],
+              "affectsEncumbrance": true,
+              "amount": 0,
+              "subtype": "fusion",
+              "type": "slot",
+              "weightProperty": "level"
+            }
+          ]
+        },
+        "ammunitionType": "",
+        "magic": false,
+        "quantityPerPack": 1,
+        "specialMaterials": {
+          "abysium": false,
+          "adamantine": false,
+          "coldiron": false,
+          "diatha": false,
+          "djezet": false,
+          "horacalcum": false,
+          "inubrix": false,
+          "khefak": false,
+          "noqual": false,
+          "nyblantine": false,
+          "purplecores": false,
+          "siccatite": false,
+          "silver": false,
+          "voidglass": false
+        },
+        "equippedBulkMultiplier": 1,
+        "special": "",
+        "chatFlavor": "",
+        "rollNotes": "",
+        "damageNotes": ""
+      },
+      "flags": {
+        "alternityd100-importer": {
+          "sourceItemType": "weapon",
+          "importedFromFoundryJson": true,
+          "compendiumSource": "Compendium.sf-alternity.sfa_items.Item.KmtF5T7QCoYE3Yf7"
+        },
+        "sf-alternity": {
+          "overlay": {
+            "enabled": true,
+            "version": 1
+          },
+          "skillPointCost": {
+            "enabled": false,
+            "category": "weapon",
+            "base": 0,
+            "multiplier": 1,
+            "isFlaw": false
+          },
+          "species": {
+            "maxSkillPointsAdjustment": 0,
+            "abilityRanges": {
+              "str": {
+                "min": 0,
+                "max": 0,
+                "formula": ""
+              },
+              "dex": {
+                "min": 0,
+                "max": 0,
+                "formula": ""
+              },
+              "con": {
+                "min": 0,
+                "max": 0,
+                "formula": ""
+              },
+              "int": {
+                "min": 0,
+                "max": 0,
+                "formula": ""
+              },
+              "wil": {
+                "min": 0,
+                "max": 0,
+                "formula": ""
+              },
+              "per": {
+                "min": 0,
+                "max": 0,
+                "formula": ""
+              }
+            }
+          },
+          "spells": {
+            "type": {
+              "fx": false,
+              "psionic": false
+            }
+          },
+          "archetypes": {
+            "fxPowerFactor": 1,
+            "psionicPowerFactor": 1,
+            "fxTalentSkillPointCost": 0,
+            "psionicTalentSkillPointCost": 0
+          }
+        },
+        "sfrpg": {
+          "expanded": {
+            "PGQVON34gJqsrGF4": false
+          }
+        }
+      },
+      "img": "icons/weapons/daggers/knife-punch-grip.webp",
+      "_stats": {
+        "coreVersion": "14.369",
+        "systemId": "sfrpg",
+        "systemVersion": "14.0.2",
+        "createdTime": 1796531026481,
+        "modifiedTime": 1796531038065,
+        "lastModifiedBy": "PGQVON34gJqsrGF4",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_id": "YIyFgezI18F1GJ06",
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0,
+        "PGQVON34gJqsrGF4": 3
+      }
+    }
+  ],
+  "effects": [],
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "sfrpg",
+    "systemVersion": "14.0.2",
+    "createdTime": 1796531026019,
+    "modifiedTime": 1796531054271,
+    "lastModifiedBy": "PGQVON34gJqsrGF4",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": {
+      "worldId": "sf-echoes-of-volturnus",
+      "uuid": "Actor.Fdv2Bx342MGCZg0f",
+      "coreVersion": "14.369",
+      "systemId": "sfrpg",
+      "systemVersion": "14.0.2"
+    }
+  }
+}

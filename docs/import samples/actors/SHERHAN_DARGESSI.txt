@@ -1,0 +1,81 @@
+SHERHAN DARGESSI
+PICT GLADIATOR
+
+Level 11 human mutant Combat Spec
+STH 11
+DEX 13
+CON 13
+Durability: 13/13/7
+Movement: sprint 24, run 16, walk 6
+Reaction score: Ordinary/3
+Perks: Improved Fists of Iron, Tough As Nails
+
+Attacks
+Unarmed-power 14/7/3 d6+1s/d6+3s/d4+1w
+Combat knife
+Mass pistol
+
+Defenses
+Battle vest: d6-3 LI), d6-2 (HI), d4-2 (En)
+
+Skills
+Athletics |11]-climb (12], jump (13), Melee [11]-blade [16),
+Unarmed [11]-power /14); Acrobatics [13]-balance [14),
+dodge /14), Modern (13]-pistol 16; Vehicle Operation [13];
+Stamina |13]-endurance /15], resist pain (14], Knowledge
+[9]-language: Standard |10], Verge system: Lucullus [10),
+Security [9]-protocols (10], Awareness [11]-intuition (14]
+perception (12], Resolve [11]-physical [13], Interaction
+[9]-intimidate (11], taunt [10].
+This skill utilizes a -d4 base situation die.
+
+Mutations
+Improved reflexes (Ordinary): -1 bonus to action checks.
+Increased metabolism (Good):
+-2 bonus to Acrobatics, Athletic, Melee Weapons, Move-
+ment, and Unarmed Attack skill checks; +2 damage on any
+successful Unarmed Attack or Melee weapon skill check.
+Environmental sensitivity (Moderate):
++3 penalty to all skill and action checks when in areas of
+high gravity (G3 and higher).
+
+One of the best hand-to-hand fighters in Santiago, Sherhan
+Dargessi is the personal champion and bodyguard of King
+Steel. She is an athletic woman with unbelievable reflexas
+and an uncanny knack for surviving challenges. Like a silent
+angel of death, she stands at King Steel's right hand, striking
+down his enemies and killing for his amusement. Sherhan
+Dargessi is a borderline psychopath, barely restrained by
+her monstrous master.
+Sherhan atts as an assassin, bodyguard, troubleshooter,
+and second for King Steel. She avoids political duties or
+power plays; all she wants is someone to direct her mur-
+derous impulses, and King Steel's happy to do that. For all of
+his temper and shortsightedness, the current King Steel is an
+astute judge of character, and he understands perfectly what
+Sherhan can do for him. She's a weapon he can turn against
+his enemies
+Unknown to all but a few of the highest Pict leaders, Sher-
+han is a mutant, a street waif who was born with the ability
+to control her adrenal reflex. More than one challenger has
+died wondering what hit him when Sherhan went into her
+fighting rage.
+
+(+2)
+(+2)
+
+INT 9
+WIL 11
+PER 9
+Action check: 16+/15/7/3
+#Actions: 3
+Last resorts: 0
+
+[0)
+(+1)
+
+LI/O
+16/8/4 d4+2w/d4+3w/d4+4w LI/O
+15/7/3 d6w/d6+2w/d6m
+
+En/G

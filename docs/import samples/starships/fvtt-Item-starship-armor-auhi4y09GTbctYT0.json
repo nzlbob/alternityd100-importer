@@ -1,0 +1,122 @@
+{
+  "name": "Starship Armor",
+  "type": "starshipArmor",
+  "img": "systems/sfrpg/icons/default/metal-scales.svg",
+  "system": {
+    "slug": "",
+    "modifiers": [],
+    "source": "",
+    "description": {
+      "value": "",
+      "chat": "",
+      "short": "",
+      "unidentified": "",
+      "gmNotes": ""
+    },
+    "specialMaterials": {
+      "abysium": false,
+      "adamantine": false,
+      "coldiron": false,
+      "diatha": false,
+      "djezet": false,
+      "horacalcum": false,
+      "inubrix": false,
+      "khefak": false,
+      "noqual": false,
+      "nyblantine": false,
+      "purplecores": false,
+      "siccatite": false,
+      "silver": false,
+      "voidglass": false
+    },
+    "cost": null,
+    "costMultipliedBySize": false,
+    "armorBonus": null,
+    "targetLockPenalty": null,
+    "turnDistancePenalty": null
+  },
+  "effects": [],
+  "folder": null,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "sf-alternity": {
+      "overlay": {
+        "enabled": true,
+        "version": 1
+      },
+      "skillPointCost": {
+        "enabled": false,
+        "category": "starshipArmor",
+        "base": 0,
+        "multiplier": 1,
+        "isFlaw": false
+      },
+      "archetypes": {
+        "fxPowerFactor": 1,
+        "psionicPowerFactor": 1,
+        "fxTalentSkillPointCost": 0,
+        "psionicTalentSkillPointCost": 0
+      },
+      "species": {
+        "maxSkillPointsAdjustment": 0,
+        "abilityRanges": {
+          "str": {
+            "min": 0,
+            "max": 0,
+            "formula": ""
+          },
+          "dex": {
+            "min": 0,
+            "max": 0,
+            "formula": ""
+          },
+          "con": {
+            "min": 0,
+            "max": 0,
+            "formula": ""
+          },
+          "int": {
+            "min": 0,
+            "max": 0,
+            "formula": ""
+          },
+          "wil": {
+            "min": 0,
+            "max": 0,
+            "formula": ""
+          },
+          "per": {
+            "min": 0,
+            "max": 0,
+            "formula": ""
+          }
+        }
+      },
+      "spells": {
+        "type": {
+          "fx": false,
+          "psionic": false
+        }
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.365",
+    "systemId": "sfrpg",
+    "systemVersion": "14.0.2",
+    "createdTime": 1784941076349,
+    "modifiedTime": 1784941078405,
+    "lastModifiedBy": "WvOk8EzgQVPbHTCl",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": {
+      "worldId": "sfalternity-test-01",
+      "uuid": "Item.auhi4y09GTbctYT0",
+      "coreVersion": "14.365",
+      "systemId": "sfrpg",
+      "systemVersion": "14.0.2"
+    }
+  }
+}

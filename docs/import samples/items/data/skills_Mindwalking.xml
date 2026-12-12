@@ -1,0 +1,5 @@
+<?xml version="1.0" standalone="yes"?>
+<Skills Name="Mindwalking" PsiType="0">
+<Skill ID="186" GUID="{00000000-0000-0000-0000-000000000000}" Name="Psionics" StatID="4" Type="1" Custom="False" BroadID="69" BasePrice="2" Untrained="False" Multi="False" CustomName="False" Professions="M" Source="Mindwalking" Energy="" FXSource="0"/>
+<Skill ID="187" GUID="{00000000-0000-0000-0000-000000000000}" Name="Psionic Law" StatID="4" Type="1" Custom="False" BroadID="75" BasePrice="1" Untrained="False" Multi="False" CustomName="False" Professions="M" Source="Mindwalking" Energy="" FXSource="0"/>
+<Skill ID="188" GUID="{00000000-0000-0000-0000-000000000000}" Name="Psionics" StatID="4" Type="1" Custom="False" BroadID="79" BasePrice="3" Untrained="False" Multi="False" CustomName="False" Professions="M" Source="Mindwalking" Energy="" FXSource="0"/></Skills>

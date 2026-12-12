@@ -1,0 +1,94 @@
+{
+  "name": "Fire Control, Ordinary",
+  "type": "starshipComputer",
+  "img": "modules/alt_core/images/Ships/systems/1405.png",
+  "system": {
+    "attributes": {
+      "blank": false,
+      "source": "",
+      "pubnsource": "",
+      "availability": "com"
+    },
+    "activeDefense": false,
+    "status": "normal",
+    "cost": 0,
+    "price": null,
+    "pricePerBHP": 200000,
+    "costMultipliedBySize": false,
+    "pcu": 0,
+    "pcuBonus": 0,
+    "isPowered": true,
+    "pwrPerBHP": 0,
+    "overPowered": false,
+    "isPCUPerBHP": true,
+    "bhpCost": 1,
+    "location": "AL",
+    "progressLevel": "pl0",
+    "targetLockBonus": {
+      "radar": {
+        "value": 0
+      },
+      "laser": {
+        "value": 0
+      },
+      "mass": {
+        "value": 0
+      },
+      "thermal": {
+        "value": 0
+      },
+      "psi": {
+        "value": 0
+      }
+    },
+    "description": {
+      "chat": "",
+      "gmnotes": "",
+      "short": "",
+      "value": "<h3>Fire Control (PL 6-9)</h3>\n<p>A dedicated fire control computer adds a –1, –2, or –3 step bonus to attack rolls made with one weapon battery. A weapon battery is defined as all weapon installations that<br>are identical to each other. For example, a ship with three hypermass cannons, six plasma cannons, and one launch cell array could define three different batteries: the hypermass<br>cannons, the plasma cannons, and the launch cell array.</p>\n<p>Similarly, a ship armed with two launch racks could combine both under the same fire control computer. Large weapon systems require a more expensive fire control installation, although it doesn’t take any more hull points.</p>",
+      "unidentified": "",
+      "gmNotes": ""
+    },
+    "type": "",
+    "modifiers": [],
+    "modifier": -1,
+    "nodes": 0,
+    "source": "",
+    "pubnsource": "",
+    "availability": "",
+    "damage": {
+      "parts": []
+    },
+    "critical": {
+      "parts": []
+    },
+    "abilityMods": {
+      "parts": []
+    }
+  },
+  "effects": [],
+  "folder": null,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "core": {}
+  },
+  "_stats": {
+    "systemId": "Alternityd100",
+    "systemVersion": "0.648",
+    "coreVersion": "14.365",
+    "createdTime": 1784940186171,
+    "modifiedTime": 1784943643734,
+    "lastModifiedBy": "NYa3Jyp42ftwPd1O",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": {
+      "worldId": "echoes-of-volturnus",
+      "uuid": "Item.r9zJ1DIB0c1WH82S",
+      "coreVersion": "14.365",
+      "systemId": "Alternityd100",
+      "systemVersion": "0.648"
+    }
+  }
+}

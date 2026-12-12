@@ -1,0 +1,93 @@
+{
+  "name": "Fusion sacs",
+  "type": "starshipPowerCore",
+  "system": {
+    "attributes": {
+      "blank": false,
+      "source": "",
+      "pubnsource": "",
+      "availability": "com"
+    },
+    "activeDefense": false,
+    "status": "normal",
+    "cost": 0,
+    "price": null,
+    "pricePerBHP": 200000,
+    "costMultipliedBySize": false,
+    "pcu": 3,
+    "pcuBonus": 0,
+    "isPowered": true,
+    "pwrPerBHP": true,
+    "overPowered": false,
+    "isPCUPerBHP": false,
+    "bhpCost": 2.75,
+    "location": "FC",
+    "progressLevel": "pl0",
+    "targetLockBonus": {
+      "radar": {
+        "value": 0
+      },
+      "laser": {
+        "value": 0
+      },
+      "mass": {
+        "value": 0
+      },
+      "thermal": {
+        "value": 0
+      },
+      "psi": {
+        "value": 0
+      }
+    },
+    "description": {
+      "chat": "",
+      "gmnotes": "",
+      "short": "",
+      "value": "<p style=\"\">Alien version of a fusion generator harnesses the power of nuclear fusion to create shipboard power. A containment device “bottles” the reaction in magnetic fields, since the generator’s core burns at temperatures as hot as the surface of a star. Fortunately, most fusion generators are designed to fail-safe in the event of damage. The fusion generator uses hydrogen for fuel, but like the cold fusion reactor, this is often stored as water.</p>",
+      "unidentified": "",
+      "gmNotes": ""
+    },
+    "type": "",
+    "modifiers": [],
+    "supportedSizes": [],
+    "source": "",
+    "pubnsource": "",
+    "availability": "",
+    "damage": {
+      "parts": []
+    },
+    "critical": {
+      "parts": []
+    },
+    "abilityMods": {
+      "parts": []
+    }
+  },
+  "img": "http://games.chruker.dk/eve_online/graphics/icons/70.png",
+  "effects": [],
+  "folder": null,
+  "flags": {
+    "core": {}
+  },
+  "_stats": {
+    "systemId": "Alternityd100",
+    "systemVersion": "0.648",
+    "coreVersion": "14.365",
+    "createdTime": 1784943610798,
+    "modifiedTime": 1784943636051,
+    "lastModifiedBy": "NYa3Jyp42ftwPd1O",
+    "exportSource": {
+      "worldId": "echoes-of-volturnus",
+      "uuid": "Item.MN1zfixrRmeo3Ie2",
+      "coreVersion": "14.365",
+      "systemId": "Alternityd100",
+      "systemVersion": "0.648"
+    },
+    "compendiumSource": "Compendium.alt_core.starshipcomp.Item.B0w1fMV9enunAVii",
+    "duplicateSource": "Item.B0w1fMV9enunAVii"
+  },
+  "ownership": {
+    "default": 0
+  }
+}

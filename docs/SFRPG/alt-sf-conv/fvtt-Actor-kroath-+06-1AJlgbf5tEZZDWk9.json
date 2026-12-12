@@ -1,0 +1,2582 @@
+{
+  "name": "Kroath +06",
+  "type": "character",
+  "img": "modules/echos-of-volturnus/images/tokens/xeno/externals/Kroath_T_06.webp",
+  "folder": null,
+  "system": {
+    "abilities": {
+      "str": {
+        "base": 11,
+        "damage": null,
+        "drain": null,
+        "userPenalty": null
+      },
+      "dex": {
+        "base": 10,
+        "damage": null,
+        "drain": null,
+        "userPenalty": null
+      },
+      "con": {
+        "base": 11,
+        "damage": null,
+        "drain": null,
+        "userPenalty": null
+      },
+      "int": {
+        "base": 10,
+        "damage": null,
+        "drain": null,
+        "userPenalty": null
+      },
+      "wis": {
+        "base": 10,
+        "damage": null,
+        "drain": null,
+        "userPenalty": null
+      },
+      "cha": {
+        "base": 10,
+        "damage": null,
+        "drain": null,
+        "userPenalty": null
+      }
+    },
+    "details": {
+      "biography": {
+        "genderPronouns": "male",
+        "age": "",
+        "dateOfBirth": "",
+        "deity": "",
+        "fullBodyImage": "systems/sfrpg/images/mystery-body.webp",
+        "gmNotes": "",
+        "height": "",
+        "homeWorld": "",
+        "otherVisuals": "",
+        "public": "",
+        "value": "",
+        "weight": ""
+      },
+      "alignment": "",
+      "cl": {
+        "value": null
+      },
+      "race": "Kroath",
+      "theme": "",
+      "xp": {
+        "value": 0
+      }
+    },
+    "slug": "",
+    "modifiers": [],
+    "attributes": {
+      "hp": {
+        "max": 0,
+        "temp": null,
+        "value": 0
+      },
+      "speed": {
+        "land": {
+          "base": 30
+        },
+        "flying": {
+          "base": 0,
+          "baseManeuverability": 0
+        },
+        "swimming": {
+          "base": 0
+        },
+        "burrowing": {
+          "base": 0
+        },
+        "climbing": {
+          "base": 0
+        },
+        "special": "",
+        "mainMovement": "land"
+      },
+      "arms": 2,
+      "init": {
+        "value": 0
+      },
+      "reach": "",
+      "space": "",
+      "fort": {
+        "misc": 0
+      },
+      "reflex": {
+        "misc": 0
+      },
+      "will": {
+        "misc": 0
+      },
+      "spellcasting": "",
+      "rp": {
+        "max": 0,
+        "value": 0
+      },
+      "sp": {
+        "max": 0,
+        "value": 0
+      }
+    },
+    "currency": {
+      "credit": 0,
+      "upb": 0
+    },
+    "skills": {
+      "acr": {
+        "ability": "dex",
+        "hasArmorCheckPenalty": true,
+        "isTrainedOnly": false,
+        "ranks": 1,
+        "enabled": true,
+        "misc": 0,
+        "notes": "",
+        "subname": "",
+        "value": 0
+      },
+      "ath": {
+        "ability": "str",
+        "hasArmorCheckPenalty": true,
+        "isTrainedOnly": false,
+        "ranks": 1,
+        "enabled": true,
+        "misc": 0,
+        "notes": "",
+        "subname": "",
+        "value": 0
+      },
+      "blu": {
+        "ability": "cha",
+        "hasArmorCheckPenalty": false,
+        "isTrainedOnly": false,
+        "ranks": 1,
+        "enabled": true,
+        "misc": 0,
+        "notes": "",
+        "subname": "",
+        "value": 0
+      },
+      "com": {
+        "ability": "int",
+        "hasArmorCheckPenalty": false,
+        "isTrainedOnly": false,
+        "ranks": 1,
+        "enabled": true,
+        "misc": 0,
+        "notes": "",
+        "subname": "",
+        "value": 0
+      },
+      "cul": {
+        "ability": "int",
+        "hasArmorCheckPenalty": false,
+        "isTrainedOnly": true,
+        "ranks": 1,
+        "enabled": true,
+        "misc": 0,
+        "notes": "",
+        "subname": "",
+        "value": 0
+      },
+      "dip": {
+        "ability": "cha",
+        "hasArmorCheckPenalty": false,
+        "isTrainedOnly": false,
+        "ranks": 1,
+        "enabled": true,
+        "misc": 0,
+        "notes": "",
+        "subname": "",
+        "value": 0
+      },
+      "dis": {
+        "ability": "cha",
+        "hasArmorCheckPenalty": false,
+        "isTrainedOnly": false,
+        "ranks": 0,
+        "enabled": false,
+        "misc": 0,
+        "notes": "",
+        "subname": "",
+        "value": 0
+      },
+      "eng": {
+        "ability": "int",
+        "hasArmorCheckPenalty": false,
+        "isTrainedOnly": true,
+        "ranks": 1,
+        "enabled": true,
+        "misc": 0,
+        "notes": "",
+        "subname": "",
+        "value": 0
+      },
+      "int": {
+        "ability": "cha",
+        "hasArmorCheckPenalty": false,
+        "isTrainedOnly": false,
+        "ranks": 0,
+        "enabled": false,
+        "misc": 0,
+        "notes": "",
+        "subname": "",
+        "value": 0
+      },
+      "lsc": {
+        "ability": "int",
+        "hasArmorCheckPenalty": false,
+        "isTrainedOnly": true,
+        "ranks": 1,
+        "enabled": true,
+        "misc": 0,
+        "notes": "",
+        "subname": "",
+        "value": 0
+      },
+      "med": {
+        "ability": "int",
+        "hasArmorCheckPenalty": false,
+        "isTrainedOnly": true,
+        "ranks": 1,
+        "enabled": true,
+        "misc": 0,
+        "notes": "",
+        "subname": "",
+        "value": 0
+      },
+      "mys": {
+        "ability": "wis",
+        "hasArmorCheckPenalty": false,
+        "isTrainedOnly": true,
+        "ranks": 0,
+        "enabled": false,
+        "misc": 0,
+        "notes": "",
+        "subname": "",
+        "value": 0
+      },
+      "per": {
+        "ability": "wis",
+        "hasArmorCheckPenalty": false,
+        "isTrainedOnly": false,
+        "ranks": 1,
+        "enabled": true,
+        "misc": 0,
+        "notes": "",
+        "subname": "",
+        "value": 0
+      },
+      "phs": {
+        "ability": "int",
+        "hasArmorCheckPenalty": false,
+        "isTrainedOnly": true,
+        "ranks": 1,
+        "enabled": true,
+        "misc": 0,
+        "notes": "",
+        "subname": "",
+        "value": 0
+      },
+      "pil": {
+        "ability": "dex",
+        "hasArmorCheckPenalty": false,
+        "isTrainedOnly": false,
+        "ranks": 1,
+        "enabled": true,
+        "misc": 0,
+        "notes": "",
+        "subname": "",
+        "value": 0
+      },
+      "pro": {
+        "ability": "int",
+        "hasArmorCheckPenalty": false,
+        "isTrainedOnly": true,
+        "ranks": 0,
+        "enabled": false,
+        "misc": 0,
+        "notes": "",
+        "subname": "",
+        "value": 0
+      },
+      "sen": {
+        "ability": "wis",
+        "hasArmorCheckPenalty": false,
+        "isTrainedOnly": false,
+        "ranks": 0,
+        "enabled": false,
+        "misc": 0,
+        "notes": "",
+        "subname": "",
+        "value": 0
+      },
+      "sle": {
+        "ability": "dex",
+        "hasArmorCheckPenalty": true,
+        "isTrainedOnly": true,
+        "ranks": 0,
+        "enabled": false,
+        "misc": 0,
+        "notes": "",
+        "subname": "",
+        "value": 0
+      },
+      "ste": {
+        "ability": "dex",
+        "hasArmorCheckPenalty": true,
+        "isTrainedOnly": false,
+        "ranks": 1,
+        "enabled": true,
+        "misc": 0,
+        "notes": "",
+        "subname": "",
+        "value": 0
+      },
+      "sur": {
+        "ability": "wis",
+        "hasArmorCheckPenalty": false,
+        "isTrainedOnly": false,
+        "ranks": 1,
+        "enabled": true,
+        "misc": 0,
+        "notes": "",
+        "subname": "",
+        "value": 0
+      },
+      "pro970": {
+        "ranks": 0,
+        "ability": "str",
+        "enabled": true,
+        "hasArmorCheckPenalty": false,
+        "isTrainedOnly": false,
+        "misc": 0,
+        "notes": "",
+        "value": 0,
+        "subname": "Basic Melee"
+      },
+      "pro971": {
+        "ranks": 0,
+        "ability": "str",
+        "enabled": true,
+        "hasArmorCheckPenalty": false,
+        "isTrainedOnly": false,
+        "misc": 0,
+        "notes": "",
+        "value": 0,
+        "subname": "Advanced Melee"
+      },
+      "pro972": {
+        "ranks": 0,
+        "ability": "dex",
+        "enabled": true,
+        "hasArmorCheckPenalty": false,
+        "isTrainedOnly": false,
+        "misc": 0,
+        "notes": "",
+        "value": 0,
+        "subname": "Small Arms"
+      },
+      "pro973": {
+        "ranks": 0,
+        "ability": "dex",
+        "enabled": true,
+        "hasArmorCheckPenalty": false,
+        "isTrainedOnly": false,
+        "misc": 0,
+        "notes": "",
+        "value": 0,
+        "subname": "Long Arms"
+      },
+      "pro974": {
+        "ranks": 0,
+        "ability": "str",
+        "enabled": true,
+        "hasArmorCheckPenalty": false,
+        "isTrainedOnly": false,
+        "misc": 0,
+        "notes": "",
+        "value": 0,
+        "subname": "Heavy Weapons"
+      },
+      "pro975": {
+        "ranks": 0,
+        "ability": "dex",
+        "enabled": true,
+        "hasArmorCheckPenalty": false,
+        "isTrainedOnly": false,
+        "misc": 0,
+        "notes": "",
+        "value": 0,
+        "subname": "Sniper Weapons"
+      },
+      "pro976": {
+        "ranks": 0,
+        "ability": "dex",
+        "enabled": true,
+        "hasArmorCheckPenalty": false,
+        "isTrainedOnly": false,
+        "misc": 0,
+        "notes": "",
+        "value": 0,
+        "subname": "Grenades"
+      },
+      "pro977": {
+        "ranks": 0,
+        "ability": "dex",
+        "enabled": true,
+        "hasArmorCheckPenalty": false,
+        "isTrainedOnly": false,
+        "misc": 0,
+        "notes": "",
+        "value": 0,
+        "subname": "Ranged Weapons"
+      },
+      "pro978": {
+        "ranks": 0,
+        "ability": "dex",
+        "enabled": true,
+        "hasArmorCheckPenalty": false,
+        "isTrainedOnly": false,
+        "misc": 0,
+        "notes": "",
+        "value": 0,
+        "subname": "Spell Weapons"
+      }
+    },
+    "traits": {
+      "ci": {
+        "custom": "",
+        "value": []
+      },
+      "di": {
+        "custom": "",
+        "value": []
+      },
+      "dv": {
+        "custom": "",
+        "value": []
+      },
+      "languages": {
+        "custom": "",
+        "value": []
+      },
+      "senses": "",
+      "size": "medium",
+      "sr": 0,
+      "armorProf": {
+        "custom": "",
+        "value": []
+      },
+      "weaponProf": {
+        "custom": "",
+        "value": []
+      }
+    },
+    "conditions": {
+      "asleep": false,
+      "bleeding": false,
+      "blinded": false,
+      "broken": false,
+      "burning": false,
+      "confused": false,
+      "cowering": false,
+      "dazed": false,
+      "dazzled": false,
+      "dead": false,
+      "deafened": false,
+      "dying": false,
+      "encumbered": false,
+      "entangled": false,
+      "exhausted": false,
+      "fascinated": false,
+      "fatigued": false,
+      "flat-footed": false,
+      "frightened": false,
+      "grappled": false,
+      "helpless": false,
+      "invisible": false,
+      "nauseated": false,
+      "off-kilter": false,
+      "off-target": false,
+      "overburdened": false,
+      "panicked": false,
+      "paralyzed": false,
+      "pinned": false,
+      "prone": false,
+      "shaken": false,
+      "sickened": false,
+      "stable": false,
+      "staggered": false,
+      "stunned": false,
+      "unconscious": false
+    },
+    "spells": {
+      "spell0": {
+        "value": 0,
+        "max": 0,
+        "perClass": {}
+      },
+      "spell1": {
+        "value": 0,
+        "max": 0,
+        "perClass": {}
+      },
+      "spell2": {
+        "value": 0,
+        "max": 0,
+        "perClass": {}
+      },
+      "spell3": {
+        "value": 0,
+        "max": 0,
+        "perClass": {}
+      },
+      "spell4": {
+        "value": 0,
+        "max": 0,
+        "perClass": {}
+      },
+      "spell5": {
+        "value": 0,
+        "max": 0,
+        "perClass": {}
+      },
+      "spell6": {
+        "value": 0,
+        "max": 0,
+        "perClass": {}
+      }
+    },
+    "options": {
+      "hideUntrained": false
+    }
+  },
+  "flags": {
+    "alternityd100-importer": {
+      "sourceFormat": "foundry-json",
+      "importedAt": "2026-06-20T07:36:30.298Z",
+      "sourceSystemId": "Alternityd100",
+      "sourceActorType": "character",
+      "warnings": [
+        "Matched race Kroath to SFRPG compendium entry.",
+        "Skipped unsupported embedded item Kroath (equipment) during SFRPG JSON import.",
+        "Skipped unsupported embedded item Filiment Chain (weapon) during SFRPG JSON import.",
+        "Skipped unsupported embedded item Kroath Claws (weapon) during SFRPG JSON import.",
+        "Skipped unsupported embedded item Rifle, Dark Plasma (weapon) during SFRPG JSON import.",
+        "Skipped unsupported embedded item Trigun, Dark Plasma (weapon) during SFRPG JSON import.",
+        "Synthesized class item from profession combatspec."
+      ]
+    },
+    "sf-alternity": {
+      "overlay": {
+        "enabled": true,
+        "version": 1
+      },
+      "skills": {
+        "acr": {
+          "ranks": 1,
+          "ability": "dex",
+          "enabled": true,
+          "hasArmorCheckPenalty": true,
+          "isTrainedOnly": false,
+          "misc": 0,
+          "notes": "",
+          "subname": "",
+          "value": 0,
+          "rolledMods": null,
+          "min": 0,
+          "tooltip": [
+            "Skill Ranks: +1",
+            "Ability Modifier: 0 (Dex)"
+          ],
+          "mod": 1,
+          "rollTooltip": [
+            "Skill Ranks: +1",
+            "Ability Modifier: 0 (Dex)"
+          ],
+          "abilityLabel": "Dex",
+          "icon": "<i class=\"far fa-circle\"></i>",
+          "label": "Acrobatics",
+          "hover": ""
+        },
+        "ath": {
+          "ranks": 1,
+          "ability": "str",
+          "enabled": true,
+          "hasArmorCheckPenalty": true,
+          "isTrainedOnly": false,
+          "misc": 0,
+          "notes": "",
+          "subname": "",
+          "value": 0,
+          "rolledMods": null,
+          "min": 0,
+          "tooltip": [
+            "Skill Ranks: +1",
+            "Ability Modifier: 0 (Str)"
+          ],
+          "mod": 1,
+          "rollTooltip": [
+            "Skill Ranks: +1",
+            "Ability Modifier: 0 (Str)"
+          ],
+          "abilityLabel": "Str",
+          "icon": "<i class=\"far fa-circle\"></i>",
+          "label": "Athletics",
+          "hover": ""
+        },
+        "blu": {
+          "ranks": 1,
+          "ability": "cha",
+          "enabled": true,
+          "hasArmorCheckPenalty": false,
+          "isTrainedOnly": false,
+          "misc": 0,
+          "notes": "",
+          "subname": "",
+          "value": 0,
+          "rolledMods": null,
+          "min": 0,
+          "tooltip": [
+            "Skill Ranks: +1",
+            "Ability Modifier: 0 (Cha)"
+          ],
+          "mod": 1,
+          "rollTooltip": [
+            "Skill Ranks: +1",
+            "Ability Modifier: 0 (Cha)"
+          ],
+          "abilityLabel": "Cha",
+          "icon": "<i class=\"far fa-circle\"></i>",
+          "label": "Bluff",
+          "hover": ""
+        },
+        "com": {
+          "ranks": 1,
+          "ability": "int",
+          "enabled": true,
+          "hasArmorCheckPenalty": false,
+          "isTrainedOnly": false,
+          "misc": 0,
+          "notes": "",
+          "subname": "",
+          "value": 0,
+          "rolledMods": null,
+          "min": 0,
+          "tooltip": [
+            "Skill Ranks: +1",
+            "Ability Modifier: 0 (Int)"
+          ],
+          "mod": 1,
+          "rollTooltip": [
+            "Skill Ranks: +1",
+            "Ability Modifier: 0 (Int)"
+          ],
+          "abilityLabel": "Int",
+          "icon": "<i class=\"far fa-circle\"></i>",
+          "label": "Computers",
+          "hover": ""
+        },
+        "cul": {
+          "ranks": 1,
+          "ability": "int",
+          "enabled": true,
+          "hasArmorCheckPenalty": false,
+          "isTrainedOnly": true,
+          "misc": 0,
+          "notes": "",
+          "subname": "",
+          "value": 0,
+          "rolledMods": null,
+          "min": 0,
+          "tooltip": [
+            "Skill Ranks: +1",
+            "Ability Modifier: 0 (Int)"
+          ],
+          "mod": 1,
+          "rollTooltip": [
+            "Skill Ranks: +1",
+            "Ability Modifier: 0 (Int)"
+          ],
+          "abilityLabel": "Int",
+          "icon": "<i class=\"far fa-circle\"></i>",
+          "label": "Culture",
+          "hover": ""
+        },
+        "dip": {
+          "ranks": 1,
+          "ability": "cha",
+          "enabled": true,
+          "hasArmorCheckPenalty": false,
+          "isTrainedOnly": false,
+          "misc": 0,
+          "notes": "",
+          "subname": "",
+          "value": 0,
+          "rolledMods": null,
+          "min": 0,
+          "tooltip": [
+            "Skill Ranks: +1",
+            "Ability Modifier: 0 (Cha)"
+          ],
+          "mod": 1,
+          "rollTooltip": [
+            "Skill Ranks: +1",
+            "Ability Modifier: 0 (Cha)"
+          ],
+          "abilityLabel": "Cha",
+          "icon": "<i class=\"far fa-circle\"></i>",
+          "label": "Diplomacy",
+          "hover": ""
+        },
+        "dis": {
+          "ranks": 0,
+          "ability": "cha",
+          "enabled": false,
+          "hasArmorCheckPenalty": false,
+          "isTrainedOnly": false,
+          "misc": 0,
+          "notes": "",
+          "subname": "",
+          "value": 0,
+          "rolledMods": null,
+          "min": 0,
+          "tooltip": [
+            "Ability Modifier: 0 (Cha)"
+          ],
+          "mod": 0,
+          "rollTooltip": [
+            "Ability Modifier: 0 (Cha)"
+          ],
+          "abilityLabel": "Cha",
+          "icon": "<i class=\"far fa-circle\"></i>",
+          "label": "Disguise",
+          "hover": ""
+        },
+        "eng": {
+          "ranks": 1,
+          "ability": "int",
+          "enabled": true,
+          "hasArmorCheckPenalty": false,
+          "isTrainedOnly": true,
+          "misc": 0,
+          "notes": "",
+          "subname": "",
+          "value": 0,
+          "rolledMods": null,
+          "min": 0,
+          "tooltip": [
+            "Skill Ranks: +1",
+            "Ability Modifier: 0 (Int)"
+          ],
+          "mod": 1,
+          "rollTooltip": [
+            "Skill Ranks: +1",
+            "Ability Modifier: 0 (Int)"
+          ],
+          "abilityLabel": "Int",
+          "icon": "<i class=\"far fa-circle\"></i>",
+          "label": "Engineering",
+          "hover": ""
+        },
+        "int": {
+          "ranks": 0,
+          "ability": "cha",
+          "enabled": false,
+          "hasArmorCheckPenalty": false,
+          "isTrainedOnly": false,
+          "misc": 0,
+          "notes": "",
+          "subname": "",
+          "value": 0,
+          "rolledMods": null,
+          "min": 0,
+          "tooltip": [
+            "Ability Modifier: 0 (Cha)"
+          ],
+          "mod": 0,
+          "rollTooltip": [
+            "Ability Modifier: 0 (Cha)"
+          ],
+          "abilityLabel": "Cha",
+          "icon": "<i class=\"far fa-circle\"></i>",
+          "label": "Intimidate",
+          "hover": ""
+        },
+        "lsc": {
+          "ranks": 1,
+          "ability": "int",
+          "enabled": true,
+          "hasArmorCheckPenalty": false,
+          "isTrainedOnly": true,
+          "misc": 0,
+          "notes": "",
+          "subname": "",
+          "value": 0,
+          "rolledMods": null,
+          "min": 0,
+          "tooltip": [
+            "Skill Ranks: +1",
+            "Ability Modifier: 0 (Int)"
+          ],
+          "mod": 1,
+          "rollTooltip": [
+            "Skill Ranks: +1",
+            "Ability Modifier: 0 (Int)"
+          ],
+          "abilityLabel": "Int",
+          "icon": "<i class=\"far fa-circle\"></i>",
+          "label": "Life Science",
+          "hover": ""
+        },
+        "med": {
+          "ranks": 1,
+          "ability": "int",
+          "enabled": true,
+          "hasArmorCheckPenalty": false,
+          "isTrainedOnly": true,
+          "misc": 0,
+          "notes": "",
+          "subname": "",
+          "value": 0,
+          "rolledMods": null,
+          "min": 0,
+          "tooltip": [
+            "Skill Ranks: +1",
+            "Ability Modifier: 0 (Int)"
+          ],
+          "mod": 1,
+          "rollTooltip": [
+            "Skill Ranks: +1",
+            "Ability Modifier: 0 (Int)"
+          ],
+          "abilityLabel": "Int",
+          "icon": "<i class=\"far fa-circle\"></i>",
+          "label": "Medicine",
+          "hover": ""
+        },
+        "mys": {
+          "ranks": 0,
+          "ability": "wis",
+          "enabled": false,
+          "hasArmorCheckPenalty": false,
+          "isTrainedOnly": true,
+          "misc": 0,
+          "notes": "",
+          "subname": "",
+          "value": 0,
+          "rolledMods": null,
+          "min": 0,
+          "tooltip": [
+            "Ability Modifier: 0 (Wis)"
+          ],
+          "mod": 0,
+          "rollTooltip": [
+            "Ability Modifier: 0 (Wis)"
+          ],
+          "abilityLabel": "Wis",
+          "icon": "<i class=\"far fa-circle\"></i>",
+          "label": "Mysticism",
+          "hover": ""
+        },
+        "per": {
+          "ranks": 1,
+          "ability": "wis",
+          "enabled": true,
+          "hasArmorCheckPenalty": false,
+          "isTrainedOnly": false,
+          "misc": 0,
+          "notes": "",
+          "subname": "",
+          "value": 0,
+          "rolledMods": null,
+          "min": 0,
+          "tooltip": [
+            "Skill Ranks: +1",
+            "Ability Modifier: 0 (Wis)"
+          ],
+          "mod": 1,
+          "rollTooltip": [
+            "Skill Ranks: +1",
+            "Ability Modifier: 0 (Wis)"
+          ],
+          "abilityLabel": "Wis",
+          "icon": "<i class=\"far fa-circle\"></i>",
+          "label": "Perception",
+          "hover": ""
+        },
+        "phs": {
+          "ranks": 1,
+          "ability": "int",
+          "enabled": true,
+          "hasArmorCheckPenalty": false,
+          "isTrainedOnly": true,
+          "misc": 0,
+          "notes": "",
+          "subname": "",
+          "value": 0,
+          "rolledMods": null,
+          "min": 0,
+          "tooltip": [
+            "Skill Ranks: +1",
+            "Ability Modifier: 0 (Int)"
+          ],
+          "mod": 1,
+          "rollTooltip": [
+            "Skill Ranks: +1",
+            "Ability Modifier: 0 (Int)"
+          ],
+          "abilityLabel": "Int",
+          "icon": "<i class=\"far fa-circle\"></i>",
+          "label": "Physical Science",
+          "hover": ""
+        },
+        "pil": {
+          "ranks": 1,
+          "ability": "dex",
+          "enabled": true,
+          "hasArmorCheckPenalty": false,
+          "isTrainedOnly": false,
+          "misc": 0,
+          "notes": "",
+          "subname": "",
+          "value": 0,
+          "rolledMods": null,
+          "min": 0,
+          "tooltip": [
+            "Skill Ranks: +1",
+            "Ability Modifier: 0 (Dex)"
+          ],
+          "mod": 1,
+          "rollTooltip": [
+            "Skill Ranks: +1",
+            "Ability Modifier: 0 (Dex)"
+          ],
+          "abilityLabel": "Dex",
+          "icon": "<i class=\"far fa-circle\"></i>",
+          "label": "Piloting",
+          "hover": ""
+        },
+        "pro": {
+          "ranks": 0,
+          "ability": "int",
+          "enabled": false,
+          "hasArmorCheckPenalty": false,
+          "isTrainedOnly": true,
+          "misc": 0,
+          "notes": "",
+          "subname": "",
+          "value": 0,
+          "rolledMods": null,
+          "min": 0,
+          "tooltip": [
+            "Ability Modifier: 0 (Int)"
+          ],
+          "mod": 0,
+          "rollTooltip": [
+            "Ability Modifier: 0 (Int)"
+          ],
+          "abilityLabel": "Int",
+          "icon": "<i class=\"far fa-circle\"></i>",
+          "label": "Profession",
+          "hover": ""
+        },
+        "sen": {
+          "ranks": 0,
+          "ability": "wis",
+          "enabled": false,
+          "hasArmorCheckPenalty": false,
+          "isTrainedOnly": false,
+          "misc": 0,
+          "notes": "",
+          "subname": "",
+          "value": 0,
+          "rolledMods": null,
+          "min": 0,
+          "tooltip": [
+            "Ability Modifier: 0 (Wis)"
+          ],
+          "mod": 0,
+          "rollTooltip": [
+            "Ability Modifier: 0 (Wis)"
+          ],
+          "abilityLabel": "Wis",
+          "icon": "<i class=\"far fa-circle\"></i>",
+          "label": "Sense Motive",
+          "hover": ""
+        },
+        "sle": {
+          "ranks": 0,
+          "ability": "dex",
+          "enabled": false,
+          "hasArmorCheckPenalty": true,
+          "isTrainedOnly": true,
+          "misc": 0,
+          "notes": "",
+          "subname": "",
+          "value": 0,
+          "rolledMods": null,
+          "min": 0,
+          "tooltip": [
+            "Ability Modifier: 0 (Dex)"
+          ],
+          "mod": 0,
+          "rollTooltip": [
+            "Ability Modifier: 0 (Dex)"
+          ],
+          "abilityLabel": "Dex",
+          "icon": "<i class=\"far fa-circle\"></i>",
+          "label": "Sleight of Hand",
+          "hover": ""
+        },
+        "ste": {
+          "ranks": 1,
+          "ability": "dex",
+          "enabled": true,
+          "hasArmorCheckPenalty": true,
+          "isTrainedOnly": false,
+          "misc": 0,
+          "notes": "",
+          "subname": "",
+          "value": 0,
+          "rolledMods": null,
+          "min": 0,
+          "tooltip": [
+            "Skill Ranks: +1",
+            "Ability Modifier: 0 (Dex)"
+          ],
+          "mod": 1,
+          "rollTooltip": [
+            "Skill Ranks: +1",
+            "Ability Modifier: 0 (Dex)"
+          ],
+          "abilityLabel": "Dex",
+          "icon": "<i class=\"far fa-circle\"></i>",
+          "label": "Stealth",
+          "hover": ""
+        },
+        "sur": {
+          "ranks": 1,
+          "ability": "wis",
+          "enabled": true,
+          "hasArmorCheckPenalty": false,
+          "isTrainedOnly": false,
+          "misc": 0,
+          "notes": "",
+          "subname": "",
+          "value": 0,
+          "rolledMods": null,
+          "min": 0,
+          "tooltip": [
+            "Skill Ranks: +1",
+            "Ability Modifier: 0 (Wis)"
+          ],
+          "mod": 1,
+          "rollTooltip": [
+            "Skill Ranks: +1",
+            "Ability Modifier: 0 (Wis)"
+          ],
+          "abilityLabel": "Wis",
+          "icon": "<i class=\"far fa-circle\"></i>",
+          "label": "Survival",
+          "hover": ""
+        },
+        "pro970": {
+          "ranks": 0,
+          "ability": "str",
+          "enabled": true,
+          "hasArmorCheckPenalty": false,
+          "isTrainedOnly": false,
+          "misc": 0,
+          "notes": "",
+          "subname": "Basic Melee",
+          "value": 0,
+          "rolledMods": null,
+          "min": 0,
+          "tooltip": [
+            "Ability Modifier: 0 (Str)"
+          ],
+          "mod": 0,
+          "rollTooltip": [
+            "Ability Modifier: 0 (Str)"
+          ],
+          "abilityLabel": "Str",
+          "icon": "<i class=\"far fa-circle\"></i>",
+          "label": "Profession (Basic Melee)",
+          "hover": ""
+        },
+        "pro971": {
+          "ranks": 0,
+          "ability": "str",
+          "enabled": true,
+          "hasArmorCheckPenalty": false,
+          "isTrainedOnly": false,
+          "misc": 0,
+          "notes": "",
+          "subname": "Advanced Melee",
+          "value": 0,
+          "rolledMods": null,
+          "min": 0,
+          "tooltip": [
+            "Ability Modifier: 0 (Str)"
+          ],
+          "mod": 0,
+          "rollTooltip": [
+            "Ability Modifier: 0 (Str)"
+          ],
+          "abilityLabel": "Str",
+          "icon": "<i class=\"far fa-circle\"></i>",
+          "label": "Profession (Advanced Melee)",
+          "hover": ""
+        },
+        "pro972": {
+          "ranks": 0,
+          "ability": "dex",
+          "enabled": true,
+          "hasArmorCheckPenalty": false,
+          "isTrainedOnly": false,
+          "misc": 0,
+          "notes": "",
+          "subname": "Small Arms",
+          "value": 0,
+          "rolledMods": null,
+          "min": 0,
+          "tooltip": [
+            "Ability Modifier: 0 (Dex)"
+          ],
+          "mod": 0,
+          "rollTooltip": [
+            "Ability Modifier: 0 (Dex)"
+          ],
+          "abilityLabel": "Dex",
+          "icon": "<i class=\"far fa-circle\"></i>",
+          "label": "Profession (Small Arms)",
+          "hover": ""
+        },
+        "pro973": {
+          "ranks": 0,
+          "ability": "dex",
+          "enabled": true,
+          "hasArmorCheckPenalty": false,
+          "isTrainedOnly": false,
+          "misc": 0,
+          "notes": "",
+          "subname": "Long Arms",
+          "value": 0,
+          "rolledMods": null,
+          "min": 0,
+          "tooltip": [
+            "Ability Modifier: 0 (Dex)"
+          ],
+          "mod": 0,
+          "rollTooltip": [
+            "Ability Modifier: 0 (Dex)"
+          ],
+          "abilityLabel": "Dex",
+          "icon": "<i class=\"far fa-circle\"></i>",
+          "label": "Profession (Long Arms)",
+          "hover": ""
+        },
+        "pro974": {
+          "ranks": 0,
+          "ability": "str",
+          "enabled": true,
+          "hasArmorCheckPenalty": false,
+          "isTrainedOnly": false,
+          "misc": 0,
+          "notes": "",
+          "subname": "Heavy Weapons",
+          "value": 0,
+          "rolledMods": null,
+          "min": 0,
+          "tooltip": [
+            "Ability Modifier: 0 (Str)"
+          ],
+          "mod": 0,
+          "rollTooltip": [
+            "Ability Modifier: 0 (Str)"
+          ],
+          "abilityLabel": "Str",
+          "icon": "<i class=\"far fa-circle\"></i>",
+          "label": "Profession (Heavy Weapons)",
+          "hover": ""
+        },
+        "pro975": {
+          "ranks": 0,
+          "ability": "dex",
+          "enabled": true,
+          "hasArmorCheckPenalty": false,
+          "isTrainedOnly": false,
+          "misc": 0,
+          "notes": "",
+          "subname": "Sniper Weapons",
+          "value": 0,
+          "rolledMods": null,
+          "min": 0,
+          "tooltip": [
+            "Ability Modifier: 0 (Dex)"
+          ],
+          "mod": 0,
+          "rollTooltip": [
+            "Ability Modifier: 0 (Dex)"
+          ],
+          "abilityLabel": "Dex",
+          "icon": "<i class=\"far fa-circle\"></i>",
+          "label": "Profession (Sniper Weapons)",
+          "hover": ""
+        },
+        "pro976": {
+          "ranks": 0,
+          "ability": "dex",
+          "enabled": true,
+          "hasArmorCheckPenalty": false,
+          "isTrainedOnly": false,
+          "misc": 0,
+          "notes": "",
+          "subname": "Grenades",
+          "value": 0,
+          "rolledMods": null,
+          "min": 0,
+          "tooltip": [
+            "Ability Modifier: 0 (Dex)"
+          ],
+          "mod": 0,
+          "rollTooltip": [
+            "Ability Modifier: 0 (Dex)"
+          ],
+          "abilityLabel": "Dex",
+          "icon": "<i class=\"far fa-circle\"></i>",
+          "label": "Profession (Grenades)",
+          "hover": ""
+        },
+        "pro977": {
+          "ranks": 0,
+          "ability": "dex",
+          "enabled": true,
+          "hasArmorCheckPenalty": false,
+          "isTrainedOnly": false,
+          "misc": 0,
+          "notes": "",
+          "subname": "Ranged Weapons",
+          "value": 0,
+          "rolledMods": null,
+          "min": 0,
+          "tooltip": [
+            "Ability Modifier: 0 (Dex)"
+          ],
+          "mod": 0,
+          "rollTooltip": [
+            "Ability Modifier: 0 (Dex)"
+          ],
+          "abilityLabel": "Dex",
+          "icon": "<i class=\"far fa-circle\"></i>",
+          "label": "Profession (Ranged Weapons)",
+          "hover": ""
+        },
+        "pro978": {
+          "ranks": 0,
+          "ability": "dex",
+          "enabled": true,
+          "hasArmorCheckPenalty": false,
+          "isTrainedOnly": false,
+          "misc": 0,
+          "notes": "",
+          "subname": "Spell Weapons",
+          "value": 0,
+          "rolledMods": null,
+          "min": 0,
+          "tooltip": [
+            "Ability Modifier: 0 (Dex)"
+          ],
+          "mod": 0,
+          "rollTooltip": [
+            "Ability Modifier: 0 (Dex)"
+          ],
+          "abilityLabel": "Dex",
+          "icon": "<i class=\"far fa-circle\"></i>",
+          "label": "Profession (Spell Weapons)",
+          "hover": ""
+        }
+      },
+      "skillPoints": {
+        "available": 66,
+        "used": 75,
+        "remaining": -9,
+        "breakdown": {
+          "actorLevel": 1,
+          "intelligenceScore": 10,
+          "startingBase": 30,
+          "intelligenceBonus": 30,
+          "levelProgression": 0,
+          "speciesAdjustment": 6,
+          "flawBonus": 0,
+          "skills": [
+            {
+              "key": "acr",
+              "label": "acr",
+              "ranks": 1,
+              "isClassSkill": false,
+              "baseCost": 4,
+              "rankCost": 3,
+              "cost": 7
+            },
+            {
+              "key": "ath",
+              "label": "ath",
+              "ranks": 1,
+              "isClassSkill": false,
+              "baseCost": 1,
+              "rankCost": 2,
+              "cost": 3
+            },
+            {
+              "key": "blu",
+              "label": "blu",
+              "ranks": 1,
+              "isClassSkill": false,
+              "baseCost": 2,
+              "rankCost": 3,
+              "cost": 5
+            },
+            {
+              "key": "com",
+              "label": "com",
+              "ranks": 1,
+              "isClassSkill": false,
+              "baseCost": 3,
+              "rankCost": 4,
+              "cost": 7
+            },
+            {
+              "key": "cul",
+              "label": "cul",
+              "ranks": 1,
+              "isClassSkill": false,
+              "baseCost": 3,
+              "rankCost": 2,
+              "cost": 5
+            },
+            {
+              "key": "dip",
+              "label": "dip",
+              "ranks": 1,
+              "isClassSkill": false,
+              "baseCost": 1,
+              "rankCost": 3,
+              "cost": 4
+            },
+            {
+              "key": "eng",
+              "label": "eng",
+              "ranks": 1,
+              "isClassSkill": false,
+              "baseCost": 3,
+              "rankCost": 3,
+              "cost": 6
+            },
+            {
+              "key": "lsc",
+              "label": "lsc",
+              "ranks": 1,
+              "isClassSkill": false,
+              "baseCost": 4,
+              "rankCost": 3,
+              "cost": 7
+            },
+            {
+              "key": "med",
+              "label": "med",
+              "ranks": 1,
+              "isClassSkill": false,
+              "baseCost": 4,
+              "rankCost": 3,
+              "cost": 7
+            },
+            {
+              "key": "per",
+              "label": "per",
+              "ranks": 1,
+              "isClassSkill": false,
+              "baseCost": 1,
+              "rankCost": 2,
+              "cost": 3
+            },
+            {
+              "key": "phs",
+              "label": "phs",
+              "ranks": 1,
+              "isClassSkill": false,
+              "baseCost": 2,
+              "rankCost": 2,
+              "cost": 4
+            },
+            {
+              "key": "pil",
+              "label": "pil",
+              "ranks": 1,
+              "isClassSkill": false,
+              "baseCost": 1,
+              "rankCost": 4,
+              "cost": 5
+            },
+            {
+              "key": "ste",
+              "label": "ste",
+              "ranks": 1,
+              "isClassSkill": false,
+              "baseCost": 3,
+              "rankCost": 4,
+              "cost": 7
+            },
+            {
+              "key": "sur",
+              "label": "sur",
+              "ranks": 1,
+              "isClassSkill": false,
+              "baseCost": 2,
+              "rankCost": 3,
+              "cost": 5
+            }
+          ],
+          "items": [],
+          "settings": {
+            "startingSkillPointsBase": 30,
+            "intelligenceMultiplier": 3,
+            "levelSkillPointBase": 4,
+            "levelSkillPointIncrement": 1
+          }
+        }
+      },
+      "spellPools": {
+        "fx": {
+          "power": {
+            "value": 0,
+            "base": 0,
+            "bonus": 0,
+            "max": 0,
+            "maximum": 0,
+            "tooltip": []
+          }
+        },
+        "psionics": {
+          "power": {
+            "value": 0,
+            "base": 0,
+            "bonus": 0,
+            "max": 0,
+            "maximum": 0,
+            "tooltip": []
+          }
+        }
+      },
+      "fx": {
+        "power": {
+          "value": 0,
+          "base": 10,
+          "bonus": 0,
+          "max": 10,
+          "maximum": 10,
+          "tooltip": [
+            "Base: 10",
+            "Bonus: 0",
+            "Maximum: 10"
+          ]
+        }
+      },
+      "psionics": {
+        "power": {
+          "value": 0,
+          "base": 10,
+          "bonus": 0,
+          "max": 10,
+          "maximum": 10,
+          "tooltip": [
+            "Base: 10",
+            "Bonus: 0",
+            "Maximum: 10"
+          ]
+        }
+      },
+      "xp": {
+        "value": 0,
+        "level": 1,
+        "min": 0,
+        "max": 5,
+        "progressPct": 0,
+        "sfrpgValue": 0,
+        "tooltip": [
+          "Alternity XP: 0",
+          "Alternity Level: 1",
+          "Current Range: 0-5",
+          "Synced SFRPG XP: 0"
+        ]
+      }
+    }
+  },
+  "prototypeToken": {
+    "name": "Kroath +06",
+    "displayName": 50,
+    "actorLink": false,
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "texture": {
+      "src": "modules/echos-of-volturnus/images/tokens/xeno/externals/Kroath_T_06.webp",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "scaleX": 1,
+      "scaleY": 1,
+      "tint": "#ffffff",
+      "alphaThreshold": 0.75
+    },
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": -1,
+    "displayBars": 0,
+    "bar1": {
+      "attribute": "attributes.hp"
+    },
+    "bar2": {
+      "attribute": "attributes.sp"
+    },
+    "light": {
+      "negative": false,
+      "priority": 0,
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      }
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": {},
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    },
+    "turnMarker": {
+      "mode": 1,
+      "animation": null,
+      "src": null,
+      "disposition": false
+    },
+    "movementAction": "walk",
+    "flags": {},
+    "randomImg": false,
+    "appendNumber": false,
+    "prependAdjective": false
+  },
+  "items": [
+    {
+      "_id": "AWo4DU0s18agsFtJ",
+      "name": "Unarmed strike",
+      "type": "weapon",
+      "img": "icons/equipment/hand/gauntlet-simple-leather-brown-gold.webp",
+      "system": {
+        "ability": "str",
+        "actionTarget": "kac",
+        "actionType": "mwak",
+        "activation": {
+          "type": "none",
+          "condition": "",
+          "cost": null
+        },
+        "ammunitionType": "",
+        "area": {
+          "effect": "",
+          "shapable": false,
+          "shape": "",
+          "units": "ft",
+          "value": ""
+        },
+        "attackBonus": 0,
+        "attributes": {
+          "ac": {
+            "value": "5"
+          },
+          "customBuilt": false,
+          "dex": {
+            "mod": ""
+          },
+          "hardness": {
+            "value": "0"
+          },
+          "hp": {
+            "max": "15",
+            "value": 15
+          },
+          "size": "medium",
+          "sturdy": true
+        },
+        "bulk": "-",
+        "capacity": {
+          "max": 0,
+          "value": 0
+        },
+        "chatFlavor": "",
+        "container": {
+          "contents": [],
+          "includeContentsInWealthCalculation": true,
+          "isOpen": true,
+          "storage": []
+        },
+        "critical": {
+          "effect": "",
+          "parts": []
+        },
+        "damage": {
+          "parts": [
+            {
+              "name": "",
+              "formula": "1d3 + @abilities.str.mod",
+              "group": null,
+              "isPrimarySection": true,
+              "types": {
+                "acid": false,
+                "bludgeoning": true,
+                "cold": false,
+                "electricity": false,
+                "fire": false,
+                "healing": false,
+                "nonlethal": false,
+                "piercing": false,
+                "radiation": false,
+                "slashing": false,
+                "sonic": false
+              }
+            }
+          ],
+          "primaryGroup": null
+        },
+        "damageNotes": "",
+        "description": {
+          "chat": "",
+          "short": "",
+          "unidentified": "",
+          "value": "<p>An unarmed strike can be dealt with any limb or appendage. Unarmed strikes deal nonlethal damage, and the damage from an unarmed strike is considered weapon damage for the purposes of effects that give you a bonus to weapon damage rolls.</p>",
+          "gmNotes": ""
+        },
+        "duration": {
+          "units": "text",
+          "value": ""
+        },
+        "equippable": true,
+        "equipped": false,
+        "equippedBulkMultiplier": 1,
+        "formula": "",
+        "identified": true,
+        "isActive": false,
+        "isEquipment": false,
+        "level": 0,
+        "modifiers": [],
+        "price": 0,
+        "proficient": true,
+        "properties": {
+          "archaic": {
+            "extension": "",
+            "value": true
+          },
+          "nonlethal": {
+            "extension": "",
+            "value": true
+          },
+          "one": {
+            "extension": "",
+            "value": true
+          }
+        },
+        "quantity": 1,
+        "quantityPerPack": 1,
+        "range": {
+          "units": "touch"
+        },
+        "rollNotes": "",
+        "save": {
+          "type": "",
+          "dc": "",
+          "descriptor": "negate"
+        },
+        "skillCheck": {
+          "type": "",
+          "dc": "",
+          "variable": false
+        },
+        "slug": "",
+        "source": "CRB pg. 171",
+        "special": "",
+        "specialMaterials": {},
+        "target": {
+          "value": ""
+        },
+        "usage": {
+          "per": "",
+          "value": 0
+        },
+        "uses": {
+          "max": "",
+          "per": "",
+          "value": null
+        },
+        "weaponCategory": "uncategorized",
+        "weaponType": "basicM",
+        "descriptors": {},
+        "magic": false
+      },
+      "_stats": {
+        "coreVersion": "14.363",
+        "systemId": "sfrpg",
+        "systemVersion": "14.0.1",
+        "createdTime": 1781940990308,
+        "modifiedTime": 1781941021332,
+        "lastModifiedBy": "WvOk8EzgQVPbHTCl",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "flags": {
+        "core": {
+          "sourceId": "Compendium.sfrpg.equipment.AWo4DU0s18agsFtJ"
+        },
+        "sfrpg": {
+          "expanded": {
+            "WvOk8EzgQVPbHTCl": false
+          }
+        }
+      },
+      "ownership": {
+        "default": 0
+      }
+    },
+    {
+      "name": "Combat Spec",
+      "type": "class",
+      "system": {
+        "description": {
+          "value": "",
+          "chat": "",
+          "short": "",
+          "unidentified": "",
+          "gmNotes": ""
+        },
+        "levels": 1,
+        "bab": "full",
+        "fort": "fast",
+        "ref": "slow",
+        "will": "slow",
+        "hp": {
+          "value": 1
+        },
+        "sp": {
+          "value": 1
+        },
+        "kas": "str",
+        "csk": {},
+        "skillRanks": {
+          "value": 4
+        },
+        "proficiencies": {
+          "armor": {
+            "lgt": true
+          },
+          "weapon": {
+            "bmelee": true,
+            "sarms": true
+          }
+        },
+        "isCaster": false,
+        "spellsKnown": {
+          "1": {
+            "0": 4,
+            "1": 2,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "2": {
+            "0": 5,
+            "1": 3,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "3": {
+            "0": 6,
+            "1": 4,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "4": {
+            "0": 6,
+            "1": 4,
+            "2": 2,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "5": {
+            "0": 6,
+            "1": 4,
+            "2": 3,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "6": {
+            "0": 6,
+            "1": 4,
+            "2": 4,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "7": {
+            "0": 6,
+            "1": 5,
+            "2": 4,
+            "3": 2,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "8": {
+            "0": 6,
+            "1": 5,
+            "2": 4,
+            "3": 3,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "9": {
+            "0": 6,
+            "1": 5,
+            "2": 4,
+            "3": 4,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "10": {
+            "0": 6,
+            "1": 5,
+            "2": 5,
+            "3": 4,
+            "4": 2,
+            "5": 0,
+            "6": 0
+          },
+          "11": {
+            "0": 6,
+            "1": 6,
+            "2": 5,
+            "3": 4,
+            "4": 3,
+            "5": 0,
+            "6": 0
+          },
+          "12": {
+            "0": 6,
+            "1": 6,
+            "2": 5,
+            "3": 4,
+            "4": 4,
+            "5": 0,
+            "6": 0
+          },
+          "13": {
+            "0": 6,
+            "1": 6,
+            "2": 5,
+            "3": 5,
+            "4": 4,
+            "5": 2,
+            "6": 0
+          },
+          "14": {
+            "0": 6,
+            "1": 6,
+            "2": 6,
+            "3": 5,
+            "4": 4,
+            "5": 3,
+            "6": 0
+          },
+          "15": {
+            "0": 6,
+            "1": 6,
+            "2": 6,
+            "3": 5,
+            "4": 4,
+            "5": 4,
+            "6": 0
+          },
+          "16": {
+            "0": 6,
+            "1": 6,
+            "2": 6,
+            "3": 5,
+            "4": 5,
+            "5": 4,
+            "6": 2
+          },
+          "17": {
+            "0": 6,
+            "1": 6,
+            "2": 6,
+            "3": 6,
+            "4": 5,
+            "5": 4,
+            "6": 3
+          },
+          "18": {
+            "0": 6,
+            "1": 6,
+            "2": 6,
+            "3": 6,
+            "4": 5,
+            "5": 4,
+            "6": 4
+          },
+          "19": {
+            "0": 6,
+            "1": 6,
+            "2": 6,
+            "3": 6,
+            "4": 5,
+            "5": 5,
+            "6": 4
+          },
+          "20": {
+            "0": 6,
+            "1": 6,
+            "2": 6,
+            "3": 6,
+            "4": 6,
+            "5": 5,
+            "6": 5
+          }
+        },
+        "spellsPerDay": {
+          "1": {
+            "1": 2,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "2": {
+            "1": 2,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "3": {
+            "1": 3,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "4": {
+            "1": 3,
+            "2": 2,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "5": {
+            "1": 4,
+            "2": 2,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "6": {
+            "1": 4,
+            "2": 3,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "7": {
+            "1": 4,
+            "2": 3,
+            "3": 2,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "8": {
+            "1": 4,
+            "2": 4,
+            "3": 2,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "9": {
+            "1": 5,
+            "2": 4,
+            "3": 3,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "10": {
+            "1": 5,
+            "2": 4,
+            "3": 3,
+            "4": 2,
+            "5": 0,
+            "6": 0
+          },
+          "11": {
+            "1": 5,
+            "2": 4,
+            "3": 4,
+            "4": 2,
+            "5": 0,
+            "6": 0
+          },
+          "12": {
+            "1": 5,
+            "2": 5,
+            "3": 4,
+            "4": 3,
+            "5": 0,
+            "6": 0
+          },
+          "13": {
+            "1": 5,
+            "2": 5,
+            "3": 4,
+            "4": 3,
+            "5": 2,
+            "6": 0
+          },
+          "14": {
+            "1": 5,
+            "2": 5,
+            "3": 4,
+            "4": 4,
+            "5": 2,
+            "6": 0
+          },
+          "15": {
+            "1": 5,
+            "2": 5,
+            "3": 5,
+            "4": 4,
+            "5": 3,
+            "6": 0
+          },
+          "16": {
+            "1": 5,
+            "2": 5,
+            "3": 5,
+            "4": 4,
+            "5": 3,
+            "6": 2
+          },
+          "17": {
+            "1": 5,
+            "2": 5,
+            "3": 5,
+            "4": 4,
+            "5": 4,
+            "6": 2
+          },
+          "18": {
+            "1": 5,
+            "2": 5,
+            "3": 5,
+            "4": 5,
+            "5": 4,
+            "6": 3
+          },
+          "19": {
+            "1": 5,
+            "2": 5,
+            "3": 5,
+            "4": 5,
+            "5": 5,
+            "6": 4
+          },
+          "20": {
+            "1": 5,
+            "2": 5,
+            "3": 5,
+            "4": 5,
+            "5": 5,
+            "6": 5
+          }
+        },
+        "modifiers": [],
+        "slug": "combat_spec",
+        "source": "",
+        "bonusSpellsPerDay": {
+          "0": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "1": {
+            "1": 1,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "2": {
+            "1": 1,
+            "2": 1,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "3": {
+            "1": 1,
+            "2": 1,
+            "3": 1,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "4": {
+            "1": 1,
+            "2": 1,
+            "3": 1,
+            "4": 1,
+            "5": 0,
+            "6": 0
+          },
+          "5": {
+            "1": 2,
+            "2": 1,
+            "3": 1,
+            "4": 1,
+            "5": 1,
+            "6": 0
+          },
+          "6": {
+            "1": 2,
+            "2": 2,
+            "3": 1,
+            "4": 1,
+            "5": 1,
+            "6": 1
+          },
+          "7": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 1,
+            "5": 1,
+            "6": 1
+          },
+          "8": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 1,
+            "6": 1
+          },
+          "9": {
+            "1": 3,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 1
+          },
+          "10": {
+            "1": 3,
+            "2": 3,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          }
+        },
+        "spellAbility": ""
+      },
+      "flags": {
+        "alternityd100-importer": {
+          "sourceItemType": "profession",
+          "importedFromFoundryJson": true,
+          "broadSkills": {
+            "armorop": true,
+            "athle": true,
+            "aware": true,
+            "meleewe": true,
+            "moderra": true,
+            "movem": true,
+            "stami": true,
+            "steal": true,
+            "unarmat": true
+          }
+        },
+        "sf-alternity": {
+          "overlay": {
+            "enabled": true,
+            "version": 1
+          },
+          "skillPointCost": {
+            "enabled": false,
+            "category": "class",
+            "base": 0,
+            "multiplier": 1,
+            "isFlaw": false
+          },
+          "archetypes": {
+            "fxPowerFactor": 1,
+            "psionicPowerFactor": 1,
+            "fxTalentSkillPointCost": 0,
+            "psionicTalentSkillPointCost": 0
+          },
+          "species": {
+            "maxSkillPointsAdjustment": 0
+          },
+          "spells": {
+            "type": {
+              "fx": false,
+              "psionic": false
+            }
+          }
+        },
+        "sfrpg": {
+          "expanded": {
+            "WvOk8EzgQVPbHTCl": false
+          }
+        }
+      },
+      "_id": "2M7ByNbGCmYVDr7d",
+      "img": "systems/sfrpg/icons/default/id-card.svg",
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "_stats": {
+        "coreVersion": "14.363",
+        "systemId": "sfrpg",
+        "systemVersion": "14.0.1",
+        "createdTime": 1781940990363,
+        "modifiedTime": 1781941021338,
+        "lastModifiedBy": "WvOk8EzgQVPbHTCl",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "ownership": {
+        "default": 0
+      }
+    },
+    {
+      "name": "Kroath",
+      "type": "race",
+      "system": {
+        "description": {
+          "value": "<p>The rogue TVN reporter Avatar opened peoples’ eyes to the true horror behind the opaque green armor of the<br>kroath: They are transformed or dead human beings reanimated to serve the Externals! While many still dismiss this as too fantastic a theory, many more sensible heads focus on how best to fight these far too numerous foes.</p>\n<p>Like the magus and the klicks, kroath are expendables in the eyes of the Exeat Command, and none of them have any qualms about such a fate.</p>",
+          "chat": "",
+          "short": "",
+          "unidentified": "",
+          "gmNotes": ""
+        },
+        "modifiers": [
+          {
+            "name": "Kroath",
+            "modifier": "1",
+            "type": "untyped",
+            "effectType": "ability-score",
+            "valueAffected": "dex",
+            "enabled": true,
+            "source": "",
+            "notes": "",
+            "modifierType": "constant",
+            "condition": "",
+            "subtab": "misc",
+            "_id": "8cd53166-5a73-48e1-903b-d95d40e701af",
+            "max": 0,
+            "customValue": "",
+            "limitTo": ""
+          },
+          {
+            "name": "Kroath",
+            "modifier": "2",
+            "type": "untyped",
+            "effectType": "ability-score",
+            "valueAffected": "con",
+            "enabled": true,
+            "source": "",
+            "notes": "",
+            "modifierType": "constant",
+            "condition": "",
+            "subtab": "misc",
+            "_id": "aa8f8cf5-7262-4d27-8895-0aa512514b6e",
+            "max": 0,
+            "customValue": "",
+            "limitTo": ""
+          },
+          {
+            "name": "Kroath",
+            "modifier": "-2",
+            "type": "untyped",
+            "effectType": "ability-score",
+            "valueAffected": "wil",
+            "enabled": true,
+            "source": "",
+            "notes": "",
+            "modifierType": "constant",
+            "condition": "",
+            "subtab": "misc",
+            "_id": "d9c87946-cf99-4c96-a8e6-c4e2ccb8c46f",
+            "max": 0,
+            "customValue": "",
+            "limitTo": ""
+          },
+          {
+            "name": "Kroath",
+            "modifier": "-2",
+            "type": "untyped",
+            "effectType": "ability-score",
+            "valueAffected": "per",
+            "enabled": true,
+            "source": "",
+            "notes": "",
+            "modifierType": "constant",
+            "condition": "",
+            "subtab": "misc",
+            "_id": "494643e1-d5c1-49ac-a2c8-ae6bf642ab8e",
+            "max": 0,
+            "customValue": "",
+            "limitTo": ""
+          },
+          {
+            "name": "Racial HP",
+            "modifier": "@abilities.con.value",
+            "type": "racial",
+            "modifierType": "constant",
+            "effectType": "hit-points",
+            "valueAffected": "",
+            "enabled": true,
+            "source": "",
+            "notes": "",
+            "subtab": "misc",
+            "condition": "",
+            "_id": "198ef137-b6ad-497b-a54f-56aa3e01a780",
+            "max": 0,
+            "customValue": "",
+            "limitTo": ""
+          },
+          {
+            "name": "Racial Stamina",
+            "modifier": "@abilities.con.value - (@abilities.con.mod * @details.level.value)",
+            "type": "racial",
+            "modifierType": "constant",
+            "effectType": "stamina-points",
+            "valueAffected": "",
+            "enabled": true,
+            "source": "",
+            "notes": "",
+            "subtab": "misc",
+            "condition": "",
+            "limitTo": "",
+            "damage": null,
+            "_id": "83418f03-9fd7-4207-9517-3d37cdca417f",
+            "max": 0,
+            "customValue": ""
+          }
+        ],
+        "size": "medium",
+        "type": "Humanoid",
+        "abilityMods": {
+          "parts": []
+        },
+        "slug": "",
+        "source": "",
+        "hp": {
+          "value": 0
+        },
+        "subtype": ""
+      },
+      "flags": {
+        "alternityd100-importer": {
+          "sourceItemType": "race",
+          "importedFromFoundryJson": true,
+          "compendiumSource": "Compendium.sf-alternity.sfa_items.Item.7efACiZijDec1GFa"
+        },
+        "sf-alternity": {
+          "species": {
+            "abilityRanges": {
+              "str": {
+                "min": 9,
+                "max": 14,
+                "formula": ""
+              },
+              "dex": {
+                "min": 7,
+                "max": 14,
+                "formula": ""
+              },
+              "con": {
+                "min": 9,
+                "max": 16,
+                "formula": ""
+              },
+              "int": {
+                "min": 9,
+                "max": 14,
+                "formula": ""
+              },
+              "wil": {
+                "min": 7,
+                "max": 10,
+                "formula": ""
+              },
+              "per": {
+                "min": 7,
+                "max": 10,
+                "formula": ""
+              }
+            },
+            "maxSkillPointsAdjustment": 6
+          },
+          "overlay": {
+            "enabled": true,
+            "version": 1
+          },
+          "skillPointCost": {
+            "enabled": false,
+            "category": "race",
+            "base": 0,
+            "multiplier": 1,
+            "isFlaw": false
+          },
+          "archetypes": {
+            "fxPowerFactor": 1,
+            "psionicPowerFactor": 1,
+            "fxTalentSkillPointCost": 0,
+            "psionicTalentSkillPointCost": 0
+          },
+          "spells": {
+            "type": {
+              "fx": false,
+              "psionic": false
+            }
+          }
+        },
+        "sfrpg": {
+          "expanded": {
+            "WvOk8EzgQVPbHTCl": false
+          }
+        }
+      },
+      "img": "modules/sf-alternity/images/tokens/xeno/externals/kroath/kroath-600.webp",
+      "_stats": {
+        "coreVersion": "14.363",
+        "systemId": "sfrpg",
+        "systemVersion": "14.0.1",
+        "createdTime": 1781940990366,
+        "modifiedTime": 1781940990367,
+        "lastModifiedBy": "WvOk8EzgQVPbHTCl",
+        "exportSource": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_id": "RZp8D0oeKioMfLi9",
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      }
+    }
+  ],
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14.363",
+    "systemId": "sfrpg",
+    "systemVersion": "14.0.1",
+    "createdTime": 1781940990308,
+    "modifiedTime": 1781941021378,
+    "lastModifiedBy": "WvOk8EzgQVPbHTCl",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": {
+      "worldId": "sfalternity-test-01",
+      "uuid": "Actor.1AJlgbf5tEZZDWk9",
+      "coreVersion": "14.363",
+      "systemId": "sfrpg",
+      "systemVersion": "14.0.1"
+    }
+  },
+  "ownership": {
+    "default": 0
+  }
+}

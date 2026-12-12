@@ -1,0 +1,78 @@
+{
+  "name": "Airlock",
+  "type": "starshipOtherSystem",
+  "img": "modules/alt_core/images/Ships/systems/23735.png",
+  "system": {
+    "attributes": {
+      "blank": false,
+      "source": "",
+      "pubnsource": "",
+      "availability": "com"
+    },
+    "activeDefense": false,
+    "status": "normal",
+    "cost": 0,
+    "price": 10000,
+    "pricePerBHP": 0,
+    "costMultipliedBySize": false,
+    "pcu": 0,
+    "pcuBonus": 0,
+    "isPowered": true,
+    "pwrPerBHP": 0,
+    "overPowered": false,
+    "isPCUPerBHP": false,
+    "bhpCost": 1,
+    "location": "F",
+    "progressLevel": "pl0",
+    "targetLockBonus": {
+      "radar": {
+        "value": 0
+      },
+      "laser": {
+        "value": 0
+      },
+      "mass": {
+        "value": 0
+      },
+      "thermal": {
+        "value": 0
+      },
+      "psi": {
+        "value": 0
+      }
+    },
+    "description": {
+      "chat": "",
+      "gmnotes": "",
+      "short": "",
+      "value": "<p>A small compartment with two heavy-duty hatches—one leading outside the ship, the other leading inside—the airlock also includes the pumps and controls necessary to pressurize or depressurize the room. A ship automatically includes one free airlock per command deck, crew quarters, crew bunkroom, docking clamp, hangar, cargo hold, or ordnance transfer system; additional airlocks may be purchased at a cost of 1 hull point and 10 K each</p>",
+      "unidentified": "",
+      "gmNotes": ""
+    },
+    "type": "",
+    "modifiers": []
+  },
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.365",
+    "systemId": "Alternityd100",
+    "systemVersion": "0.648",
+    "createdTime": 1784940193991,
+    "modifiedTime": 1784943646348,
+    "lastModifiedBy": "NYa3Jyp42ftwPd1O",
+    "exportSource": {
+      "worldId": "echoes-of-volturnus",
+      "uuid": "Item.xvhBPvvB5TyszZfo",
+      "coreVersion": "14.365",
+      "systemId": "Alternityd100",
+      "systemVersion": "0.648"
+    },
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "folder": null
+}

@@ -1,0 +1,232 @@
+{
+  "folder": "N9C22fUHX3O0sZHO",
+  "name": "Weapon",
+  "type": "weapon",
+  "img": "systems/sfrpg/icons/default/bolter-gun.svg",
+  "system": {
+    "slug": "",
+    "modifiers": [],
+    "source": "",
+    "description": {
+      "value": "",
+      "chat": "",
+      "short": "",
+      "unidentified": "",
+      "gmNotes": ""
+    },
+    "ability": "str",
+    "actionTarget": "",
+    "actionType": "",
+    "attackBonus": null,
+    "critical": {
+      "parts": []
+    },
+    "damage": {
+      "parts": [],
+      "primaryGroup": null
+    },
+    "descriptors": {
+      "acid": false,
+      "air": false,
+      "auditory": false,
+      "calling": false,
+      "chaotic": false,
+      "charm": false,
+      "cold": false,
+      "compulsion": false,
+      "creation": false,
+      "curse": false,
+      "darkness": false,
+      "death": false,
+      "disease": false,
+      "earth": false,
+      "electricity": false,
+      "emotion": false,
+      "evil": false,
+      "fear": false,
+      "fire": false,
+      "force": false,
+      "good": false,
+      "healing": false,
+      "illusion": false,
+      "language-dependent": false,
+      "lawful": false,
+      "light": false,
+      "mind-affecting": false,
+      "pain": false,
+      "poison": false,
+      "polymorph": false,
+      "radiation": false,
+      "scrying": false,
+      "sense-dependent": false,
+      "shadow": false,
+      "sonic": false,
+      "summoning": false,
+      "teleportation": false,
+      "water": false
+    },
+    "formula": "",
+    "skillCheck": {
+      "dc": "",
+      "type": "",
+      "variable": false
+    },
+    "properties": {},
+    "save": null,
+    "weaponCategory": "uncategorized",
+    "weaponType": "basicM",
+    "activation": {
+      "cost": null,
+      "type": "none",
+      "condition": ""
+    },
+    "area": {
+      "effect": "",
+      "shapable": false,
+      "shape": "",
+      "units": "ft",
+      "value": ""
+    },
+    "duration": {
+      "units": "instantaneous",
+      "value": ""
+    },
+    "isActive": false,
+    "range": {
+      "units": "none",
+      "value": ""
+    },
+    "target": {
+      "value": ""
+    },
+    "uses": {
+      "max": "",
+      "per": "",
+      "value": null
+    },
+    "container": {
+      "contents": [],
+      "includeContentsInWealthCalculation": true,
+      "isOpen": true,
+      "storage": [
+        {
+          "acceptsType": [
+            "fusion"
+          ],
+          "affectsEncumbrance": true,
+          "amount": 0,
+          "subtype": "fusion",
+          "type": "slot",
+          "weightProperty": "level"
+        }
+      ]
+    },
+    "ammunitionType": "",
+    "capacity": {
+      "max": null,
+      "value": null
+    },
+    "usage": {
+      "per": "",
+      "value": null
+    },
+    "equippable": true,
+    "equipped": false,
+    "identified": true,
+    "isEquipment": true,
+    "magic": false,
+    "proficient": true,
+    "attributes": {
+      "ac": {
+        "value": ""
+      },
+      "customBuilt": false,
+      "dex": {
+        "mod": ""
+      },
+      "hardness": {
+        "value": ""
+      },
+      "hp": {
+        "max": "",
+        "value": null
+      },
+      "size": "medium",
+      "sturdy": true
+    },
+    "bulk": "L",
+    "level": 1,
+    "price": 0,
+    "quantity": 1,
+    "quantityPerPack": 1,
+    "specialMaterials": {
+      "abysium": false,
+      "adamantine": false,
+      "coldiron": false,
+      "diatha": false,
+      "djezet": false,
+      "horacalcum": false,
+      "inubrix": false,
+      "khefak": false,
+      "noqual": false,
+      "nyblantine": false,
+      "purplecores": false,
+      "siccatite": false,
+      "silver": false,
+      "voidglass": false
+    },
+    "equippedBulkMultiplier": 1,
+    "special": ""
+  },
+  "effects": [],
+  "flags": {
+    "sf-alternity": {
+      "overlay": {
+        "enabled": true,
+        "version": 1
+      },
+      "skillPointCost": {
+        "enabled": false,
+        "category": "weapon",
+        "base": 0,
+        "multiplier": 1,
+        "isFlaw": false
+      },
+      "archetypes": {
+        "fxPowerFactor": 1,
+        "psionicPowerFactor": 1,
+        "fxTalentSkillPointCost": 0,
+        "psionicTalentSkillPointCost": 0
+      },
+      "species": {
+        "maxSkillPointsAdjustment": 0
+      },
+      "spells": {
+        "type": {
+          "fx": false,
+          "psionic": false
+        }
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.363",
+    "systemId": "sfrpg",
+    "systemVersion": "14.0.1",
+    "createdTime": 1781654037202,
+    "modifiedTime": 1781654053729,
+    "lastModifiedBy": "WvOk8EzgQVPbHTCl",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": {
+      "worldId": "sfalternity-test-01",
+      "uuid": "Item.udJclyu5OeG1bAzs",
+      "coreVersion": "14.363",
+      "systemId": "sfrpg",
+      "systemVersion": "14.0.1"
+    }
+  },
+  "ownership": {
+    "default": 0
+  }
+}

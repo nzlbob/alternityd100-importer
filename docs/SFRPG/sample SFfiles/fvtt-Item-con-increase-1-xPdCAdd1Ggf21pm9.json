@@ -1,0 +1,183 @@
+{
+  "name": "CON Increase 1",
+  "type": "feat",
+  "system": {
+    "description": {
+      "value": "<p>CON Increase 1 imported from core.</p>\n<ul>\n<li>Maximum purchases: 1</li>\n<li>Minimum level: 3</li>\n<li>Minimum cost: 10</li>\n</ul>\n<h3>Imported Notes</h3>\n<ul>\n<li>CON Increase 1 Achievement</li>\n</ul>",
+      "chat": "",
+      "short": "",
+      "unidentified": "",
+      "gmNotes": ""
+    },
+    "slug": "",
+    "modifiers": [],
+    "source": "core",
+    "ability": "",
+    "actionTarget": "",
+    "actionType": "",
+    "attackBonus": null,
+    "critical": {
+      "parts": []
+    },
+    "damage": {
+      "parts": [],
+      "primaryGroup": null
+    },
+    "descriptors": {
+      "acid": false,
+      "air": false,
+      "auditory": false,
+      "calling": false,
+      "chaotic": false,
+      "charm": false,
+      "cold": false,
+      "compulsion": false,
+      "creation": false,
+      "curse": false,
+      "darkness": false,
+      "death": false,
+      "disease": false,
+      "earth": false,
+      "electricity": false,
+      "emotion": false,
+      "evil": false,
+      "fear": false,
+      "fire": false,
+      "force": false,
+      "good": false,
+      "healing": false,
+      "illusion": false,
+      "language-dependent": false,
+      "lawful": false,
+      "light": false,
+      "mind-affecting": false,
+      "pain": false,
+      "poison": false,
+      "polymorph": false,
+      "radiation": false,
+      "scrying": false,
+      "sense-dependent": false,
+      "shadow": false,
+      "sonic": false,
+      "summoning": false,
+      "teleportation": false,
+      "water": false
+    },
+    "formula": "",
+    "skillCheck": {
+      "dc": "",
+      "type": "",
+      "variable": false
+    },
+    "properties": {},
+    "save": null,
+    "weaponCategory": "uncategorized",
+    "weaponType": "basicM",
+    "activation": {
+      "cost": null,
+      "type": "none",
+      "macroAfterActivate": null,
+      "macroAfterDeactivate": null,
+      "condition": ""
+    },
+    "area": {
+      "effect": "",
+      "shapable": false,
+      "shape": "",
+      "units": "ft",
+      "value": ""
+    },
+    "duration": {
+      "units": "instantaneous",
+      "value": ""
+    },
+    "isActive": false,
+    "range": {
+      "units": "none",
+      "value": ""
+    },
+    "target": {
+      "value": ""
+    },
+    "uses": {
+      "max": "",
+      "per": "",
+      "value": null
+    },
+    "details": {
+      "category": "feat",
+      "combat": false,
+      "specialAbilityType": ""
+    },
+    "recharge": {
+      "value": "",
+      "charged": false
+    },
+    "requirements": ""
+  },
+  "flags": {
+    "alternityd100-importer": {
+      "importedAt": "2026-06-17T04:12:37.705Z",
+      "importKind": "item-xml",
+      "sourceLabel": "core",
+      "importType": "achievement",
+      "sourceSystem": "sfrpg",
+      "sourceItemType": "achievement",
+      "sourceMass": 0,
+      "sourceProgressLevel": "",
+      "sourceWeaponType": "",
+      "sourceRange": null
+    },
+    "sf-alternity": {
+      "overlay": {
+        "enabled": true,
+        "version": 1
+      },
+      "skillPointCost": {
+        "enabled": false,
+        "category": "feat",
+        "base": 0,
+        "multiplier": 1,
+        "isFlaw": false
+      },
+      "species": {
+        "maxSkillPointsAdjustment": 0
+      },
+      "spells": {
+        "type": {
+          "fx": false,
+          "psionic": false
+        }
+      },
+      "archetypes": {
+        "fxPowerFactor": 1,
+        "psionicPowerFactor": 1,
+        "fxTalentSkillPointCost": 0,
+        "psionicTalentSkillPointCost": 0
+      }
+    }
+  },
+  "folder": "ROOQrDKPrDL7OuPi",
+  "img": "systems/sfrpg/icons/default/achievement.svg",
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14.363",
+    "systemId": "sfrpg",
+    "systemVersion": "14.0.1",
+    "createdTime": 1781669557899,
+    "modifiedTime": 1781670339947,
+    "lastModifiedBy": "WvOk8EzgQVPbHTCl",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": {
+      "worldId": "sfalternity-test-01",
+      "uuid": "Item.xPdCAdd1Ggf21pm9",
+      "coreVersion": "14.363",
+      "systemId": "sfrpg",
+      "systemVersion": "14.0.1"
+    }
+  },
+  "ownership": {
+    "default": 0
+  }
+}

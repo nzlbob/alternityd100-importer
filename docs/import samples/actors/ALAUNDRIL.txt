@@ -1,0 +1,109 @@
+ALAUNDRIL LUCRE-CLASS ESCORT
+
+Compartments: 10
+Maneuvar rating: +1
+Cruising speed: 1 AU/hour
+
+Armament: 2 mass cannons
+Range 5/10/15 Mm d6+2s/d6+1w/d6+3w
+2 launch racks with 16 missiles (6 ARN, 8 CHE, 2 MRB)
+Defenses: Deflection inducer, jammer, chaff
+Armor: Moderate neutronite (5 dur)
+d6+1 (LI), d6+1 (HI), d6 (En)
+Computer: Ordinary computer core, Ordinary engineering
+and battle dedicated computers
+Engines: Induction engine
+Power: 2 mass reactors rated for 20 power factors total
+Drive: 5 light-years per starfall
+
+Roll
+
+Durability: 50
+Acc: 1 Mpp
+Berthing: 36
+
+LI (p)/A
+
+Systems (Dur/Pow) Durability
+Multiband radar (0/0)
+Radio transceiver (0/0)
+Jammer (0/1)
+Turret: mass cannon (3/3)
+Reentry capsule (0/0)
+Engineering 1 Induction engine (6/6)
+Airlock (0/0)
+Engineering 2 Mass reactor (2/")
+Stardrive (3/*)
+Mass reactor (6/")
+Autosupport (0/3)
+Tractor beam (2/*)
+Launch rack [2/1)
+Turret: mass cannon (3/3) 10/10/5
+Launch rack (2/1)
+Laser transceiver (0/1) 10/10/5
+Chaff (1/0)
+Ordinary computer core (1/0)
+Deflection inducer (3/6)
+EM detector (0/0)
+IR detector (0/0)
+Crew quarters (4/0)
+Crew quarters (2/0)
+Sick bay (2/0)
+Autocargo (3/3)
+
+The Lucre-class escorts form the mainstay of Alaundril's
+modest defensive force. With two mass cannons and two
+launch racks, these escort ships give any independent smug-
+gler or pirate reason to reconsider.
+For the most part, the military keeps these prized assets
+close to home in the Tendril system. Occasionally, they can
+also be found in nearby star systems where the businessmen
+of Babel have interests to protect-the shipyards can't resist
+the potential sales, and for many years, the Lucre class ships
+were the only warships for sale to any system in the Verge.
+A few Lucre class ships have fallen into the hands of pirates,
+the Burn pirates (see "System Log,' page 108) are reported
+to have at least two such ships.
+These escorts are produced exclusively at the lon Pro-
+duction shipyards. Forty-six such vessels have been built to
+date, at an average cost of $11.3 million each. Seven more
+are currently on order.
+
+Comp't
+Command
+
+6/6/3
+
+1
+
+2-3
+
+4-5
+
+6-7
+
+8-10 Electronics
+
+Auxiliary
+
+Weapons 1
+
+Weapons 2
+
+12/12/6
+
+10/10/5
+
+12/12/6
+
+8/8/4
+
+11-13 Crew
+14-16 Crew
+
+17-20 Cargo
+
+8/8/4
+B/8/4
+
+6/6/3

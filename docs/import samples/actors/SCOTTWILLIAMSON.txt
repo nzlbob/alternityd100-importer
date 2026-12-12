@@ -1,0 +1,65 @@
+SCOTT WILLIAMSON
+CEO OF ION PRODUCTIONS
+
+Level 13 human Diplomat (Tech Op)
+STR 8
+DEX 9
+CON 9
+Durability: 9/9/5/5
+Move: sprint 16, run 10, walk 4
+Reaction score: Ordinary/2
+
+Attacks
+Unarmed-brawl 9/4/2
+
+Defenses
+Armor: none (LI), none (HI), none (En)
+
+Skills
+Athletics |8]; Unarmed [8]-brawl (9), Vehicle Operation [9],
+Stamina [9]; Business [12]-corporate [15]; Knowledge
+[12]-computer [14], language: Standard (15); Navigation
+[12], Physical Science [12]; System Operation [12]; Techni-
+cal Science [12]-invention |13], knowledge (starship con-
+struction) (14] Administration [12]-bureaucracy [14],
+management (17]; Awareness [12]; Resolve [12]; Culture
+[12]-etiquette: Tendril (16], etiquette: StarMech [14], De-
+ception [12]-bluff [14]; Interaction [12]-bargain [15],
+charm (15], intimidate [15] Leadership [12]-command
+(14], inspire (15).
+
+Williamson, still a reasonably young man by the standards
+of the day at 70, has had a single goal since he was a boy:
+power. He inherited his wealth from his grandfather, multi-
+plied it, and turned his economic success into political lead-
+ership. On Alaundril, that's not hard to imagine, since the
+moon's people prize wealth above other virtues. Fortunately
+for Alaundril's citizens, Williamson's success has added to
+their own.
+On top of the world, Williamson today demonstrates a
+lassitude that he would have abhorred only a few years ago.
+It's clear that within a decade, StarMech leaders will domi-
+nate Tendril and Alaundril. It's unclear whether Williamson
+will accept a position in the new order, or retire and become
+an ultrarich playboy. The early signs are that Willamson is
+feeling the weight of long rule and hopes to retire to a cere-
+monial position.
+Williamson's heir, his daughter Maria, is a largely un-
+known force in Alaundril's politics. Speculation has it that
+StarMech has approached her and been rebuffed.
+
+(0)
+
+INT 12
+WIL 12
+PER 12
+Action check: 12+/11/5/2
+#Actions: 2
+Last resorts: 2
+
+(+1)
+(+1)
+
+d4s/d4+1s/d4+2s
+
+LI/O

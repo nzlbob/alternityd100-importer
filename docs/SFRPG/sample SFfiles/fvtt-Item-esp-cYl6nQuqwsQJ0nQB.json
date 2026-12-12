@@ -1,0 +1,154 @@
+{
+  "name": "ESP",
+  "type": "spell",
+  "system": {
+    "description": {
+      "value": "<p>ESP imported from core.</p>\n<ul>\n<li>Broad skill: yes</li>\n<li>Ability: INT</li>\n<li>Base cost: 6</li>\n<li>Energy: -</li>\n</ul>",
+      "chat": "",
+      "short": "",
+      "unidentified": "",
+      "gmNotes": ""
+    },
+    "ability": "int",
+    "slug": "",
+    "modifiers": [],
+    "source": "core",
+    "level": 0,
+    "allowedClasses": {
+      "myst": false,
+      "precog": false,
+      "tech": false,
+      "wysh": false
+    },
+    "actionTarget": "",
+    "actionType": "",
+    "attackBonus": null,
+    "critical": {
+      "parts": []
+    },
+    "damage": {
+      "parts": [],
+      "primaryGroup": null
+    },
+    "descriptors": {},
+    "formula": "",
+    "skillCheck": {
+      "dc": "",
+      "type": "",
+      "variable": false
+    },
+    "properties": {},
+    "save": null,
+    "weaponCategory": "uncategorized",
+    "weaponType": "basicM",
+    "activation": {
+      "cost": null,
+      "type": "none"
+    },
+    "area": {
+      "effect": "",
+      "shapable": false,
+      "shape": "",
+      "units": "",
+      "value": ""
+    },
+    "duration": {
+      "units": "instantaneous",
+      "value": ""
+    },
+    "isActive": false,
+    "range": {
+      "units": ""
+    },
+    "target": {},
+    "uses": {
+      "max": "",
+      "per": "",
+      "value": null
+    },
+    "concentration": false,
+    "dismissible": false,
+    "isVariableLevel": false,
+    "materials": {
+      "consumed": false,
+      "cost": null,
+      "supply": null,
+      "value": ""
+    },
+    "preparation": {
+      "mode": "",
+      "prepared": false
+    },
+    "scaling": {
+      "d3": false,
+      "d6": false
+    },
+    "school": "abj",
+    "sr": false
+  },
+  "flags": {
+    "alternityd100-importer": {
+      "importedAt": "2026-06-17T04:59:42.041Z",
+      "importKind": "item-xml",
+      "sourceLabel": "core",
+      "importType": "psionic",
+      "sourceSystem": "sfrpg",
+      "sourceItemType": "psionic",
+      "sourceMass": 0,
+      "sourceProgressLevel": "",
+      "sourceWeaponType": "",
+      "sourceRange": null
+    },
+    "sf-alternity": {
+      "overlay": {
+        "enabled": true,
+        "version": 1
+      },
+      "skillPointCost": {
+        "enabled": false,
+        "category": "spell",
+        "base": 0,
+        "multiplier": 1,
+        "isFlaw": false
+      },
+      "species": {
+        "maxSkillPointsAdjustment": 0
+      },
+      "spells": {
+        "type": {
+          "fx": false,
+          "psionic": true
+        }
+      },
+      "archetypes": {
+        "fxPowerFactor": 1,
+        "psionicPowerFactor": 1,
+        "fxTalentSkillPointCost": 0,
+        "psionicTalentSkillPointCost": 0
+      }
+    }
+  },
+  "folder": "uWJ2x0BUzrUGtHdA",
+  "img": "systems/sfrpg/icons/default/spell-book.svg",
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14.363",
+    "systemId": "sfrpg",
+    "systemVersion": "14.0.1",
+    "createdTime": 1781672382242,
+    "modifiedTime": 1781672382300,
+    "lastModifiedBy": "WvOk8EzgQVPbHTCl",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": {
+      "worldId": "sfalternity-test-01",
+      "uuid": "Item.cYl6nQuqwsQJ0nQB",
+      "coreVersion": "14.363",
+      "systemId": "sfrpg",
+      "systemVersion": "14.0.1"
+    }
+  },
+  "ownership": {
+    "default": 0
+  }
+}

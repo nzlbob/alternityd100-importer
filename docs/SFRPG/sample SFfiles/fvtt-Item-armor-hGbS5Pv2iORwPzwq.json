@@ -1,0 +1,210 @@
+{
+  "name": "Armor",
+  "type": "equipment",
+  "img": "systems/sfrpg/icons/default/kevlar-vest.svg",
+  "system": {
+    "slug": "",
+    "modifiers": [],
+    "source": "",
+    "description": {
+      "value": "",
+      "chat": "",
+      "short": "",
+      "unidentified": "",
+      "gmNotes": ""
+    },
+    "ability": "",
+    "actionTarget": "",
+    "actionType": "",
+    "attackBonus": null,
+    "critical": {
+      "parts": []
+    },
+    "damage": {
+      "parts": [],
+      "primaryGroup": null
+    },
+    "descriptors": {},
+    "formula": "",
+    "skillCheck": {
+      "dc": "",
+      "type": "",
+      "variable": false
+    },
+    "properties": {},
+    "save": null,
+    "weaponCategory": "uncategorized",
+    "weaponType": "basicM",
+    "activation": {
+      "cost": null,
+      "type": "none",
+      "condition": ""
+    },
+    "area": {
+      "effect": "",
+      "shapable": false,
+      "shape": "",
+      "units": "ft",
+      "value": ""
+    },
+    "duration": {
+      "units": "instantaneous",
+      "value": ""
+    },
+    "isActive": false,
+    "range": {
+      "units": "none",
+      "value": ""
+    },
+    "target": {
+      "value": ""
+    },
+    "uses": {
+      "max": "",
+      "per": "",
+      "value": null
+    },
+    "container": {
+      "contents": [],
+      "includeContentsInWealthCalculation": true,
+      "isOpen": true,
+      "storage": []
+    },
+    "ammunitionType": "",
+    "capacity": {
+      "max": null,
+      "value": null
+    },
+    "usage": {
+      "per": "",
+      "value": null
+    },
+    "equippable": true,
+    "equipped": false,
+    "identified": true,
+    "isEquipment": true,
+    "magic": false,
+    "proficient": true,
+    "attributes": {
+      "ac": {
+        "value": ""
+      },
+      "customBuilt": false,
+      "dex": {
+        "mod": ""
+      },
+      "hardness": {
+        "value": ""
+      },
+      "hp": {
+        "max": "",
+        "value": null
+      },
+      "size": "medium",
+      "sturdy": true
+    },
+    "bulk": "L",
+    "level": 1,
+    "price": 0,
+    "quantity": 1,
+    "quantityPerPack": 1,
+    "specialMaterials": {
+      "abysium": false,
+      "adamantine": false,
+      "coldiron": false,
+      "diatha": false,
+      "djezet": false,
+      "horacalcum": false,
+      "inubrix": false,
+      "khefak": false,
+      "noqual": false,
+      "nyblantine": false,
+      "purplecores": false,
+      "siccatite": false,
+      "silver": false,
+      "voidglass": false
+    },
+    "armor": {
+      "type": "light",
+      "eac": null,
+      "kac": null,
+      "dex": null,
+      "acp": null,
+      "speedAdjust": null
+    },
+    "equippedBulkMultiplier": 1,
+    "speed": {
+      "land": {
+        "base": 30
+      },
+      "flying": {
+        "base": 0,
+        "baseManeuverability": 0
+      },
+      "swimming": {
+        "base": 0
+      },
+      "burrowing": {
+        "base": 0
+      },
+      "climbing": {
+        "base": 0
+      },
+      "special": "",
+      "mainMovement": "land"
+    },
+    "reach": ""
+  },
+  "effects": [],
+  "folder": null,
+  "flags": {
+    "sf-alternity": {
+      "overlay": {
+        "enabled": true,
+        "version": 1
+      },
+      "skillPointCost": {
+        "enabled": false,
+        "category": "equipment",
+        "base": 0,
+        "multiplier": 1,
+        "isFlaw": false
+      },
+      "archetypes": {
+        "fxPowerFactor": 1,
+        "psionicPowerFactor": 1,
+        "fxTalentSkillPointCost": 0,
+        "psionicTalentSkillPointCost": 0
+      },
+      "species": {
+        "maxSkillPointsAdjustment": 0
+      },
+      "spells": {
+        "type": {
+          "fx": false,
+          "psionic": false
+        }
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.363",
+    "systemId": "sfrpg",
+    "systemVersion": "14.0.1",
+    "createdTime": 1781654180338,
+    "modifiedTime": 1781654186808,
+    "lastModifiedBy": "WvOk8EzgQVPbHTCl",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": {
+      "worldId": "sfalternity-test-01",
+      "uuid": "Item.hGbS5Pv2iORwPzwq",
+      "coreVersion": "14.363",
+      "systemId": "sfrpg",
+      "systemVersion": "14.0.1"
+    }
+  },
+  "ownership": {
+    "default": 0
+  }
+}

@@ -1,0 +1,188 @@
+{
+  "name": "Small Arm Proficiency",
+  "type": "feat",
+  "img": "systems/sfrpg/icons/equipment/weapons/laser-pistol-azimuth.webp",
+  "system": {
+    "ability": "",
+    "actionTarget": "",
+    "actionType": "",
+    "activation": {
+      "type": "",
+      "condition": "",
+      "cost": 0,
+      "macroAfterActivate": null,
+      "macroAfterDeactivate": null
+    },
+    "area": {
+      "effect": "",
+      "shapable": false,
+      "shape": "",
+      "units": "",
+      "value": ""
+    },
+    "attackBonus": 0,
+    "chatFlavor": "",
+    "critical": {
+      "effect": "",
+      "parts": []
+    },
+    "damage": {
+      "parts": [],
+      "primaryGroup": null
+    },
+    "damageNotes": "",
+    "description": {
+      "chat": "",
+      "short": "",
+      "unidentified": "",
+      "value": "<p>You know how to use small arms.</p>\n<hr>\n<p><strong>Benefit</strong>: You gain proficiency in small arms (see Weapon Proficiency on page 243).</p>",
+      "gmNotes": ""
+    },
+    "descriptors": {
+      "acid": false,
+      "air": false,
+      "auditory": false,
+      "calling": false,
+      "chaotic": false,
+      "charm": false,
+      "cold": false,
+      "compulsion": false,
+      "creation": false,
+      "curse": false,
+      "darkness": false,
+      "death": false,
+      "disease": false,
+      "earth": false,
+      "electricity": false,
+      "emotion": false,
+      "evil": false,
+      "fear": false,
+      "fire": false,
+      "force": false,
+      "good": false,
+      "healing": false,
+      "illusion": false,
+      "language-dependent": false,
+      "lawful": false,
+      "light": false,
+      "mind-affecting": false,
+      "pain": false,
+      "poison": false,
+      "polymorph": false,
+      "radiation": false,
+      "scrying": false,
+      "sense-dependent": false,
+      "shadow": false,
+      "sonic": false,
+      "summoning": false,
+      "teleportation": false,
+      "water": false
+    },
+    "details": {
+      "category": "feat",
+      "combat": true,
+      "specialAbilityType": ""
+    },
+    "duration": {
+      "units": "instantaneous",
+      "value": ""
+    },
+    "formula": "",
+    "isActive": false,
+    "modifiers": [
+      {
+        "name": "New Modifier",
+        "modifier": "0",
+        "type": "untyped",
+        "modifierType": "constant",
+        "effectType": "skill",
+        "valueAffected": "",
+        "enabled": true,
+        "source": "",
+        "notes": "",
+        "subtab": "misc",
+        "condition": "",
+        "limitTo": "",
+        "damage": null,
+        "_id": "44280b00-7ef5-4e28-b915-91d1dfec25d1",
+        "max": 0,
+        "customValue": ""
+      }
+    ],
+    "properties": {},
+    "range": {
+      "units": ""
+    },
+    "recharge": {
+      "charged": false,
+      "value": ""
+    },
+    "requirements": "1",
+    "rollNotes": "",
+    "save": {
+      "type": "",
+      "dc": "",
+      "descriptor": "negate"
+    },
+    "skillCheck": {
+      "type": "",
+      "dc": "",
+      "variable": false
+    },
+    "slug": "",
+    "source": "Core Rulebook",
+    "target": {
+      "value": ""
+    },
+    "uses": {
+      "max": "0",
+      "per": "",
+      "value": 0
+    },
+    "weaponCategory": "uncategorized",
+    "weaponType": "basicM"
+  },
+  "_stats": {
+    "coreVersion": "14.363",
+    "systemId": "sfrpg",
+    "systemVersion": "14.0.1",
+    "createdTime": 1781493730244,
+    "modifiedTime": 1781567390512,
+    "lastModifiedBy": "WvOk8EzgQVPbHTCl",
+    "compendiumSource": "Compendium.sfrpg.feats.Item.eXD7gTA4afwSdif2",
+    "duplicateSource": "Item.eXD7gTA4afwSdif2",
+    "exportSource": {
+      "worldId": "sfalternity-test-01",
+      "uuid": "Item.eXD7gTA4afwSdif2",
+      "coreVersion": "14.363",
+      "systemId": "sfrpg",
+      "systemVersion": "14.0.1"
+    }
+  },
+  "effects": [],
+  "folder": "NldpZ8pdDduCZfNC",
+  "flags": {
+    "sf-alternity": {
+      "overlay": {
+        "enabled": true,
+        "version": 1
+      },
+      "skillPointCost": {
+        "enabled": false,
+        "category": "feat",
+        "base": 0,
+        "multiplier": 1,
+        "isFlaw": false
+      },
+      "spells": {
+        "type": {
+          "fx": false,
+          "psionic": false
+        }
+      }
+    }
+  },
+  "ownership": {
+    "default": 0
+  }
+}

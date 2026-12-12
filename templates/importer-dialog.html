@@ -1,0 +1,43 @@
+<form class="alternity-importer-form flexcol">
+  <p class="hint">{{hintText}}</p>
+
+  <div class="form-group">
+    <label for="alternity-import-format">Source format</label>
+    <select id="alternity-import-format" name="format">
+      {{#each formats}}
+      <option value="{{this.value}}">{{this.label}}</option>
+      {{/each}}
+    </select>
+  </div>
+
+  {{#if isSfrpgImport}}
+  <div class="form-group">
+    <label for="alternity-import-actor-type">Import as</label>
+    <select id="alternity-import-actor-type" name="sfrpgActorType">
+      <option value="character">Character</option>
+      <option value="npc2">NPC2</option>
+      <option value="starship">Starship</option>
+    </select>
+  </div>
+  {{/if}}
+
+  <div class="form-group stacked">
+    <label for="alternity-import-file">Import from file</label>
+    <input id="alternity-import-file" type="file" name="sourceFile" accept="{{fileAccept}}" />
+    <div class="hint" data-file-label>No file selected</div>
+  </div>
+
+  <div class="alternity-import-divider"><span>or</span></div>
+
+  <div class="form-group stacked">
+    <label for="alternity-import-source">Paste source text</label>
+    <textarea id="alternity-import-source" name="source" rows="18" placeholder="{{sourcePlaceholder}}"></textarea>
+  </div>
+
+  <div class="alternity-import-actions">
+    <button type="submit">
+      <i class="fas fa-file-import"></i>
+      Import
+    </button>
+  </div>
+</form>

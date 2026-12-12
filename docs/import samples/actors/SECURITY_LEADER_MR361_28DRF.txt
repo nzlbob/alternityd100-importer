@@ -1,0 +1,78 @@
+(+1)
+(+1)
+
+INT 11
+WIL 10
+PER 7
+Action check: 15+/14/7/3
+#Actions: 2
+Last resorts: 0
+
+(+1)
+
+14/7/3 d4+2w/d4+3w/d4+4w
+
+LI/O
+LI/O
+16/8/4 d4+2w/d6+2w/d4+1m HI/O
+
+SECURITY LEADER MR361 28DRF
+(RAMOS EDOUDIN)
+
+Level 8 human Combat Spec
+STR 11
+DEX 12
+CON 9
+Durability: 9/9/5/5
+Move: sprint 22, run 16, walk 4
+Reaction score: Ordinary/2
+
+Attacks
+Unarmed-power 12/6/3 d6+1s/d6+3s/d4+1w
+Combat knife
+11mm pistol
+1-d4 base situation die.
+
+Defenses
+CF coat, long: d4+1 (LI), d4+1 (HI), d6-1 (En)
+
+Skills
+Athletics [11]-climb /12], jump (12], throw /13), Melee
+[11]-blade [14); Unarmed |11|-power [12], Modern
+[12]-pistol (16], SMG [13]; Stealth [12]-hide [13], sneak
+(13], Vehicle [12] Movement [9]-race (10], swim [11], Sta-
+mina [9]-endurance (11], Demolitions [11)-scratch (12], set
+[13]; Knowledge [11]-language: Standard /14], Security
+[11]-devices (12], Tactics |11]; Awareness (10]-intuition
+[12], Interaction [7]
+
+Edoudin is a professional killer who enjoys his work. He
+moves in a shadowy world of dark missions and secret op-
+erations, following Mayasa Ombe's orders without quastion
+or remorse. An excellent strike leader, Ramos has refused
+several promotions to VoidCorp management because he
+has no patience for personnel development. Instead, he in-
+sists on working with the best people he can find and attacks
+the mission at hand with pure, emotionless professionalism
+and pragmatism. Ramos is absolutely ruthless, although he's
+never malicious or unnecessarily cruel. People that could get
+in the way of a job are just obstacles to be removed.
+Ramos Edoudin is a compact man about half a head
+shorter than most humans. He's good-looking and athletic,
+with long dark hair he wears in a ponytail-but one look in
+his cold, emotionless eyes quickly disabuses one of any idea
+that Edoudin might be charismatic or charming. It's just not
+in his nature.
+As the Corrivale security leader, he carries an 11mm pis-
+tol prominently at all times, and when on duty he wears a
+carefully tailored CF long coat with corporate logo promi-
+nently displayed. Ramos is usually escorted by two junior se-
+curity officers, sesheyans identified as DA178 and DA179,
+though they are more often referred to by their nicknames,
+'Bull' and "Bear. The sesheyans hide behind mirrored,
+golden sunglasses that wrap around all eight of their eyes.
+Edoudin's duties take him all over the syster, and he has
+access to a luxury yacht that VoidCarp has outfitted with ex-
+tensive eavesdropping and security equipment. Although it is
+technically referred to as the PC71, Edoudin has nicknamed
+the ship the Talon.

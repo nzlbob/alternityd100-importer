@@ -1,0 +1,100 @@
+{
+  "name": "Armor, Kroath",
+  "type": "starshipArmor",
+  "img": "modules/theNest/images/Ships/systems/Armor_Croath.png",
+  "system": {
+    "attributes": {
+      "blank": false,
+      "source": "",
+      "pubnsource": "",
+      "availability": "com"
+    },
+    "activeDefense": false,
+    "status": "normal",
+    "cost": 0,
+    "price": "€0",
+    "pricePerBHP": "€0",
+    "costMultipliedBySize": false,
+    "pcu": 0,
+    "pcuBonus": 0,
+    "isPowered": true,
+    "pwrPerBHP": 0,
+    "overPowered": false,
+    "isPCUPerBHP": false,
+    "bhpCost": 5,
+    "location": "A",
+    "progressLevel": "pl0",
+    "targetLockBonus": {
+      "radar": {
+        "value": 0
+      },
+      "laser": {
+        "value": 0
+      },
+      "mass": {
+        "value": 0
+      },
+      "thermal": {
+        "value": 0
+      },
+      "psi": {
+        "value": 0
+      }
+    },
+    "description": {
+      "chat": "",
+      "gmnotes": "",
+      "short": "",
+      "value": "",
+      "unidentified": "",
+      "gmNotes": ""
+    },
+    "type": "",
+    "modifiers": [],
+    "armorBonus": 0,
+    "targetLockPenalty": 0,
+    "turnDistancePenalty": 0,
+    "source": "",
+    "pubnsource": "",
+    "availability": "",
+    "armor": {
+      "LI": "1d6+1",
+      "HI": "1d6+1",
+      "EN": "1d6+1"
+    },
+    "damage": {
+      "parts": []
+    },
+    "critical": {
+      "parts": []
+    },
+    "abilityMods": {
+      "parts": []
+    }
+  },
+  "effects": [],
+  "folder": null,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "core": {}
+  },
+  "_stats": {
+    "systemId": "Alternityd100",
+    "systemVersion": "0.648",
+    "coreVersion": "14.365",
+    "createdTime": 1784940158591,
+    "modifiedTime": 1784943636053,
+    "lastModifiedBy": "NYa3Jyp42ftwPd1O",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": {
+      "worldId": "echoes-of-volturnus",
+      "uuid": "Item.ZLf317619PcWgNca",
+      "coreVersion": "14.365",
+      "systemId": "Alternityd100",
+      "systemVersion": "0.648"
+    }
+  }
+}

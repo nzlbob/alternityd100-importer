@@ -1,0 +1,77 @@
+IDAN JIL TIR
+CONCORD DEPUTY AMBASSADOR
+
+Level 12 fraal Mindwalker
+STA 7
+DEX 9
+CON 9
+Durability: 9/9/5/5
+Move: sprint 18, run 12, walk 4
+Reaction score: Ordinary/2
+Psionic energy points: 21
+
+Attacks
+Unarmed
+Electrokinetics
+
+Defenses
+Armor: none (LI), none (HI), none (En)
+
+Skills
+Vehicle Operation [9]; Stamine [9], Knowledge [12]-com-
+puter (13], language: Standard (15), Physical Science [12],
+System Operation [12], Technical Science [12], Administra-
+tion [14]-bureaucracy [16], management (17), Awareness
+[14]-intuition [16]; Resolve [14]-mental (18], Culture
+[9)-etiquette: Tendril (12]; Interaction [9]; Leadership [9],
+ESP (12]-empathy [13], mind reading |16], precognition
+(14], Telekinesis [14)-electrokinetics [19], Telepathy
+(9]-suggest (13).
+
+The ambassador's assistant Idan Jil Tir is the power behind
+the Concord presence in the Tendril systern. Idan generally
+remains a quiet figure during the ambassador's meetings, but
+his ability to read and influence minds often guarantees that
+the Concord's policies succeed. His ability to determine when
+someone is lying has kept the ambassador from mistakes
+more than once. Idan's precognition has several times pro-
+vided valuable warning of an impending threat to the am-
+bassador and once has warned him of a threat to Nova
+Station itself.
+Idan is young by the standards of his people, barely a
+century old. He prefers to stay out of the public aye, never
+accepts speaking engagements, and rarely agrees to public
+appearances except at Ambassador Demerot's side. Secretly,
+he fears that revealing the extent of his influence will just
+make him a target for the Concord's political enemies. He
+may be right.
+Idan's mindwalking expertise is in ESP. He gains a -1
+step bonus whenever using a ESP specialty skill, increasing
+his already formidable ability to read other's minds. He has
+no qualms about using his power secretly. If anything, he
+finds it faintly amusing to sit quietly and learn an adversary's
+secrets while the ambassador chatters on.
+In his spare time, Idan visits the desert retreat of the
+Seers of Torai to talk to the Hatire diocesan there, one of the
+few other fraal of any stature on Alaundril. In many ways,
+the fraal mystic is Idan's mentor. Although Idan is not reli-
+gious, he anjoys the peace of the monastery, and often
+wishes aloud that he could retire there. The ambassador
+pays no heed to all such wishes, an attitude that Idan finds
+irksome.
+
+(+1)
+(+2)
+
+INT 12
+WIL 14
+PER 9
+Action check: 12+/11/5/2
+#Actions: 2
+Last resorts: 1
+
+7/3/1 d4s/d4+1s/d4+2s
+19/8/4 d6+2s/d4w/d4+2w
+
+LI/O
+En/G

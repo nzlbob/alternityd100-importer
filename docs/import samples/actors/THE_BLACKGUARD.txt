@@ -1,0 +1,76 @@
+THE BLACKGUARD
+Refitted Vashon-class Freighter
+
+Compartments: B
+Maneuver rating: 0
+Cruising speed: 1.5 AU/hr
+
+Armament: Mass cannon
+Range 5/10/15 Mm
+MAB missiles (Range 10/20/30) 2d4+1s/2d4w/d8+1m
+Defenses: Jammer, point-deiense gun
+Armor: Light neutronite (0 dur)
+d6 (LD, d6 (HI), d6-1 (En)
+Computer: Marginal
+Engines: Induction engine
+Power: Mass reactor rated at 15 power factors
+Drive: 5 light-years per starfall
+
+Roll
+
+Dur: 32
+Acc: 2 Mpp
+Berthing: 18
+
+d6+2s/d6+1w/d6+3w
+
+LI/A
+
+Comp't
+Command
+
+8/8/4
+
+1-2
+3-4
+
+5-6
+7-9
+
+Auxiliary
+Crew
+
+6/6/3
+
+12/12/6
+6/6/3
+
+10-12 Weapons 1
+
+13-16 Weapons 2
+17-20 Cargo
+
+Systems (Dur/Pow) Durability
+Mass detector (1/0)
+Multiband radar (0/0)
+IR detector (0/0)
+EM detector (0/0)
+Radio transceiver (0/1)
+Point-defense gun (1/1)
+Crew quarters (2/0)
+Computer core (0/0)
+Engineering 1 3x Induction engine (6/6)12/12/6
+Engineering 2 Stardrive (3/0)
+2x Autosupport (0/2)
+Mass reactor (6/0)
+Airlock
+Boarding pod (2/0)
+Crew quarters (1/0)
+Launch tube
+w/15 MAB missiles
+Mass cannon in turret (3/3) 6/6/3
+Cargo hold (3/0)
+
+8/8/4
+
+6/6/3

@@ -1,0 +1,37 @@
+<form class="alternity-importer-form flexcol">
+  <p class="hint">{{hintText}}</p>
+
+  <div class="form-group">
+    <label for="alternity-item-import-format">Source format</label>
+    <select id="alternity-item-import-format" name="format">
+      {{#each formats}}
+      <option value="{{this.value}}">{{this.label}}</option>
+      {{/each}}
+    </select>
+  </div>
+
+  <div class="form-group">
+    <label for="alternity-item-import-root-folder">Root folder name</label>
+    <input id="alternity-item-import-root-folder" type="text" name="rootFolderName" value="{{rootFolderName}}" placeholder="Imported Alternity Items" />
+  </div>
+
+  <div class="form-group stacked">
+    <label for="alternity-item-import-files">Import source files</label>
+    <input id="alternity-item-import-files" type="file" name="sourceFiles" accept="{{fileAccept}}" multiple />
+    <div class="hint" data-file-label>No files selected</div>
+  </div>
+
+  <div class="alternity-import-divider"><span>or</span></div>
+
+  <div class="form-group stacked">
+    <label for="alternity-item-import-source">{{sourceLabel}}</label>
+    <textarea id="alternity-item-import-source" name="source" rows="14" placeholder="{{sourcePlaceholder}}"></textarea>
+  </div>
+
+  <div class="alternity-import-actions">
+    <button type="submit">
+      <i class="fas fa-file-import"></i>
+      Import Items
+    </button>
+  </div>
+</form>

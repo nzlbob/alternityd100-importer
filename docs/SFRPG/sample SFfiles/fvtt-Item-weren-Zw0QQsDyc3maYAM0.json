@@ -1,0 +1,152 @@
+{
+  "name": "Weren",
+  "type": "race",
+  "img": "modules/sf-alternity/images/actors/species/Weren_P01.png",
+  "system": {
+    "type": "humanoid",
+    "abilityMods": {
+      "parts": [
+        [
+          2,
+          "any"
+        ]
+      ]
+    },
+    "description": {
+      "chat": "",
+      "short": "",
+      "unidentified": "",
+      "value": "<p class=\"MsoNormal\">You can't miss a Weren (pronounced \"wear-enn\"). He stands 2.2 meters tall and weighs in at a hefty 180 kilograms. Covered in thick fur, he has a powerful form and wicked claws that make him a formidable opponent even when he's not carrying a weapon. A great mane of hair flares from his head, and his fur ranges from black to shades of grey to almost white.</p><h3>Roleplaying</h3><p class=\"MsoNormal\">Weren approach life with amazing intensity. When they embrace a new idea or belief, they become zealots.</p><p class=\"MsoNormal\">They profess the tenets of those beliefs with word, deed, claw, and war mace. Though they're built for battle, Weren also love to talk and share ideas. Not every discussion leads to a fight, and most Weren won't battle those weaker than themselves unless they are left with no choice. They have strict codes concerning honour, combat etiquette, and noble acts.</p><p class=\"MsoNormal\">Most Weren are fierce warriors, embracing the Combat Spec profession, though a few make strides as Diplomats of one sort or another, especially as clergy of a human faith or shamans of their own culture.</p><p class=\"MsoNormal\">They have no extraordinary talent as Free Agents, Mindwalkers, or Tech Ops, however, and few Weren heroes pursue those professions. Indeed, Weren just can't get the hang of any technology beyond their own level of advancement, and even most of those living in an advanced society can't use such items without penalty.</p><h3>Special Abilities</h3><p class=\"MsoNormal\">Superior Durability: A Weren is better able to withstand physical damage than members of other species. When determining a Weren's stamina rating, use the character's Constitution score × 1.5 (rounding down if necessary to produce a whole number).</p><p class=\"MsoNormal\">Natural Weapon: A Weren has retractable claws at the end of his arms that can be used in combat if the character makes a successful Unarmed Attack-brawl or power martial arts skill check. The claws do damage of d4+2w, plus any Strength bonus that might apply</p><p class=\"MsoNormal\">Camouflage: </p><p class=\"MsoNormal\">A Weren's fur shimmers and changes colour to match his surroundings, making it hard to see him in natural terrain. Even in an urban setting, this natural camouflage causes the Weren to blend into the background. Close up, the Weren isn't hard to see unless he's perfectly still and in natural terrain. The benefit most often comes into play when observers are at a distance; the Weren is hard to pick out against the background, </p><p class=\"MsoNormal\">Giving a +2 bonus to KAC weapon attacks aimed against him.</p><p class=\"MsoNormal\">Primitive Culture: Because Weren come from a primitive culture and are less adaptable than other species when it comes to high technology, they receive a -8 Skill Points.</p>",
+      "gmNotes": ""
+    },
+    "hp": {
+      "value": 0
+    },
+    "modifiers": [
+      {
+        "name": "Weren HP",
+        "modifier": "@abilities.con.value",
+        "type": "racial",
+        "modifierType": "constant",
+        "effectType": "hit-points",
+        "valueAffected": "",
+        "enabled": true,
+        "source": "",
+        "notes": "",
+        "subtab": "misc",
+        "condition": "",
+        "_id": "b9107b83-2521-42bd-ba5f-77873f158428",
+        "max": 0,
+        "customValue": "",
+        "limitTo": ""
+      },
+      {
+        "name": "Weren Stamina",
+        "modifier": "floor(@abilities.con.value * 1.5)",
+        "type": "racial",
+        "modifierType": "constant",
+        "effectType": "stamina-points",
+        "valueAffected": "",
+        "enabled": true,
+        "source": "",
+        "notes": "",
+        "subtab": "misc",
+        "condition": "",
+        "_id": "75df129e-7012-4bfd-b8ac-085d5b5d0460",
+        "max": 0,
+        "customValue": "",
+        "limitTo": ""
+      },
+      {
+        "name": "SF-A Stamina Mod",
+        "modifier": "0-(@abilities.con.mod * @details.level.value)",
+        "type": "untyped",
+        "modifierType": "constant",
+        "effectType": "stamina-points",
+        "valueAffected": "",
+        "enabled": true,
+        "source": "",
+        "notes": "",
+        "subtab": "misc",
+        "condition": "",
+        "_id": "55a20fd7-5321-4f22-9c00-9c9ed28591ff",
+        "max": 0,
+        "customValue": "",
+        "limitTo": ""
+      },
+      {
+        "name": "Weren Camouflage",
+        "modifier": "+2",
+        "type": "racial",
+        "modifierType": "constant",
+        "effectType": "ac",
+        "valueAffected": "kac",
+        "enabled": true,
+        "source": "",
+        "notes": "",
+        "subtab": "misc",
+        "condition": "",
+        "limitTo": "",
+        "damage": null,
+        "_id": "a93e0666-cee5-4032-8267-b78546eec277",
+        "max": 0,
+        "customValue": ""
+      }
+    ],
+    "size": "medium",
+    "slug": "",
+    "source": "CRB pg. 44",
+    "subtype": "human"
+  },
+  "_stats": {
+    "coreVersion": "14.363",
+    "systemId": "sfrpg",
+    "systemVersion": "14.0.1",
+    "createdTime": 1781577725761,
+    "modifiedTime": 1781581632311,
+    "lastModifiedBy": "WvOk8EzgQVPbHTCl",
+    "compendiumSource": "Compendium.sfrpg.races.Item.AMBcyDZDtJ1OOzh3",
+    "duplicateSource": "Item.9fEeC7VKdf95Nkd9",
+    "exportSource": {
+      "worldId": "sfalternity-test-01",
+      "uuid": "Item.Zw0QQsDyc3maYAM0",
+      "coreVersion": "14.363",
+      "systemId": "sfrpg",
+      "systemVersion": "14.0.1"
+    }
+  },
+  "effects": [],
+  "folder": "ZnSq1lzs6g8jtwRe",
+  "flags": {
+    "sf-alternity": {
+      "overlay": {
+        "enabled": true,
+        "version": 1
+      },
+      "skillPointCost": {
+        "enabled": false,
+        "category": "race",
+        "base": 0,
+        "multiplier": 1,
+        "isFlaw": false
+      },
+      "spells": {
+        "type": {
+          "fx": false,
+          "psionic": false
+        }
+      },
+      "species": {
+        "maxSkillPointsAdjustment": -8
+      }
+    },
+    "sfrpg": {
+      "expanded": {
+        "WvOk8EzgQVPbHTCl": false
+      }
+    }
+  },
+  "ownership": {
+    "default": 0
+  }
+}

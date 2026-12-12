@@ -1,0 +1,99 @@
+{
+  "name": "Moderate Ceremetal",
+  "type": "starshipArmor",
+  "img": "modules/alt_core/images/Ships/systems/armor-cera.png",
+  "system": {
+    "attributes": {
+      "blank": false,
+      "source": "",
+      "pubnsource": "",
+      "availability": "com"
+    },
+    "activeDefense": false,
+    "status": "normal",
+    "cost": 0,
+    "price": 0,
+    "pricePerBHP": 200000,
+    "costMultipliedBySize": false,
+    "pcu": 0,
+    "pcuBonus": 0,
+    "isPowered": true,
+    "pwrPerBHP": 0,
+    "overPowered": false,
+    "isPCUPerBHP": false,
+    "bhpCost": 5,
+    "location": "A",
+    "progressLevel": "pl0",
+    "targetLockBonus": {
+      "radar": {
+        "value": 0
+      },
+      "laser": {
+        "value": 0
+      },
+      "mass": {
+        "value": 0
+      },
+      "thermal": {
+        "value": 0
+      },
+      "psi": {
+        "value": 0
+      }
+    },
+    "description": {
+      "chat": "",
+      "gmnotes": "",
+      "short": "",
+      "value": "<h1>Cerametal</h1>\n<p>Combining the heat-resistant qualities of tough ceramics with the ductile strength of metal, cerametal armor offers a good compromise between protection and economy.</p>",
+      "unidentified": ""
+    },
+    "type": "",
+    "modifiers": [],
+    "armorBonus": 0,
+    "targetLockPenalty": 0,
+    "turnDistancePenalty": 0,
+    "source": "",
+    "pubnsource": "",
+    "availability": "",
+    "armor": {
+      "LI": "1d6-1",
+      "HI": "1d4+1",
+      "EN": "1d4+1"
+    },
+    "damage": {
+      "parts": []
+    },
+    "critical": {
+      "parts": []
+    },
+    "abilityMods": {
+      "parts": []
+    }
+  },
+  "effects": [],
+  "folder": "Yr16ef0UtoWndxye",
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "core": {}
+  },
+  "_stats": {
+    "systemId": "Alternityd100",
+    "systemVersion": "0.648",
+    "coreVersion": "14.365",
+    "createdTime": 1784940158591,
+    "modifiedTime": 1784940158592,
+    "lastModifiedBy": "NYa3Jyp42ftwPd1O",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": {
+      "worldId": "echoes-of-volturnus",
+      "uuid": "Item.QMnITjkEHFmffrKZ",
+      "coreVersion": "14.365",
+      "systemId": "Alternityd100",
+      "systemVersion": "0.648"
+    }
+  }
+}

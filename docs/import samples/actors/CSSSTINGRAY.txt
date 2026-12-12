@@ -1,0 +1,98 @@
+Durability: 40
+Acc: 2 Mpp
+Berthing: 12
+
+En(e)/A
+
+Systems Dur/Pow)
+Airlock (0/0)
+Mass transceiver (1/1)
+Radio transceiver (0/1)
+Multiband radar (0/0)
+Computer core (1/0)
+Crew quarters (2/0)
+Engineering Stardrive (3/*)
+3x Induction engine (6/6)
+Auxiliary 1 Autosupport (0/1)
+Mass reactor (4/0)
+Auxiliary 2 Autosupport (0/1)
+Mass reactor (4/*)
+Mass detector (1/0)
+2 x Deflection inducers (2/4)
+Laser transceiver (0/1)
+Airlock (1/0)
+Cargo bay (3/0)
+13-16 Weapons 1 Plasma cannon in turret (4/3) 8/8/4
+17-20 Weapons 2 Plasma cannon in turret (4/3) 8/8/4
+
+Captain N'drochi's ship is a battle-scarred and finely-tuned
+machine emblazoned with clear Concord markings, the 12-
+person crew of the Stingray knows how to wring every last
+drop of performance from the ship's engines, weapons, and
+deflection inducers. Like other Manta-class ships, it was built
+at the Hale Memorial shipyards of Concord Taurus in the
+2470s. The Stingray saw action during the Rigunmor-Bore-
+alin skirmishes of 2481, and served with distinction. Three
+of the crew members are veterans of that action.
+The Stingray relies on its plasma cannons for offensive
+power, but it is also a very fast and maneuverable ship. The
+Stngray can outrun many of the corsairs, who tend to oper-
+ate older, slower ships.
+The crew has trained in running under communications
+silence and in asteroid emulation, a tactic that consists of de-
+liberately setting the vessel into a tumble resembling the nat-
+ural orbit of an asteroid of the Inner or the Outer Belt. Once
+in a tumble, the Stingray can't be detected by corsairs as
+anything other than an other tumbling, metallic rock. At this
+point, the ship's sensors are deployed to listen in on corsair
+radio traffic; the ship's crew includes a code-cracking com-
+munication specialist. When a signal is picked up, the ship's
+speed allows it to intercept its target quickly and silently.
+
+CSS STINGRAY
+Concord Manta-class Cutter
+
+Compartments: 8
+Maneuver rating: 0
+Cruising speed: 1.5 AU/hr
+
+Armament: 2 plasma cannons
+Hange 4/8/16 Mm d6+2w/d8+2w/d6+1m
+Defenses: Deflection inducer, jammer
+Armor: Moderate cerametal (4 dur)
+d4+1 (LI), d4+1 (HI), d4+1 (En)
+Computer: Ordinary core, Ordinary battle computer, Ordinary
+nav computers
+Engines: Induction engine
+Power: 2 mass reactors rated at 10 power factors each
+Drive: 5 light-years per starfall
+
+Roll
+
+Comp't
+Command
+
+Durability
+8/8/4
+
+1-2
+
+3-4
+
+5-6
+
+7-9
+
+Electronics
+
+18/18/9
+
+B/8/4
+
+B/8/4
+
+6/6/3
+
+10-12 Cargo
+
+8/8/4

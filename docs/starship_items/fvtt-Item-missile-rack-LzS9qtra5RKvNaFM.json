@@ -1,0 +1,156 @@
+{
+  "folder": null,
+  "name": "Missile Rack",
+  "type": "starshipWeapon",
+  "img": "modules/alt_core/images/Ships/systems/170.png",
+  "system": {
+    "attributes": {
+      "blank": false,
+      "source": "",
+      "pubnsource": "",
+      "availability": "com"
+    },
+    "activeDefense": false,
+    "status": "normal",
+    "cost": 0,
+    "price": 0,
+    "pricePerBHP": 0,
+    "costMultipliedBySize": false,
+    "pcu": 1,
+    "pcuBonus": 0,
+    "isPowered": true,
+    "pwrPerBHP": 0,
+    "overPowered": false,
+    "isPCUPerBHP": false,
+    "bhpCost": 2,
+    "location": "F",
+    "progressLevel": "6",
+    "targetLockBonus": {
+      "radar": {
+        "value": 0
+      },
+      "laser": {
+        "value": 0
+      },
+      "mass": {
+        "value": 0
+      },
+      "thermal": {
+        "value": 0
+      },
+      "psi": {
+        "value": 0
+      }
+    },
+    "description": {
+      "chat": "",
+      "gmnotes": "",
+      "short": "",
+      "value": "",
+      "unidentified": "",
+      "gmNotes": ""
+    },
+    "type": "",
+    "modifiers": [],
+    "ordnance": [],
+    "class": "light",
+    "weaponType": "missile",
+    "speed": 0,
+    "attackBonus": 0,
+    "ordnanceType": "",
+    "special": {},
+    "mount": {
+      "mounted": false,
+      "arc": {
+        "front": false,
+        "port": false,
+        "stbd": false,
+        "aft": false,
+        "zero": false
+      },
+      "type": "fixed"
+    },
+    "capacity": {
+      "value": null,
+      "max": 8,
+      "sreload": false
+    },
+    "damage": {
+      "type": "",
+      "ord": {
+        "dice": "",
+        "type": ""
+      },
+      "goo": {
+        "dice": "",
+        "type": ""
+      },
+      "ama": {
+        "dice": "",
+        "type": ""
+      }
+    },
+    "weaponCategory": "uncategorized",
+    "actions": "3",
+    "clipSize": "10",
+    "clipCost": "10",
+    "hide": "0",
+    "mass": "1",
+    "Cost": "100",
+    "skill": "weapo",
+    "accur": "",
+    "mode": {
+      "fire": true,
+      "burst": false,
+      "auto": false,
+      "battery": false
+    },
+    "range": {
+      "short": 1,
+      "medium": 1,
+      "long": 1
+    },
+    "firepower": "",
+    "firepowerN": 1,
+    "properties": {},
+    "proficient": true,
+    "container": {
+      "contents": [],
+      "storage": [
+        {
+          "type": "slot",
+          "subtype": "fusion",
+          "amount": 0,
+          "acceptsType": [
+            "fusion"
+          ],
+          "affectsEncumbrance": true,
+          "weightProperty": "level"
+        }
+      ],
+      "isOpen": true
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.365",
+    "systemId": "Alternityd100",
+    "systemVersion": "0.648",
+    "createdTime": 1784940177227,
+    "modifiedTime": 1784943636053,
+    "lastModifiedBy": "NYa3Jyp42ftwPd1O",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": {
+      "worldId": "echoes-of-volturnus",
+      "uuid": "Item.LzS9qtra5RKvNaFM",
+      "coreVersion": "14.365",
+      "systemId": "Alternityd100",
+      "systemVersion": "0.648"
+    }
+  }
+}

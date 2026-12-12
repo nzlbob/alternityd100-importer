@@ -1,0 +1,198 @@
+{
+  "folder": "LN0b1BdzSe5wSW65",
+  "name": "Ambidextrous",
+  "type": "feat",
+  "img": "systems/sfrpg/icons/default/achievement.svg",
+  "system": {
+    "slug": "",
+    "modifiers": [
+      {
+        "name": "Ambidextrous Primary",
+        "modifier": "-2",
+        "type": "untyped",
+        "modifierType": "formula",
+        "effectType": "all-attacks",
+        "valueAffected": "",
+        "enabled": false,
+        "source": "",
+        "notes": "",
+        "subtab": "misc",
+        "condition": "",
+        "_id": "4cbaa8ad-73b7-41ee-8d2e-9cd4b2fa7f70",
+        "max": 0,
+        "customValue": "",
+        "limitTo": ""
+      },
+      {
+        "name": "Ambidextrous Secondary",
+        "modifier": "-6",
+        "type": "untyped",
+        "modifierType": "formula",
+        "effectType": "all-attacks",
+        "valueAffected": "",
+        "enabled": false,
+        "source": "",
+        "notes": "",
+        "subtab": "misc",
+        "condition": "",
+        "limitTo": "",
+        "damage": null,
+        "_id": "fa0a7fdd-7b00-4049-ab17-13f552f568d7",
+        "max": 0,
+        "customValue": ""
+      }
+    ],
+    "source": "",
+    "description": {
+      "value": "<p>SFAlternity</p><p>As a Standard action make a primary attack with a n extra attack with a 2nd off hand weapon  </p><p>A hero with this perk can use both hands at the same time with more ease than someone who is not ambidextrous. A hero without this perk suffers penalties when using his off hand or when attempting to use two weapons in combat. (See \"Attacking with Two Weapons\" on page 57 in Chapter 3: Heroes in Action.) With this perk, the penalty for the action using the off hand is reduced to +2 steps, and the penalty for the primary hand is eliminated.</p>",
+      "chat": "",
+      "short": "",
+      "unidentified": "",
+      "gmNotes": ""
+    },
+    "ability": "",
+    "actionTarget": "",
+    "actionType": "",
+    "attackBonus": null,
+    "critical": {
+      "parts": []
+    },
+    "damage": {
+      "parts": [],
+      "primaryGroup": null
+    },
+    "descriptors": {
+      "acid": false,
+      "air": false,
+      "auditory": false,
+      "calling": false,
+      "chaotic": false,
+      "charm": false,
+      "cold": false,
+      "compulsion": false,
+      "creation": false,
+      "curse": false,
+      "darkness": false,
+      "death": false,
+      "disease": false,
+      "earth": false,
+      "electricity": false,
+      "emotion": false,
+      "evil": false,
+      "fear": false,
+      "fire": false,
+      "force": false,
+      "good": false,
+      "healing": false,
+      "illusion": false,
+      "language-dependent": false,
+      "lawful": false,
+      "light": false,
+      "mind-affecting": false,
+      "pain": false,
+      "poison": false,
+      "polymorph": false,
+      "radiation": false,
+      "scrying": false,
+      "sense-dependent": false,
+      "shadow": false,
+      "sonic": false,
+      "summoning": false,
+      "teleportation": false,
+      "water": false
+    },
+    "formula": "",
+    "skillCheck": {
+      "dc": "",
+      "type": "",
+      "variable": false
+    },
+    "properties": {},
+    "save": null,
+    "weaponCategory": "uncategorized",
+    "weaponType": "basicM",
+    "activation": {
+      "cost": null,
+      "type": "none",
+      "macroAfterActivate": null,
+      "macroAfterDeactivate": null,
+      "condition": ""
+    },
+    "area": {
+      "effect": "",
+      "shapable": false,
+      "shape": "",
+      "units": "ft",
+      "value": ""
+    },
+    "duration": {
+      "units": "instantaneous",
+      "value": ""
+    },
+    "isActive": false,
+    "range": {
+      "units": "none",
+      "value": ""
+    },
+    "target": {
+      "value": ""
+    },
+    "uses": {
+      "max": "",
+      "per": "",
+      "value": null
+    },
+    "details": {
+      "category": "feat",
+      "combat": false,
+      "specialAbilityType": ""
+    },
+    "recharge": {
+      "value": "",
+      "charged": false
+    },
+    "requirements": ""
+  },
+  "effects": [],
+  "flags": {
+    "sf-alternity": {
+      "overlay": {
+        "enabled": true,
+        "version": 1
+      },
+      "skillPointCost": {
+        "enabled": false,
+        "category": "feat",
+        "base": 4,
+        "multiplier": 1,
+        "isFlaw": false
+      },
+      "spells": {
+        "type": {
+          "fx": false,
+          "psionic": false
+        }
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.363",
+    "systemId": "sfrpg",
+    "systemVersion": "14.0.1",
+    "createdTime": 1781571824414,
+    "modifiedTime": 1781604942363,
+    "lastModifiedBy": "WvOk8EzgQVPbHTCl",
+    "compendiumSource": null,
+    "duplicateSource": "Item.PLqjToD7oAsXoJCO",
+    "exportSource": {
+      "worldId": "sfalternity-test-01",
+      "uuid": "Item.PLqjToD7oAsXoJCO",
+      "coreVersion": "14.363",
+      "systemId": "sfrpg",
+      "systemVersion": "14.0.1"
+    }
+  },
+  "ownership": {
+    "default": 0
+  }
+}

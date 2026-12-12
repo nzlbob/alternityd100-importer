@@ -1,0 +1,895 @@
+{
+  "name": "Fleet Carrier",
+  "type": "starshipFrame",
+  "img": "systems/Alternityd100/images/Ships/galactica.png",
+  "effects": [],
+  "flags": {
+    "core": {}
+  },
+  "system": {
+    "attributes": {
+      "blank": false,
+      "source": "",
+      "pubnsource": "",
+      "availability": "com",
+      "stu": {
+        "label": "Stun",
+        "min": 0,
+        "base": 0,
+        "value": 0,
+        "temp": 0,
+        "tempmax": 0,
+        "tooltip": []
+      },
+      "wou": {
+        "label": "Wounds",
+        "min": 0,
+        "base": 0,
+        "value": 0,
+        "temp": 0,
+        "tempmax": 0,
+        "tooltip": []
+      },
+      "mor": {
+        "label": "Mortal",
+        "min": 0,
+        "base": 0,
+        "value": 0,
+        "temp": 0,
+        "tempmax": 0,
+        "tooltip": []
+      },
+      "cri": {
+        "label": "Critical",
+        "min": 0,
+        "base": 0,
+        "value": 0,
+        "max": 0,
+        "temp": 0,
+        "tempmax": 100,
+        "tooltip": []
+      },
+      "scanRes": 0
+    },
+    "activeDefense": false,
+    "status": "normal",
+    "cost": 0,
+    "price": 1500000000,
+    "pricePerBHP": 0,
+    "costMultipliedBySize": false,
+    "pcu": null,
+    "pcuBonus": 0,
+    "isPowered": true,
+    "pwrPerBHP": 0,
+    "overPowered": false,
+    "isPCUPerBHP": false,
+    "bhpCost": 0,
+    "location": "F",
+    "progressLevel": "pl0",
+    "targetLockBonus": {
+      "radar": {
+        "value": 0
+      },
+      "laser": {
+        "value": 0
+      },
+      "mass": {
+        "value": 0
+      },
+      "thermal": {
+        "value": 0
+      },
+      "psi": {
+        "value": 0
+      }
+    },
+    "description": {
+      "chat": "",
+      "gmnotes": "",
+      "short": "",
+      "value": "<h1>Fleet Carrier</h1>\n<p>Designed to carry large numbers of strike craft and interceptors, the fleet carrier has the ability to launch devastating attacks from millions of kilometers away. Most are very lightly armed, relying on their escorting vessels to defend them against attack.</p>",
+      "unidentified": "",
+      "gmNotes": ""
+    },
+    "type": "",
+    "modifiers": [],
+    "size": "heavy",
+    "maneuverability": 1,
+    "hitpoints": {
+      "base": 0,
+      "increment": 0
+    },
+    "numCompartments": 6,
+    "zones": 0,
+    "zoneLimit": 260,
+    "durability": 50,
+    "damageThreshold": {
+      "base": 0
+    },
+    "hullPoints": {
+      "base": 1600,
+      "bonus": 0,
+      "total": 24,
+      "used": 0
+    },
+    "percent05": 1,
+    "percent10": 2,
+    "toughness": "heavy",
+    "target": -3,
+    "mvr": 4,
+    "weaponMounts": {
+      "forward": {
+        "lightSlots": 0,
+        "heavySlots": 0,
+        "capitalSlots": 0,
+        "spinalSlots": 0
+      },
+      "aft": {
+        "lightSlots": 0,
+        "heavySlots": 0,
+        "capitalSlots": 0,
+        "spinalSlots": 0
+      },
+      "port": {
+        "lightSlots": 0,
+        "heavySlots": 0,
+        "capitalSlots": 0,
+        "spinalSlots": 0
+      },
+      "starboard": {
+        "lightSlots": 0,
+        "heavySlots": 0,
+        "capitalSlots": 0,
+        "spinalSlots": 0
+      },
+      "turret": {
+        "lightSlots": 0,
+        "heavySlots": 0,
+        "capitalSlots": 0,
+        "spinalSlots": 0
+      }
+    },
+    "expansionBays": 0,
+    "crew": {
+      "minimum": 40,
+      "maximum": 1600
+    },
+    "hullType": "fleetcarrier",
+    "source": "",
+    "pubnsource": "",
+    "availability": "",
+    "compartment": {
+      "F": {
+        "name": "Forward",
+        "location": "F",
+        "contents": [],
+        "sub": "",
+        "isCompartment": false,
+        "value": 5,
+        "max": 10,
+        "durability": {
+          "stu": {
+            "endPhase": 0,
+            "bad": [],
+            "good": [],
+            "max": 0,
+            "name": "Stun",
+            "value": 0
+          },
+          "wou": {
+            "endPhase": 0,
+            "bad": [],
+            "good": [],
+            "max": 0,
+            "name": "Wound",
+            "value": 0
+          },
+          "mor": {
+            "endPhase": 0,
+            "bad": [],
+            "good": [],
+            "max": 0,
+            "name": "Mortal",
+            "value": 0
+          }
+        }
+      },
+      "FFC": {
+        "name": "Forward Forward Centre",
+        "location": "FFC",
+        "contents": [],
+        "sub": "",
+        "isCompartment": false,
+        "value": 0,
+        "max": 10,
+        "durability": {
+          "stu": {
+            "endPhase": 0,
+            "bad": [],
+            "good": [],
+            "max": 0,
+            "name": "Stun",
+            "value": 0
+          },
+          "wou": {
+            "endPhase": 0,
+            "bad": [],
+            "good": [],
+            "max": 0,
+            "name": "Wound",
+            "value": 0
+          },
+          "mor": {
+            "endPhase": 0,
+            "bad": [],
+            "good": [],
+            "max": 0,
+            "name": "Mortal",
+            "value": 0
+          }
+        }
+      },
+      "FC": {
+        "name": "Forward Centre",
+        "location": "FC",
+        "contents": [],
+        "sub": "",
+        "isCompartment": false,
+        "value": 0,
+        "max": 10,
+        "durability": {
+          "stu": {
+            "endPhase": 0,
+            "bad": [],
+            "good": [],
+            "max": 0,
+            "name": "Stun",
+            "value": 0
+          },
+          "wou": {
+            "endPhase": 0,
+            "bad": [],
+            "good": [],
+            "max": 0,
+            "name": "Wound",
+            "value": 0
+          },
+          "mor": {
+            "endPhase": 0,
+            "bad": [],
+            "good": [],
+            "max": 0,
+            "name": "Mortal",
+            "value": 0
+          }
+        }
+      },
+      "CF": {
+        "name": "Centre Forward",
+        "location": "CF",
+        "contents": [],
+        "sub": "",
+        "isCompartment": false,
+        "value": 0,
+        "max": 10,
+        "durability": {
+          "stu": {
+            "endPhase": 0,
+            "bad": [],
+            "good": [],
+            "max": 0,
+            "name": "Stun",
+            "value": 0
+          },
+          "wou": {
+            "endPhase": 0,
+            "bad": [],
+            "good": [],
+            "max": 0,
+            "name": "Wound",
+            "value": 0
+          },
+          "mor": {
+            "endPhase": 0,
+            "bad": [],
+            "good": [],
+            "max": 0,
+            "name": "Mortal",
+            "value": 0
+          }
+        }
+      },
+      "CA": {
+        "name": "Centre Aft",
+        "location": "CA",
+        "contents": [],
+        "sub": "",
+        "isCompartment": false,
+        "value": 0,
+        "max": 10,
+        "durability": {
+          "stu": {
+            "endPhase": 0,
+            "bad": [],
+            "good": [],
+            "max": 0,
+            "name": "Stun",
+            "value": 0
+          },
+          "wou": {
+            "endPhase": 0,
+            "bad": [],
+            "good": [],
+            "max": 0,
+            "name": "Wound",
+            "value": 0
+          },
+          "mor": {
+            "endPhase": 0,
+            "bad": [],
+            "good": [],
+            "max": 0,
+            "name": "Mortal",
+            "value": 0
+          }
+        }
+      },
+      "AC": {
+        "name": "Aft Centre",
+        "location": "AC",
+        "contents": [],
+        "sub": "",
+        "isCompartment": false,
+        "value": 0,
+        "max": 10,
+        "durability": {
+          "stu": {
+            "endPhase": 0,
+            "bad": [],
+            "good": [],
+            "max": 0,
+            "name": "Stun",
+            "value": 0
+          },
+          "wou": {
+            "endPhase": 0,
+            "bad": [],
+            "good": [],
+            "max": 0,
+            "name": "Wound",
+            "value": 0
+          },
+          "mor": {
+            "endPhase": 0,
+            "bad": [],
+            "good": [],
+            "max": 0,
+            "name": "Mortal",
+            "value": 0
+          }
+        }
+      },
+      "AAC": {
+        "name": "Aft Aft Centre",
+        "location": "AAC",
+        "contents": [],
+        "sub": "",
+        "isCompartment": false,
+        "value": 0,
+        "max": 10,
+        "durability": {
+          "stu": {
+            "endPhase": 0,
+            "bad": [],
+            "good": [],
+            "max": 0,
+            "name": "Stun",
+            "value": 0
+          },
+          "wou": {
+            "endPhase": 0,
+            "bad": [],
+            "good": [],
+            "max": 0,
+            "name": "Wound",
+            "value": 0
+          },
+          "mor": {
+            "endPhase": 0,
+            "bad": [],
+            "good": [],
+            "max": 0,
+            "name": "Mortal",
+            "value": 0
+          }
+        }
+      },
+      "A": {
+        "name": "Aft",
+        "location": "A",
+        "contents": [],
+        "sub": "",
+        "isCompartment": false,
+        "value": 0,
+        "max": 10,
+        "durability": {
+          "stu": {
+            "endPhase": 0,
+            "bad": [],
+            "good": [],
+            "max": 0,
+            "name": "Stun",
+            "value": 0
+          },
+          "wou": {
+            "endPhase": 0,
+            "bad": [],
+            "good": [],
+            "max": 0,
+            "name": "Wound",
+            "value": 0
+          },
+          "mor": {
+            "endPhase": 0,
+            "bad": [],
+            "good": [],
+            "max": 0,
+            "name": "Mortal",
+            "value": 0
+          }
+        }
+      },
+      "FFL": {
+        "name": "Forward Forward Left",
+        "location": "FFL",
+        "contents": [],
+        "sub": "",
+        "isCompartment": false,
+        "value": 0,
+        "max": 10,
+        "durability": {
+          "stu": {
+            "endPhase": 0,
+            "bad": [],
+            "good": [],
+            "max": 0,
+            "name": "Stun",
+            "value": 0
+          },
+          "wou": {
+            "endPhase": 0,
+            "bad": [],
+            "good": [],
+            "max": 0,
+            "name": "Wound",
+            "value": 0
+          },
+          "mor": {
+            "endPhase": 0,
+            "bad": [],
+            "good": [],
+            "max": 0,
+            "name": "Mortal",
+            "value": 0
+          }
+        }
+      },
+      "FFR": {
+        "name": "Forward Forward Right",
+        "location": "FFR",
+        "contents": [],
+        "sub": "",
+        "isCompartment": false,
+        "value": 0,
+        "max": 10,
+        "durability": {
+          "stu": {
+            "endPhase": 0,
+            "bad": [],
+            "good": [],
+            "max": 0,
+            "name": "Stun",
+            "value": 0
+          },
+          "wou": {
+            "endPhase": 0,
+            "bad": [],
+            "good": [],
+            "max": 0,
+            "name": "Wound",
+            "value": 0
+          },
+          "mor": {
+            "endPhase": 0,
+            "bad": [],
+            "good": [],
+            "max": 0,
+            "name": "Mortal",
+            "value": 0
+          }
+        }
+      },
+      "FL": {
+        "name": "Forward Left",
+        "location": "FL",
+        "contents": [],
+        "sub": "",
+        "isCompartment": false,
+        "value": 0,
+        "max": 10,
+        "durability": {
+          "stu": {
+            "endPhase": 0,
+            "bad": [],
+            "good": [],
+            "max": 0,
+            "name": "Stun",
+            "value": 0
+          },
+          "wou": {
+            "endPhase": 0,
+            "bad": [],
+            "good": [],
+            "max": 0,
+            "name": "Wound",
+            "value": 0
+          },
+          "mor": {
+            "endPhase": 0,
+            "bad": [],
+            "good": [],
+            "max": 0,
+            "name": "Mortal",
+            "value": 0
+          }
+        }
+      },
+      "FR": {
+        "name": "Forward Right",
+        "location": "FR",
+        "contents": [],
+        "sub": "",
+        "isCompartment": false,
+        "value": 0,
+        "max": 10,
+        "durability": {
+          "stu": {
+            "endPhase": 0,
+            "bad": [],
+            "good": [],
+            "max": 0,
+            "name": "Stun",
+            "value": 0
+          },
+          "wou": {
+            "endPhase": 0,
+            "bad": [],
+            "good": [],
+            "max": 0,
+            "name": "Wound",
+            "value": 0
+          },
+          "mor": {
+            "endPhase": 0,
+            "bad": [],
+            "good": [],
+            "max": 0,
+            "name": "Mortal",
+            "value": 0
+          }
+        }
+      },
+      "CL": {
+        "name": "Centre Left",
+        "location": "CR",
+        "contents": [],
+        "sub": "",
+        "isCompartment": false,
+        "value": 0,
+        "max": 10,
+        "durability": {
+          "stu": {
+            "endPhase": 0,
+            "bad": [],
+            "good": [],
+            "max": 0,
+            "name": "Stun",
+            "value": 0
+          },
+          "wou": {
+            "endPhase": 0,
+            "bad": [],
+            "good": [],
+            "max": 0,
+            "name": "Wound",
+            "value": 0
+          },
+          "mor": {
+            "endPhase": 0,
+            "bad": [],
+            "good": [],
+            "max": 0,
+            "name": "Mortal",
+            "value": 0
+          }
+        }
+      },
+      "CR": {
+        "name": "Centre Right",
+        "location": "CR",
+        "contents": [],
+        "sub": "",
+        "isCompartment": false,
+        "value": 0,
+        "max": 10,
+        "durability": {
+          "stu": {
+            "endPhase": 0,
+            "bad": [],
+            "good": [],
+            "max": 0,
+            "name": "Stun",
+            "value": 0
+          },
+          "wou": {
+            "endPhase": 0,
+            "bad": [],
+            "good": [],
+            "max": 0,
+            "name": "Wound",
+            "value": 0
+          },
+          "mor": {
+            "endPhase": 0,
+            "bad": [],
+            "good": [],
+            "max": 0,
+            "name": "Mortal",
+            "value": 0
+          }
+        }
+      },
+      "AL": {
+        "name": "Aft Left",
+        "location": "AL",
+        "contents": [],
+        "sub": "",
+        "isCompartment": false,
+        "value": 0,
+        "max": 10,
+        "durability": {
+          "stu": {
+            "endPhase": 0,
+            "bad": [],
+            "good": [],
+            "max": 0,
+            "name": "Stun",
+            "value": 0
+          },
+          "wou": {
+            "endPhase": 0,
+            "bad": [],
+            "good": [],
+            "max": 0,
+            "name": "Wound",
+            "value": 0
+          },
+          "mor": {
+            "endPhase": 0,
+            "bad": [],
+            "good": [],
+            "max": 0,
+            "name": "Mortal",
+            "value": 0
+          }
+        }
+      },
+      "AR": {
+        "name": "Aft Right",
+        "location": "AR",
+        "contents": [],
+        "sub": "",
+        "isCompartment": false,
+        "value": 0,
+        "max": 10,
+        "durability": {
+          "stu": {
+            "endPhase": 0,
+            "bad": [],
+            "good": [],
+            "max": 0,
+            "name": "Stun",
+            "value": 0
+          },
+          "wou": {
+            "endPhase": 0,
+            "bad": [],
+            "good": [],
+            "max": 0,
+            "name": "Wound",
+            "value": 0
+          },
+          "mor": {
+            "endPhase": 0,
+            "bad": [],
+            "good": [],
+            "max": 0,
+            "name": "Mortal",
+            "value": 0
+          }
+        }
+      },
+      "AAL": {
+        "name": "Aft Aft Left",
+        "location": "AAL",
+        "contents": [],
+        "sub": "",
+        "isCompartment": false,
+        "value": 0,
+        "max": 10,
+        "durability": {
+          "stu": {
+            "endPhase": 0,
+            "bad": [],
+            "good": [],
+            "max": 0,
+            "name": "Stun",
+            "value": 0
+          },
+          "wou": {
+            "endPhase": 0,
+            "bad": [],
+            "good": [],
+            "max": 0,
+            "name": "Wound",
+            "value": 0
+          },
+          "mor": {
+            "endPhase": 0,
+            "bad": [],
+            "good": [],
+            "max": 0,
+            "name": "Mortal",
+            "value": 0
+          }
+        }
+      },
+      "AAR": {
+        "name": "Aft Aft Right",
+        "location": "AAR",
+        "contents": [],
+        "sub": "",
+        "isCompartment": false,
+        "value": 0,
+        "max": 10,
+        "durability": {
+          "stu": {
+            "endPhase": 0,
+            "bad": [],
+            "good": [],
+            "max": 0,
+            "name": "Stun",
+            "value": 0
+          },
+          "wou": {
+            "endPhase": 0,
+            "bad": [],
+            "good": [],
+            "max": 0,
+            "name": "Wound",
+            "value": 0
+          },
+          "mor": {
+            "endPhase": 0,
+            "bad": [],
+            "good": [],
+            "max": 0,
+            "name": "Mortal",
+            "value": 0
+          }
+        }
+      },
+      "L": {
+        "name": "Left",
+        "location": "L",
+        "contents": [],
+        "sub": "",
+        "isCompartment": false,
+        "value": 0,
+        "max": 10,
+        "durability": {
+          "stu": {
+            "endPhase": 0,
+            "bad": [],
+            "good": [],
+            "max": 0,
+            "name": "Stun",
+            "value": 0
+          },
+          "wou": {
+            "endPhase": 0,
+            "bad": [],
+            "good": [],
+            "max": 0,
+            "name": "Wound",
+            "value": 0
+          },
+          "mor": {
+            "endPhase": 0,
+            "bad": [],
+            "good": [],
+            "max": 0,
+            "name": "Mortal",
+            "value": 0
+          }
+        }
+      },
+      "R": {
+        "name": "Right",
+        "location": "R",
+        "contents": [],
+        "sub": "",
+        "isCompartment": false,
+        "value": 0,
+        "max": 10,
+        "durability": {
+          "stu": {
+            "endPhase": 0,
+            "bad": [],
+            "good": [],
+            "max": 0,
+            "name": "Stun",
+            "value": 0
+          },
+          "wou": {
+            "endPhase": 0,
+            "bad": [],
+            "good": [],
+            "max": 0,
+            "name": "Wound",
+            "value": 0
+          },
+          "mor": {
+            "endPhase": 0,
+            "bad": [],
+            "good": [],
+            "max": 0,
+            "name": "Mortal",
+            "value": 0
+          }
+        }
+      }
+    },
+    "hullPoints,base": 24,
+    "damage": {
+      "parts": []
+    },
+    "critical": {
+      "parts": []
+    },
+    "abilityMods": {
+      "parts": []
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "systemId": "Alternityd100",
+    "systemVersion": "0.648",
+    "coreVersion": "14.365",
+    "createdTime": 1784940155223,
+    "modifiedTime": 1784940155227,
+    "lastModifiedBy": "NYa3Jyp42ftwPd1O",
+    "compendiumSource": "Actor.3WCaUa1xJ08qr6Vq.Item.mWZ0sR4QT3G6cjKX",
+    "duplicateSource": null,
+    "exportSource": {
+      "worldId": "echoes-of-volturnus",
+      "uuid": "Item.7m1TVOedgAgAoHTW",
+      "coreVersion": "14.365",
+      "systemId": "Alternityd100",
+      "systemVersion": "0.648"
+    }
+  },
+  "folder": "FdKWj6wRugv7qYJg"
+}

@@ -1,0 +1,60 @@
+BANDON "THE FIREMAN" DEVALK
+Level 5 human Free Agent
+STR 8
+DEX 12
+CON 11
+Durability: 11/11/6
+Moverent: sprint 20, run 12, walk 4
+Reaction score:
+
+Attacks
+Unarmed-brawl 9/4/2 d4s/d4+1s/d4+2s
+11mm pistol
+
+Defenses
+CF long coat: d4 (LI), d4 (HI), d6-2 (En)
+
+Skills
+Athlatics [8], Unarmed [8]-brawl (9), Modern [12]-pistol
+[14]; Vehicle Operation; Stamina, Demolitions (9]-set [10);
+Knowledge [9]-language: Standard /12], Verge system: Lu-
+cullus (12], Security [9]-devices (10], protocols (10] Aware-
+ness |11]; Investigate [11]-search /12]; Street Smart
+[11]-criminal /13], knowledge (13]; Deception [9]-bribe
+(10], gamble (10); Interaction [9]-interrogate (10], taunt [10].
+
+A short, aggressive fireplug of a man, Bandon DeValk is a
+street-level racketeer for the Syndicate, a minor boss who
+started as a simple thug. He's called the Fireman for two rea-
+sons: He spends his time putting out fires (so to speak) for
+the Syndicate, and he's very good at blowing things up. De-
+Valk runs the Midas Palace, a sprawling den of gambling,
+drinking, and less reputable entertainment located in the
+worst part of town. It's his job to separate customers from
+their money, but leave them enough to make sure they want
+to come back. The Palace covers almost a square block of
+the Spacers' District, and it's renowned as a place to go for
+information and contacts as well as a good time.
+The Fireman's first job is to take care of anything that the
+Syndicate needs. He'll shake down merchants who aren't
+paying their insurance, shadow troublemakers, tip off
+crooked cops, and even round up a group of thugs to go
+straighten out rivals and interlopers who don't know how to
+play the game in Port Royal. There's a price for doing bust-
+ness in Port Royal, and Bandon DeValk is the man who col-
+lects it
+
+(+1)
+
+INT 9
+WIL 11
+PER 9
+Action check: 13+/12/6/3
+#Actions: 2
+Ordinary/2
+
+(0)
+(+1)
+
+LI/O
+14/7/3 d4+2w/d6+2w/d4+1m HI/0

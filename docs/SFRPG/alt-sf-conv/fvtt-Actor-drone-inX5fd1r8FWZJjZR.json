@@ -1,0 +1,457 @@
+{
+  "name": "Drone",
+  "type": "drone",
+  "img": "systems/sfrpg/icons/default/delivery-drone.svg",
+  "system": {
+    "slug": "",
+    "modifiers": [],
+    "attributes": {
+      "hp": {
+        "max": 0,
+        "temp": null,
+        "value": 0,
+        "tempmax": null
+      },
+      "speed": {
+        "land": {
+          "base": 30
+        },
+        "flying": {
+          "base": 0,
+          "baseManeuverability": 0
+        },
+        "swimming": {
+          "base": 0
+        },
+        "burrowing": {
+          "base": 0
+        },
+        "climbing": {
+          "base": 0
+        },
+        "special": "",
+        "mainMovement": "land"
+      },
+      "fort": {
+        "misc": 0
+      },
+      "reflex": {
+        "misc": 0
+      },
+      "will": {
+        "misc": 0
+      },
+      "spellcasting": "",
+      "rp": {
+        "max": 0,
+        "value": 0
+      }
+    },
+    "currency": {
+      "credit": 0,
+      "upb": 0
+    },
+    "details": {
+      "biography": {
+        "age": "",
+        "dateOfBirth": "",
+        "deity": "",
+        "fullBodyImage": "systems/sfrpg/images/mystery-body.webp",
+        "genderPronouns": "",
+        "gmNotes": "",
+        "height": "",
+        "homeWorld": "",
+        "otherVisuals": "",
+        "public": "",
+        "value": "",
+        "weight": ""
+      },
+      "owner": null
+    },
+    "skills": {
+      "acr": {
+        "ability": "dex",
+        "hasArmorCheckPenalty": true,
+        "isTrainedOnly": false,
+        "enabled": true,
+        "ranks": 0,
+        "misc": 0,
+        "notes": "",
+        "subname": "",
+        "value": 0
+      },
+      "ath": {
+        "ability": "str",
+        "hasArmorCheckPenalty": true,
+        "isTrainedOnly": false,
+        "enabled": true,
+        "ranks": 0,
+        "misc": 0,
+        "notes": "",
+        "subname": "",
+        "value": 0
+      },
+      "blu": {
+        "ability": "cha",
+        "hasArmorCheckPenalty": false,
+        "isTrainedOnly": false,
+        "ranks": 0,
+        "enabled": false,
+        "misc": 0,
+        "notes": "",
+        "subname": "",
+        "value": 0
+      },
+      "com": {
+        "ability": "int",
+        "hasArmorCheckPenalty": false,
+        "isTrainedOnly": false,
+        "enabled": true,
+        "ranks": 0,
+        "misc": 0,
+        "notes": "",
+        "subname": "",
+        "value": 0
+      },
+      "cul": {
+        "ability": "int",
+        "hasArmorCheckPenalty": false,
+        "isTrainedOnly": true,
+        "ranks": 0,
+        "enabled": false,
+        "misc": 0,
+        "notes": "",
+        "subname": "",
+        "value": 0
+      },
+      "dip": {
+        "ability": "cha",
+        "hasArmorCheckPenalty": false,
+        "isTrainedOnly": false,
+        "ranks": 0,
+        "enabled": false,
+        "misc": 0,
+        "notes": "",
+        "subname": "",
+        "value": 0
+      },
+      "dis": {
+        "ability": "cha",
+        "hasArmorCheckPenalty": false,
+        "isTrainedOnly": false,
+        "ranks": 0,
+        "enabled": false,
+        "misc": 0,
+        "notes": "",
+        "subname": "",
+        "value": 0
+      },
+      "eng": {
+        "ability": "int",
+        "hasArmorCheckPenalty": false,
+        "isTrainedOnly": true,
+        "enabled": true,
+        "ranks": 0,
+        "misc": 0,
+        "notes": "",
+        "subname": "",
+        "value": 0
+      },
+      "int": {
+        "ability": "cha",
+        "hasArmorCheckPenalty": false,
+        "isTrainedOnly": false,
+        "ranks": 0,
+        "enabled": false,
+        "misc": 0,
+        "notes": "",
+        "subname": "",
+        "value": 0
+      },
+      "lsc": {
+        "ability": "int",
+        "hasArmorCheckPenalty": false,
+        "isTrainedOnly": true,
+        "ranks": 0,
+        "enabled": false,
+        "misc": 0,
+        "notes": "",
+        "subname": "",
+        "value": 0
+      },
+      "med": {
+        "ability": "int",
+        "hasArmorCheckPenalty": false,
+        "isTrainedOnly": true,
+        "ranks": 0,
+        "enabled": false,
+        "misc": 0,
+        "notes": "",
+        "subname": "",
+        "value": 0
+      },
+      "mys": {
+        "ability": "wis",
+        "hasArmorCheckPenalty": false,
+        "isTrainedOnly": true,
+        "ranks": 0,
+        "enabled": false,
+        "misc": 0,
+        "notes": "",
+        "subname": "",
+        "value": 0
+      },
+      "per": {
+        "ability": "wis",
+        "hasArmorCheckPenalty": false,
+        "isTrainedOnly": false,
+        "enabled": true,
+        "ranks": 0,
+        "misc": 0,
+        "notes": "",
+        "subname": "",
+        "value": 0
+      },
+      "phs": {
+        "ability": "int",
+        "hasArmorCheckPenalty": false,
+        "isTrainedOnly": true,
+        "ranks": 0,
+        "enabled": false,
+        "misc": 0,
+        "notes": "",
+        "subname": "",
+        "value": 0
+      },
+      "pil": {
+        "ability": "dex",
+        "hasArmorCheckPenalty": false,
+        "isTrainedOnly": false,
+        "ranks": 0,
+        "enabled": false,
+        "misc": 0,
+        "notes": "",
+        "subname": "",
+        "value": 0
+      },
+      "pro": {
+        "ability": "int",
+        "hasArmorCheckPenalty": false,
+        "isTrainedOnly": true,
+        "ranks": 0,
+        "enabled": false,
+        "misc": 0,
+        "notes": "",
+        "subname": "",
+        "value": 0
+      },
+      "sen": {
+        "ability": "wis",
+        "hasArmorCheckPenalty": false,
+        "isTrainedOnly": false,
+        "ranks": 0,
+        "enabled": false,
+        "misc": 0,
+        "notes": "",
+        "subname": "",
+        "value": 0
+      },
+      "sle": {
+        "ability": "dex",
+        "hasArmorCheckPenalty": true,
+        "isTrainedOnly": true,
+        "ranks": 0,
+        "enabled": false,
+        "misc": 0,
+        "notes": "",
+        "subname": "",
+        "value": 0
+      },
+      "ste": {
+        "ability": "dex",
+        "hasArmorCheckPenalty": true,
+        "isTrainedOnly": false,
+        "enabled": true,
+        "ranks": 0,
+        "misc": 0,
+        "notes": "",
+        "subname": "",
+        "value": 0
+      },
+      "sur": {
+        "ability": "wis",
+        "hasArmorCheckPenalty": false,
+        "isTrainedOnly": false,
+        "ranks": 0,
+        "enabled": false,
+        "misc": 0,
+        "notes": "",
+        "subname": "",
+        "value": 0
+      }
+    },
+    "conditions": {
+      "asleep": false,
+      "bleeding": false,
+      "blinded": false,
+      "broken": false,
+      "burning": false,
+      "confused": false,
+      "cowering": false,
+      "dazed": false,
+      "dazzled": false,
+      "dead": false,
+      "deafened": false,
+      "dying": false,
+      "encumbered": false,
+      "entangled": false,
+      "exhausted": false,
+      "fascinated": false,
+      "fatigued": false,
+      "flat-footed": false,
+      "frightened": false,
+      "grappled": false,
+      "helpless": false,
+      "invisible": false,
+      "nauseated": false,
+      "off-kilter": false,
+      "off-target": false,
+      "overburdened": false,
+      "panicked": false,
+      "paralyzed": false,
+      "pinned": false,
+      "prone": false,
+      "shaken": false,
+      "sickened": false,
+      "stable": false,
+      "staggered": false,
+      "stunned": false,
+      "unconscious": false
+    },
+    "traits": {
+      "spellResistance": {
+        "base": 0
+      },
+      "weaponProf": {
+        "custom": "",
+        "value": []
+      }
+    }
+  },
+  "prototypeToken": {
+    "name": "Drone",
+    "displayName": 0,
+    "actorLink": false,
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "texture": {
+      "src": "systems/sfrpg/icons/default/delivery-drone.svg",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "scaleX": 1,
+      "scaleY": 1,
+      "tint": "#ffffff",
+      "alphaThreshold": 0.75
+    },
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": -1,
+    "displayBars": 0,
+    "bar1": {
+      "attribute": "attributes.hp"
+    },
+    "bar2": {
+      "attribute": "attributes.sp"
+    },
+    "light": {
+      "negative": false,
+      "priority": 0,
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      }
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": {},
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    },
+    "turnMarker": {
+      "mode": 1,
+      "animation": null,
+      "src": null,
+      "disposition": false
+    },
+    "movementAction": "walk",
+    "flags": {},
+    "randomImg": false,
+    "appendNumber": false,
+    "prependAdjective": false
+  },
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.363",
+    "systemId": "sfrpg",
+    "systemVersion": "14.0.1",
+    "createdTime": 1781933094096,
+    "modifiedTime": 1781933095872,
+    "lastModifiedBy": "WvOk8EzgQVPbHTCl",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": {
+      "worldId": "sfalternity-test-01",
+      "uuid": "Actor.inX5fd1r8FWZJjZR",
+      "coreVersion": "14.363",
+      "systemId": "sfrpg",
+      "systemVersion": "14.0.1"
+    }
+  },
+  "ownership": {
+    "default": 0
+  }
+}

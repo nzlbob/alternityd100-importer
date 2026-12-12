@@ -1,0 +1,177 @@
+{
+  "name": "Corvette-Lucre Class",
+  "type": "starshipFrame",
+  "img": "modules/alt_core/images/Ships/hulls/Lucre-class-600.webp",
+  "system": {
+    "attributes": {
+      "blank": false,
+      "source": "",
+      "pubnsource": "",
+      "availability": "com",
+      "stu": {
+        "label": "Stun",
+        "min": 0,
+        "base": 0,
+        "value": 0,
+        "temp": 0,
+        "tempmax": 0,
+        "tooltip": []
+      },
+      "wou": {
+        "label": "Wounds",
+        "min": 0,
+        "base": 0,
+        "value": 0,
+        "temp": 0,
+        "tempmax": 0,
+        "tooltip": []
+      },
+      "mor": {
+        "label": "Mortal",
+        "min": 0,
+        "base": 0,
+        "value": 0,
+        "temp": 0,
+        "tempmax": 0,
+        "tooltip": []
+      },
+      "cri": {
+        "label": "Critical",
+        "min": 0,
+        "base": 0,
+        "value": 0,
+        "max": 0,
+        "temp": 0,
+        "tempmax": 100,
+        "tooltip": []
+      },
+      "scanRes": 0
+    },
+    "activeDefense": false,
+    "status": "normal",
+    "cost": 0,
+    "price": "",
+    "pricePerBHP": 0,
+    "costMultipliedBySize": false,
+    "pcu": 0,
+    "pcuBonus": 0,
+    "isPowered": true,
+    "pwrPerBHP": 0,
+    "overPowered": false,
+    "isPCUPerBHP": false,
+    "bhpCost": 0,
+    "location": "F",
+    "progressLevel": "pl0",
+    "targetLockBonus": {
+      "radar": {
+        "value": 0
+      },
+      "laser": {
+        "value": 0
+      },
+      "mass": {
+        "value": 0
+      },
+      "thermal": {
+        "value": 0
+      },
+      "psi": {
+        "value": 0
+      }
+    },
+    "description": {
+      "chat": "",
+      "gmnotes": "",
+      "short": "",
+      "value": "<p>The Lucre-class escorts form the mainstay of Alaundril's modest defensive force. </p><p class=\"MsoNormal\" style=\"margin-bottom: 0cm; line-height: normal;\">Occasionally, they can also be found in nearby star systems where the businessmen of Babel have interests to protect and the shipyards can't resist the potential sales. For many years, the Lucre-class ships were the only warships for sale to any system in the Verge.</p><p class=\"MsoNormal\">A few Lucre class ships have fallen into the hands of pirates; the Burn pirates (see \"System Log,' page 108) are reported to have at least two such ships.</p><p class=\"MsoNormal\">These escorts are produced exclusively at the Ion Production shipyards. Forty-six such hulls have been built to date, Seven more are currently on order.</p>",
+      "unidentified": "",
+      "gmNotes": ""
+    },
+    "type": "",
+    "modifiers": [],
+    "size": "light",
+    "maneuverability": 3,
+    "hitpoints": {
+      "base": 0,
+      "increment": 0
+    },
+    "numCompartments": 2,
+    "zones": 0,
+    "zoneLimit": 22,
+    "durability": 10,
+    "damageThreshold": {
+      "base": 0
+    },
+    "hullPoints": {
+      "base": 80,
+      "bonus": 0,
+      "total": 24,
+      "used": 0
+    },
+    "percent05": 1,
+    "percent10": 2,
+    "toughness": "light",
+    "target": 1,
+    "mvr": 4,
+    "weaponMounts": {
+      "forward": {
+        "lightSlots": 0,
+        "heavySlots": 0,
+        "capitalSlots": 0,
+        "spinalSlots": 0
+      },
+      "aft": {
+        "lightSlots": 0,
+        "heavySlots": 0,
+        "capitalSlots": 0,
+        "spinalSlots": 0
+      },
+      "port": {
+        "lightSlots": 0,
+        "heavySlots": 0,
+        "capitalSlots": 0,
+        "spinalSlots": 0
+      },
+      "starboard": {
+        "lightSlots": 0,
+        "heavySlots": 0,
+        "capitalSlots": 0,
+        "spinalSlots": 0
+      },
+      "turret": {
+        "lightSlots": 0,
+        "heavySlots": 0,
+        "capitalSlots": 0,
+        "spinalSlots": 0
+      }
+    },
+    "expansionBays": 0,
+    "crew": {
+      "minimum": 10,
+      "maximum": 10
+    }
+  },
+  "effects": [],
+  "folder": "EKJcxLc0AOqzMWix",
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.365",
+    "systemId": "Alternityd100",
+    "systemVersion": "0.648",
+    "createdTime": 1784940155225,
+    "modifiedTime": 1784940155225,
+    "lastModifiedBy": "NYa3Jyp42ftwPd1O",
+    "exportSource": {
+      "worldId": "echoes-of-volturnus",
+      "uuid": "Item.fOR2mDJUAO5SxeVw",
+      "coreVersion": "14.365",
+      "systemId": "Alternityd100",
+      "systemVersion": "0.648"
+    },
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "ownership": {
+    "default": 0
+  }
+}

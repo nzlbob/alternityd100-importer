@@ -1,0 +1,110 @@
+{
+  "name": "Stardrive",
+  "type": "starshipEngine",
+  "system": {
+    "attributes": {
+      "blank": false,
+      "source": "",
+      "pubnsource": "",
+      "availability": "com"
+    },
+    "activeDefense": false,
+    "status": "normal",
+    "cost": 0,
+    "price": null,
+    "pricePerBHP": 1000000,
+    "costMultipliedBySize": false,
+    "pcu": 3,
+    "pcuBonus": 0,
+    "isPowered": false,
+    "pwrPerBHP": 0,
+    "overPowered": false,
+    "isPCUPerBHP": true,
+    "bhpCost": 3,
+    "location": "A",
+    "progressLevel": "7",
+    "targetLockBonus": {
+      "radar": {
+        "value": 0
+      },
+      "laser": {
+        "value": 0
+      },
+      "mass": {
+        "value": 0
+      },
+      "thermal": {
+        "value": 0
+      },
+      "psi": {
+        "value": 0
+      }
+    },
+    "description": {
+      "chat": "",
+      "gmnotes": "",
+      "short": "",
+      "value": "<h1>Stardrive (PL 7)</h1>\n<p>The stardrive creates a short-lived, controlled singularity that drops the ship out of normal space and into drivespace, a parallel dimension tied to the real universe. All drivespace submergences last for 121 hours (about five days). A stardrive must be coupled to a mass reactor; no other power system can energize a stardrive.</p>\n<p>Like the hyperdrive or jump drive, a ship powered by a stardrive must plot its jump carefully; it can't maneuver once it enters drivespace, and nothing can interfere with its progress until it arrives at its destination.</p>\n<p>The base distance achieved by a stardrive in a single jump is based on the ship class:</p>\n<p>Class Base Starfall</p>\n<p>Small 5 LY</p>\n<p>Light 10 LY</p>\n<p>Medium 20 LY</p>\n<p>Heavy 30 LY</p>\n<p>S- heavy 50 LY</p>\n<p>The stardrive requires 5 percent of the ship's hull and 3 power points per hull point of the system; for example, a ship of 80 hull points requires a 4-hull point stardrive and 12 power points to make starfall.</p>\n<p>It's possible to increase the distances shown above by exceeding the power requirements found on Table 5-5. For every 10 power points beyond the minimum allocated to the stardrive, the ship can starfall one additional light-year. For example, a battleship of 1,000 hull points needs 150 power for its stardrive, but if 300 power points are allocated, it starfalls up to 45 light-years instead of 30 light-years.</p>\n<p>The stardrive requires several days to recharge after a drivespace journey. Typically, it takes d4+l days to recharge a stardrive for the next starfall.</p>",
+      "unidentified": "",
+      "gmNotes": ""
+    },
+    "type": "",
+    "modifiers": [],
+    "supportedSize": 3,
+    "speed": 0,
+    "pilotingModifier": 0,
+    "isFTL": true,
+    "ftlRange": "5",
+    "ftlDuration": "121",
+    "ftlCooldown": "1d4+1 days",
+    "isEnabled": true,
+    "accel": {
+      "five": "0",
+      "ten": "0",
+      "fifteen": "0",
+      "twenty": "0",
+      "thirty": "0",
+      "forty": "0",
+      "fifty": "0"
+    },
+    "source": "",
+    "pubnsource": "",
+    "availability": "",
+    "tech": "G",
+    "damage": {
+      "parts": []
+    },
+    "critical": {
+      "parts": []
+    },
+    "abilityMods": {
+      "parts": []
+    }
+  },
+  "img": "modules/alt_core/images/Ships/systems/Engine_FTL.png",
+  "effects": [],
+  "folder": null,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "core": {}
+  },
+  "_stats": {
+    "systemId": "Alternityd100",
+    "systemVersion": "0.648",
+    "coreVersion": "14.365",
+    "createdTime": 1784940163971,
+    "modifiedTime": 1784943636052,
+    "lastModifiedBy": "NYa3Jyp42ftwPd1O",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": {
+      "worldId": "echoes-of-volturnus",
+      "uuid": "Item.OLaJNGcwf7gVeXi0",
+      "coreVersion": "14.365",
+      "systemId": "Alternityd100",
+      "systemVersion": "0.648"
+    }
+  }
+}

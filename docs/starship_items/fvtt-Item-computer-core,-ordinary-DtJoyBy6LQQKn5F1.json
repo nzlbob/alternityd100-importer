@@ -1,0 +1,94 @@
+{
+  "name": "Computer Core, Ordinary",
+  "type": "starshipComputer",
+  "img": "modules/alt_core/images/Ships/systems/1405.png",
+  "system": {
+    "attributes": {
+      "blank": false,
+      "source": "",
+      "pubnsource": "",
+      "availability": "com"
+    },
+    "activeDefense": false,
+    "status": "normal",
+    "cost": 0,
+    "price": null,
+    "pricePerBHP": 500000,
+    "costMultipliedBySize": false,
+    "pcu": 1,
+    "pcuBonus": 0,
+    "isPowered": true,
+    "pwrPerBHP": 0,
+    "overPowered": false,
+    "isPCUPerBHP": true,
+    "bhpCost": 1,
+    "location": "AL",
+    "progressLevel": "pl0",
+    "targetLockBonus": {
+      "radar": {
+        "value": 0
+      },
+      "laser": {
+        "value": 0
+      },
+      "mass": {
+        "value": 0
+      },
+      "thermal": {
+        "value": 0
+      },
+      "psi": {
+        "value": 0
+      }
+    },
+    "description": {
+      "chat": "",
+      "gmnotes": "",
+      "short": "",
+      "value": "<h3>Computer Core (PL 6-9)</h3>\n<p><br>While the most advanced computer cores are available at the higher Progress Levels, you don’t have to install the best computer core available into a ship. It’s perfectly acceptable<br>to install no computer core at all in a PL 9 ship, especially if the ship is a bulk freighter or hauler that isn’t intended to come anywhere near a fight. However, most warships carry the best computers they can fit into the hull.</p>\n<p>The computer core itself does not add any bonuses to the ship’s combat rolls, but it enables dedicated control systems (the rest of the computers described here) to do so. In addition, a computer core is the equivalent of the following computer types described in Chapter 10 of the ALTERNITY Player’s Handbook:<br>Core Equivalent to...<br>Ordinary Mainframe (Ord)<br>Good Mainframe (Good)<br>Amazing Mainframe (Ama)</p>\n<p>Computer cores require 1 hull point per 200 hull points of the ship. For example, a battlecruiser (1000 basic hull points) requires a computer core of 5 hull points. The cost<br>in hull points reflects networking, work stations, wiring closets, shock mountings, climate control, and other paraphenalia.</p>",
+      "unidentified": "",
+      "gmNotes": ""
+    },
+    "type": "",
+    "modifiers": [],
+    "modifier": 0,
+    "nodes": 0,
+    "source": "",
+    "pubnsource": "",
+    "availability": "",
+    "damage": {
+      "parts": []
+    },
+    "critical": {
+      "parts": []
+    },
+    "abilityMods": {
+      "parts": []
+    }
+  },
+  "effects": [],
+  "folder": null,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "core": {}
+  },
+  "_stats": {
+    "systemId": "Alternityd100",
+    "systemVersion": "0.648",
+    "coreVersion": "14.365",
+    "createdTime": 1784940186169,
+    "modifiedTime": 1784943640589,
+    "lastModifiedBy": "NYa3Jyp42ftwPd1O",
+    "compendiumSource": "Actor.slg0VTc5XKCn606w.Item.NkjL8Xc9z7V8NKY6",
+    "duplicateSource": null,
+    "exportSource": {
+      "worldId": "echoes-of-volturnus",
+      "uuid": "Item.DtJoyBy6LQQKn5F1",
+      "coreVersion": "14.365",
+      "systemId": "Alternityd100",
+      "systemVersion": "0.648"
+    }
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "name": "Nanofluidic, medium",
+  "type": "starshipArmor",
+  "img": "modules/alt_core/images/Ships/systems/armor-nano.png",
+  "effects": [],
+  "folder": "Yr16ef0UtoWndxye",
+  "flags": {
+    "core": {}
+  },
+  "system": {
+    "attributes": {
+      "blank": false,
+      "source": "",
+      "pubnsource": "",
+      "availability": "com"
+    },
+    "activeDefense": false,
+    "status": "normal",
+    "cost": 5,
+    "price": 0,
+    "pricePerBHP": 1000000,
+    "costMultipliedBySize": false,
+    "pcu": null,
+    "pcuBonus": 0,
+    "isPowered": true,
+    "pwrPerBHP": 0,
+    "overPowered": false,
+    "isPCUPerBHP": false,
+    "bhpCost": 5,
+    "location": "F",
+    "progressLevel": "pl0",
+    "targetLockBonus": {
+      "radar": {
+        "value": 0
+      },
+      "laser": {
+        "value": 0
+      },
+      "mass": {
+        "value": 0
+      },
+      "thermal": {
+        "value": 0
+      },
+      "psi": {
+        "value": 0
+      }
+    },
+    "description": {
+      "chat": "",
+      "gmnotes": "",
+      "short": "",
+      "value": "<p>Consisting of a thick layer of gel-like fluid sandwiched in a neutronite structure, nanofluidic armor is \"smart\" armor&mdash; it concentrates at the point of impact to blunt physical blows, and circulates around heat sources to dissipate energy. It is the most effective armor available.</p>",
+      "unidentified": ""
+    },
+    "type": "",
+    "modifiers": [],
+    "armorBonus": 0,
+    "targetLockPenalty": 0,
+    "turnDistancePenalty": 0,
+    "source": "",
+    "pubnsource": "",
+    "availability": "",
+    "armor": {
+      "LI": "2d4",
+      "HI": "2d4",
+      "EN": "2d4"
+    },
+    "damage": {
+      "parts": []
+    },
+    "critical": {
+      "parts": []
+    },
+    "abilityMods": {
+      "parts": []
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "systemId": "Alternityd100",
+    "systemVersion": "0.648",
+    "coreVersion": "14.365",
+    "createdTime": 1784940158592,
+    "modifiedTime": 1784940158593,
+    "lastModifiedBy": "NYa3Jyp42ftwPd1O",
+    "compendiumSource": "Item.223khhqj7GdKEqPY",
+    "duplicateSource": null,
+    "exportSource": {
+      "worldId": "echoes-of-volturnus",
+      "uuid": "Item.r3MjBmyWc54xvGgJ",
+      "coreVersion": "14.365",
+      "systemId": "Alternityd100",
+      "systemVersion": "0.648"
+    }
+  }
+}

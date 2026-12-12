@@ -1,0 +1,77 @@
+DEVRIELE SHANASSIN
+CORSAIR LORD
+
+Level 10 fraal Diplomat (Tech Op)
+STR 7
+DEX 11
+CON 9
+Durability: 9/9/5
+Movement: sprint 18, run 12, walk 4
+Reaction score: Ordinary/2
+Psionic energy points: 14
+
+Attacks
+Unarmed
+Laser pistol
+
+Defenses
+CF softsuit: d6 (LI), d6 (HI), d6-1 (En)
+
+Skills
+Acrobatics (11]-defensive (12], Modern [11]-pistal (14],Ve-
+hicle (11]-space (13), Stamina [9]-endurance [10], Business
+[13]-illicit (15], Computer [13]-operation /14]; Knowledge
+[13]-language: Fraal [16], language: Standard [14], Verge
+system: Lucullus /15); Navigation [13]-system [16]; System
+[13]-communications [14], sensors /14], weapons (15],
+Awareness [11]-intuition /13], perception (12]; Resolve
+[12]-mental [14]; Interaction [11]-bargain (13], interrogate
+[12], Leadership [11]-command |12], inspire [12], Telepathy
+[11]-contact [12], suggest (13)
+
+The master of hundreds of corsairs, smugglers, and illegal
+technicians, Devriele Shanassin is a coldly ambitious fraal
+who wants nothing less than the complete domination of the
+Lucullan system. About five years ago he suddenly appeared
+in the Verge, commanding a light freighter fitted for raiding
+and piracy. Parlaying his initial success into additional ships
+and the best crewmen he could find, he spit in the faces of
+the Barons of Lucullus and thumbed his nose at their at-
+ternpts to eradicate him. Three years ago, Shanassin began
+the construction of Icewalk as a refuge for his squadron and
+a place where the enemies of the Barons could find repairs,
+supplies, and support.
+Shanassin is a middle-aged fraal who takes an unusual
+pride in his fighting abilities. When it's necessary to discipline
+or eliminate unreliable followers, he undertakes the task
+himself. Lean and graceful, he uses cunning and skill to
+make up for his slender build. Although Shanassin spends
+most of his time on lcewalk these days, he still engages in il-
+legal activities from time to time, taking his Blackguard out
+to stalk the spaceways.
+As an up-and-coming corsair lord, Shanassin seerns to
+have contacts everywhere and a hand in every criminal ac-
+tivity above the atmosphere of Penates. Like a black hale of
+violence and power, Shanassin pulls lesser corsairs and
+criminals into his orbit and makes them his own minions.
+
+(+1)
+
+INT 13
+WIL 14
+PER 12
+Action check: 16+/15/7/3
+#Actions: 2
+Last resorts: 0
+
+(+2)
+(+2)
+
+3/1/0
+14/7/3
+
+d4s/d4+1s/-
+d4+1w/d6+1w/d4m
+
+LI/D
+En/0

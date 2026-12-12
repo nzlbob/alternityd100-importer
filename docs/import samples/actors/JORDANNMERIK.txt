@@ -1,0 +1,65 @@
+JORDANN MERIK
+MIDAS STATION MANAGER
+
+Level 3 human Tech Op
+STR 9
+DEX 9
+CON 11
+Durability: 11/11/6
+Movement: sprint 18, run 12, walk 4
+Reaction score: Ordinary/2
+
+Attacks
+Unarmed-brawl
+9mm pistol
+
+Defensos
+CF short coat: d4 (LI), d4 (HD), d6-3 (En)
+
+Skills
+Armor [9]-powered [10] Athletics [9]; Unarmed [9]-brawl
+[10], Modern (9]-pistol (10] Vehicle [9]-land, [11], Stamina
+[11], Demolitions [12]; Knowledge [12]-language: Standard
+(15) Verge system: Lucullus (14], Physical [12]-chemistry
+(13], planetology /13); Technical [12]-juryrig |13], repair
+[13], technical knowledge: mining 13), Administration
+[8]-management (9] Awareness [8]; Interaction [11]-bar-
+gain (12], intimidate [12], taunt (12).
+
+Chief engineer and manager of Midas Station, Jordann Merik
+is a seasoned miner with experience in some of the most dan-
+gerous ore extraction procedures around. He's a good-natured
+fellow who makes an art out of swearing and grousing, hiding
+intelligent observations beneath comically cynical remarks.
+Underneath his good humor, Merik is actually quite ambitious
+and corrupt, a light-hearted scoundrel determined to use his
+position to line his own pockets to the greatest extent possible.
+It's the way to get ahead in Union politics, after all.
+Like every other miner on Polyphemus, Merik abandons
+his post during the planet's passage into the Arch. The fre-
+quent work stoppages are preventing him from getting a
+handle on the indigenous creatures of Polyphemus. He isn't
+sure if he should eradicate them to protect his mines, cap-
+ture them for study, or leave them alone. Whatever he de-
+cides, Midas Station will be in the middle of it, since his
+station has logged the most lifeform sightings on the planet
+
+(0)
+
+INT 12
+WIL 8
+PER 11
+Action check: 12/11/5/2
+#Actions: 2
+Last resorts: 0
+
+(+1]
+(0)
+
+10/5/2
+10/5/2
+
+d4s/d4+1s/d4+2s
+
+LI/0
+d4+1w/d6+1w/d4m HI/0

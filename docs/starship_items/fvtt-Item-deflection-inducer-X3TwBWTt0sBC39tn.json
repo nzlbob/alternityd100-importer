@@ -1,0 +1,177 @@
+{
+  "folder": null,
+  "name": "Deflection Inducer",
+  "type": "starshipDefence",
+  "img": "modules/alt_core/images/Ships/systems/10073.png",
+  "system": {
+    "attributes": {
+      "blank": false,
+      "source": "",
+      "pubnsource": "",
+      "availability": "com"
+    },
+    "activeDefense": false,
+    "status": "normal",
+    "cost": 0,
+    "price": 500000,
+    "pricePerBHP": 0,
+    "costMultipliedBySize": false,
+    "pcu": 2,
+    "pcuBonus": 0,
+    "isPowered": true,
+    "pwrPerBHP": 0,
+    "overPowered": false,
+    "isPCUPerBHP": true,
+    "bhpCost": 1,
+    "location": "F",
+    "progressLevel": "pl0",
+    "targetLockBonus": {
+      "radar": {
+        "value": 0
+      },
+      "laser": {
+        "value": 0
+      },
+      "mass": {
+        "value": 2
+      },
+      "thermal": {
+        "value": 0
+      },
+      "psi": {
+        "value": 0
+      }
+    },
+    "description": {
+      "chat": "",
+      "gmnotes": "",
+      "short": "",
+      "value": "<p>Deflection Inducer (PL 7) </p><p>The deflection inducer surrounds the ship in belts of gravitational energy intense enough to bend beam weapons away from the ship and stop projectiles cold. An operational deflection inducer adds a +2 step penalty to all enemy fire. Large ships require multiple inducers to cover the hull, so a ship of 40 hull points requires 2 inducers, a ship of 400 hull points requires 20 inducers, and so on. A ship may only have one type of screen (magnetic, particle, de flection inducer, or ablative shield) active at one time.</p>",
+      "unidentified": "",
+      "gmNotes": ""
+    },
+    "type": "",
+    "modifiers": [],
+    "skill": "defen",
+    "ordnance": [],
+    "class": "light",
+    "weaponType": "direct",
+    "speed": 0,
+    "attackBonus": 0,
+    "ordnanceType": "",
+    "special": {},
+    "mount": {
+      "mounted": false,
+      "arc": "",
+      "type": "unmounted"
+    },
+    "capacity": {
+      "value": null,
+      "max": null,
+      "sreload": false
+    },
+    "damage": {
+      "type": "LI",
+      "ord": {
+        "dice": "",
+        "type": ""
+      },
+      "goo": {
+        "dice": "",
+        "type": ""
+      },
+      "ama": {
+        "dice": "",
+        "type": ""
+      }
+    },
+    "weaponCategory": "uncategorized",
+    "actions": "3",
+    "clipSize": "10",
+    "clipCost": "10",
+    "hide": "0",
+    "mass": "1",
+    "Cost": "100",
+    "accur": "-1",
+    "mode": {
+      "fire": true,
+      "burst": true,
+      "auto": true,
+      "battery": false
+    },
+    "range": {
+      "short": "1",
+      "medium": "2",
+      "long": "3"
+    },
+    "firepower": "O",
+    "firepowerN": 1,
+    "properties": {},
+    "proficient": true,
+    "container": {
+      "contents": [],
+      "storage": [
+        {
+          "type": "slot",
+          "subtype": "fusion",
+          "amount": 0,
+          "acceptsType": [
+            "fusion"
+          ],
+          "affectsEncumbrance": true,
+          "weightProperty": "level"
+        }
+      ],
+      "isOpen": true
+    },
+    "damageControl": 0,
+    "resistance": {
+      "beam": {
+        "value": 2
+      },
+      "projectile": {
+        "value": 2
+      },
+      "missile": {
+        "value": 2
+      },
+      "bomb": {
+        "value": 2
+      },
+      "mine": {
+        "value": 2
+      },
+      "area": {
+        "value": 2
+      },
+      "torpedo": {
+        "value": 2
+      },
+      "special": {
+        "value": 2
+      }
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.365",
+    "systemId": "Alternityd100",
+    "systemVersion": "0.648",
+    "createdTime": 1784940182756,
+    "modifiedTime": 1784943636052,
+    "lastModifiedBy": "NYa3Jyp42ftwPd1O",
+    "exportSource": {
+      "worldId": "echoes-of-volturnus",
+      "uuid": "Item.X3TwBWTt0sBC39tn",
+      "coreVersion": "14.365",
+      "systemId": "Alternityd100",
+      "systemVersion": "0.648"
+    },
+    "compendiumSource": null,
+    "duplicateSource": null
+  }
+}

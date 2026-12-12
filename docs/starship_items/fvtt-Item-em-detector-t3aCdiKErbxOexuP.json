@@ -1,0 +1,118 @@
+{
+  "name": "EM Detector",
+  "type": "starshipSensor",
+  "system": {
+    "attributes": {
+      "blank": false,
+      "source": "",
+      "pubnsource": "",
+      "availability": "com"
+    },
+    "activeDefense": false,
+    "status": "normal",
+    "cost": 0,
+    "price": null,
+    "pricePerBHP": 0,
+    "costMultipliedBySize": false,
+    "pcu": 0,
+    "pcuBonus": 0,
+    "isPowered": true,
+    "pwrPerBHP": 0,
+    "overPowered": false,
+    "isPCUPerBHP": false,
+    "bhpCost": 0.5,
+    "location": "AC",
+    "progressLevel": "6",
+    "targetLockBonus": {
+      "radar": {
+        "value": 0
+      },
+      "laser": {
+        "value": 0
+      },
+      "mass": {
+        "value": 0
+      },
+      "thermal": {
+        "value": 0
+      },
+      "psi": {
+        "value": 0
+      },
+      "EM": {
+        "value": 0
+      }
+    },
+    "description": {
+      "chat": "",
+      "gmnotes": "",
+      "short": "",
+      "value": "<h1>EM Detector (PL 6)</h1>\n<p>The electronmagnetic detector is an antennae array designed to detect and localize EM emissions such as radio signals and radar beams. If the target is using active sensors, the EM detector gains a - 2 step bonus on the sensor check.</p>\n<p>It's possible to detect targets that aren't active by listening for drive emissions and miscellaneous radio noise, but it's harder— the EM detector suffers a +2 step penalty when used against nonradiating targets</p>",
+      "unidentified": "",
+      "gmNotes": ""
+    },
+    "type": "",
+    "modifiers": [],
+    "modifier": 0,
+    "range": {
+      "short": 10,
+      "medium": 20,
+      "long": 60
+    },
+    "sensorType": "radar",
+    "sensorMode": "passive",
+    "skill": "senso",
+    "targetingStep": 3,
+    "allowTargeting": false,
+    "arcMax": 2,
+    "scanTargets": [],
+    "mount": {
+      "arc": {
+        "front": false,
+        "stbd": true,
+        "aft": true,
+        "port": false
+      }
+    },
+    "source": "",
+    "pubnsource": "",
+    "availability": "",
+    "allowadd": "true",
+    "tech": "",
+    "damage": {
+      "parts": []
+    },
+    "critical": {
+      "parts": []
+    },
+    "abilityMods": {
+      "parts": []
+    }
+  },
+  "img": "modules/alt_core/images/Ships/systems/74.png",
+  "effects": [],
+  "flags": {
+    "core": {}
+  },
+  "_stats": {
+    "systemId": "Alternityd100",
+    "systemVersion": "0.648",
+    "coreVersion": "14.365",
+    "createdTime": 1784943634268,
+    "modifiedTime": 1784943636051,
+    "lastModifiedBy": "NYa3Jyp42ftwPd1O",
+    "compendiumSource": "Compendium.alt_core.starshipcomp.Item.3iIzZT2m9fncx1JY",
+    "duplicateSource": null,
+    "exportSource": {
+      "worldId": "echoes-of-volturnus",
+      "uuid": "Item.t3aCdiKErbxOexuP",
+      "coreVersion": "14.365",
+      "systemId": "Alternityd100",
+      "systemVersion": "0.648"
+    }
+  },
+  "folder": null,
+  "ownership": {
+    "default": 0
+  }
+}

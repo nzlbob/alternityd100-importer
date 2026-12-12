@@ -1,0 +1,90 @@
+{
+  "name": "Biogenic Power Converter",
+  "type": "starshipOtherSystem",
+  "system": {
+    "attributes": {
+      "blank": false,
+      "source": "",
+      "pubnsource": "",
+      "availability": "com"
+    },
+    "activeDefense": false,
+    "status": "normal",
+    "cost": 0,
+    "price": "€0",
+    "pricePerBHP": 0,
+    "costMultipliedBySize": false,
+    "pcu": 1,
+    "pcuBonus": 0,
+    "isPowered": true,
+    "pwrPerBHP": 0,
+    "overPowered": false,
+    "isPCUPerBHP": true,
+    "bhpCost": 0.5,
+    "location": "A",
+    "progressLevel": "pl0",
+    "targetLockBonus": {
+      "radar": {
+        "value": 0
+      },
+      "laser": {
+        "value": 0
+      },
+      "mass": {
+        "value": 0
+      },
+      "thermal": {
+        "value": 0
+      },
+      "psi": {
+        "value": 0
+      }
+    },
+    "description": {
+      "chat": "",
+      "gmnotes": "",
+      "short": "",
+      "value": "<p>Strange Biological Interface required to operate the Kroath Induction Engine</p>",
+      "unidentified": "",
+      "gmNotes": ""
+    },
+    "type": "",
+    "modifiers": [],
+    "source": "",
+    "pubnsource": "",
+    "availability": "",
+    "damage": {
+      "parts": []
+    },
+    "critical": {
+      "parts": []
+    },
+    "abilityMods": {
+      "parts": []
+    }
+  },
+  "img": "modules/alt_core/images/Ships/systems/power.png",
+  "effects": [],
+  "folder": null,
+  "flags": {},
+  "_stats": {
+    "systemId": "Alternityd100",
+    "systemVersion": "0.648",
+    "coreVersion": "14.365",
+    "createdTime": 1784943649181,
+    "modifiedTime": 1784943649181,
+    "lastModifiedBy": "NYa3Jyp42ftwPd1O",
+    "compendiumSource": null,
+    "duplicateSource": "Item.FtV6zAZwAcd1BCM7",
+    "exportSource": {
+      "worldId": "echoes-of-volturnus",
+      "uuid": "Item.FtV6zAZwAcd1BCM7",
+      "coreVersion": "14.365",
+      "systemId": "Alternityd100",
+      "systemVersion": "0.648"
+    }
+  },
+  "ownership": {
+    "default": 0
+  }
+}

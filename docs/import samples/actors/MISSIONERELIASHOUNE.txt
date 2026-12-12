@@ -1,0 +1,77 @@
+MISSIONER ELIAS HOUNE,
+DIAMOND POINT CONSTABLE
+
+Level 7 human Combat Spec
+STR 11
+DEX 9
+CON 10
+Durability: 10/10/5
+Move: sprint 20, run 12, walk 4
+Reaction score: Ordinary/2
+
+Attacks
+Unarmed-power 14/7/3 d6+1s/d6+3s/d4+1w
+15mm sabot pistol 12/6/3 2d4w/2d4+1w/d4+3m HI/0
+I Base situation die is -d4.
+
+Defenses
+Battle jacket: d8 (LI), d4+2 (HI), d4 (En)
+
+Skills
+Athletics [11]; Unarmed [11]-power /14); Modern [9]-pistol
+[12], Vehicle [9]-land [10], Stamina [10]-endurance /11]
+Knowledge [11]-deduce /12], first aid [12], language: Stan-
+dard (14); Law [11]-enforcement (13), Security [11]-proto-
+cols (12]; Awareness [10]-perception /12) Investigate
+[10]-interrogate [11], search [11], Culture [9)-etiquette: Grith
+sesheyan /10), Interaction [9]-intimidate /10), Leadership
+[9]-command |11],
+
+Blunt and unyielding as a block of granite, Elas Houne is the
+chief law officer of the Hatire Community's colony of Grith.
+He holds the ecclesiastical rank of missioner, roughly equiv-
+alent to a senior agent or field-grade officer among the gov-
+ernments of other nations. Missioner Houne strongly
+believes in leading through forceful example. As the com-
+mander of the Hatire Internal Security Ministry, he tirelessly
+pursues any lawbreakers within the Hatire territory on
+Grith-which extends to any spot that doesn't have a se-
+sheyan standing on it, in Houne's eyes.
+The missioner has no respect for the nuances of the Mah-
+dra ruling, and he often ignores sesheyan immunities in the
+pursuit of Hatire justice. Usually, Houne backs down grudg
+ingly when confronted by the legal opposition of tribal au-
+thority, but he marks any lawbreaker hiding behind the
+diplomatic shield of the Council of Tribes. Once he has
+marked a sesheyan as a troublemaker, he goes to extreme
+lengths to capture dodgers if they ever set foot outside their
+strictly defined havens. While Houne resents the diplomatic
+boundaries placed on his authority, he is scrupulously hon-
+est in all other matters.
+Missioner Houne is a balding man in his early forties,
+with a military style crewcut and a soldier's rigid bearing. He
+prides himself on his physical fitness and practices his mar-
+tial arts every day, believing that enlightenment comes
+through the rigors of the flesh. He is extremely loyal to
+Diocesan Kola Entele, and he leads a hand picked force of
+over 100 Hatire lawmen on her orders. These lawmen are
+the bane of the sesheyan gangsters, and have won a mea-
+sure of respect from their adversaries. The sesheyans call
+them the mend'lya, the relentless ones. They are unbribable
+and tough fighters, several are said to have been trained as
+mind knights.
+
+(+1]
+[0)
+
+INT 11
+WIL 10
+PER 9
+Action check: 14+/13/6/3
+#Actions: 2
+Last resorts: 1
+
+(+1)
+(0)
+
+L1/0

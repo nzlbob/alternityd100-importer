@@ -1,0 +1,80 @@
+STR 8
+DEX 12
+CON 7
+Durability: 7/7/4/4
+
+PE TEREI,
+AANGHEL OSUI'IKE'S LIEUTENANT
+
+Lavel 9 sesheyan Diplomat (Free Agent)
+INT 11
+WIL 11
+PER 11
+Action check: 14+/13/6/3
+Move: sprint 20, run 12, walk 4, fly 40
+Reaction score: Ordinary/2
+
+Attacks
+Unarmed
+Laser pistol
+
+Defenses
+CF softsuit: d6 (LI), d6 (HI), d6-1 (En)
+Dodge [14/7/3]
+Defensive martial arts |13/6/3]
+
+Skills
+Athletics [8]-climb [9], throw [9], Melee [8]; Acrobatics |12]-
+daredevil (13], defensive (13), dodge [14], flight [14), Mod-
+ern [12]-pistol [15]; Vehicle [12]-air [13], space [13];
+Stamina [7]-endurance (9); Business [11]-illicit /12];
+Knowledge [11]-language: Standard [14], language: Se-
+sheyan 14], Awareness [11]-intuition |12], perception [12];
+Investigate [11]-interrogate (13], Street [11]-criminal (13],
+street [14], Deception [11]-bribe [12], Interaction [11]-bar-
+gain [12).
+
+Pe Terei is the problem-solver of the Aanghel syndicate, a
+seasoned criminal who serves as Aanghel Osui'ike's lieu-
+tenant. He's worked his way up through the ranks, earning
+promotion through a combination of intelligence, perceptive-
+ness, and a certain degree of ruthlessness. Pe Tarei is prag-
+matic and reserved under all but the most stressful
+conditions, coldly calculating the odds around him and never
+taking any chances that he doesn't have to take
+Pe Terei is small even for a sesheyan, agile and quick. He
+prides himself on his wits, determination, and charisma, and
+is inclined to resolve problems through hardball negotiations
+and veiled threats instead of physical violence. Unlike many
+others in the Aanghel mob, Pe Teret understands that Grith is
+changing, and that the lawless days of the moon's criminal
+warlords are corning to an end. He respects Concord and
+Hatire laws as one more set of obstacles in the game he's
+chosen to play, and constantly seeks ways to use these laws
+against his enemies.
+Often involved in cleaning up situations that reflect poorly
+on Aanghel Osui'ike, Pe Terei hires freelancers and merce-
+naries, and then arranges for a quiet termination of the free-
+lancer's employment after the mission's done. Even the most
+ruthless sesheyan crime bosses respect Terei's willingness to
+go to any lengths to accomplish a task. When all else fails,
+he often gathers together his most loyal thugs and under-
+takes a mission himself.
+In his off time, Pe Terei often visits the Twilight Hunting
+Lodge in the jungle city of Hedknife. His subordinates claim
+that he hunts with nothing more than a spear and has
+brought down a gandercat single-handedly. The skin of the
+creature hangs in his office. (In fact, he used a laser rifle.)
+
+(+1)
+
+(+1)
+(+1)
+
+#Actions: 3
+Last resorts: 2
+
+L1/0
+15/7/3 d4+1w/d6+1w/d4m En/0
+
+7/3/1 d4s/d4+1s/d4+2s

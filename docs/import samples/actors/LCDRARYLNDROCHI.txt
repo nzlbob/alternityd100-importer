@@ -1,0 +1,73 @@
+LCDR ARYL N'DROCHI,
+CAPTAIN OF THE STINGRAY
+
+Level 5 mechalus Diplomat (Tech Op)
+STR 8
+DEX 8
+CON 9
+Durability: 9/9/5/5
+Move: sprint 16, run 10, walk 4
+Reaction score: Ordinary/2
+
+Attacks
+Unarmed
+Laser pistol
+
+Defenses
+CF softsuit: d6 (LI), d6 (HI), d6-1 (En)
+
+Skills
+Athletics [8], Modern [8]-pistol (9]; Vehicle [8]-space (10],
+Stamina [9]-endurance [10], Computer |13], Knowledge
+[13]-computer (15], interstellar affairs [14], language:
+Mechalus (16], language: Standard (16), Navigation (13)-
+drivespace (14], system (14], System [13]-communications
+(14], sensors /14]; Tactics |13)-space (16) Administration
+[11]-bureaucracy (12], Awareness [11]-intuition [13], In-
+teraction [11]-charm (12]; Leadership |11]-command [12].
+
+Aryl N'drochi is a clever and determined captain who tem-
+pers the system commander's idealism with practical expe-
+rience in the trenches. He is one of the first mechalus officers
+to join the Concord Star Force without first serving in the
+Rigunmor Consortium's mercenary fleets. He had to over-
+come a fair amount of racial prejudice and stereotyping in
+order to win command of his own vessel. Like many other
+mechalus now living in the Cancord, Aryl grew up in much
+more cosmopolitan circumstances than the mechalus who
+remained within the Star Consortium. With more cultures to
+observe, he's learned to understand the many styles of
+human emotion and duplicity.
+At two meters tall, Aryl is towering and slender for a
+mechalus. He grew up in the light gravity of an asteroid
+settlernent, and he's worked in space all his life. Regardless
+of the circumstances, he never gets mad-he simply takes
+new developments into account and continues with the mis-
+sion, although he's acquired a dry humor and soft-spoken
+sarcasm from his association with humans.
+Part of the secret of Aryl's success is that he interfaces di-
+rectly with his ship when engaging hostile vessels, and thus
+gets status reports faster than any human could. However,
+the rest of his secret is simple tenacity and a wily cunning
+that few mechalus raised on Aleer display. He's justly proud
+of his crew's accomplishments, though he is quick to dismiss
+any praise of his performance, deflecting all compliments to
+the benefit of the ship as a whole.
+
+INT 13
+WIL 11
+PER 11
+Action check: 12+/11/5/2
+#Actions: 2
+Last resorts: 1
+
+(+2
+(+1)
+
+4/2/1
+9/4/2
+
+d4s/d4+1s/d4+2s
+
+LI/O
+d4+1w/d6+1w/d4m En/0

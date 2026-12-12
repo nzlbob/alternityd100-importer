@@ -1,0 +1,67 @@
+NOLAN AYMES
+CONCORD AMBASSADOR
+Level 5 human Diplomat (Free Agent)
+STH 7
+DEX 10
+CON 9
+Durability: 9/9/5
+Movement: sprint 16, run 10, walk 4
+Reaction score: Ordinary/2
+
+Attacks
+Unarmed
+Stutter pistol
+
+Defenses
+CF short coat: d4-1 (LI), d4-2 (HI), d6-3 (En)
+
+Skills
+Athletics [7], Modern [10]-pistol (11], Stealth [10]-shadow
+(11); Vehicle Operation [10]; Stamina [9]; Knowledge
+[11]-first aid |12], language: Standard /14), stellar nation:
+Concord /14), Law [11]-court [12], Security [11]-devices
+[12], Administration [10]-bureaucracy /12], Awareness
+[10]-intuition (11]; Culture [13]-etiquette: Lucullan (15] eti-
+quette: t'sa /14); Deception [13]-bluff |15), bribe [16], Inter-
+action [13]-bargain (15], charm [16].
+
+A charming and confident man of about 65, Nolan Aymes is
+a career professional in the Concord's Diplomatic Service. He
+is currently the Concord Ambassador to the Lucullan League,
+a thankless job that is probably one of the least desired post-
+ings in the Concord Diplomatic Service. Aymes actually vul-
+unteered for the post three years ago, recognizing that he
+was an emissary to an organization that didn't matter. How-
+ever, it's his long-term goal to shift power from the Barons
+to their creation, the League, and then to help the League de-
+fine itsalf as a responsible system government. It's an uphill
+struggle, to say the least
+Aymes first plans to support anyone willing to take on
+low-level corruption and nepotism. Removing Baron-ap-
+pointed officials and replacing them with Lucullans loyal to
+the League will be difficult, but it's the best place to start. In
+pursuit of this goal, Aymes makes a point of passing infor-
+mation about vulnerable appointees and scandals to cru-
+saders willing to take on the system. When possible, he
+shields his agents through Concord diplomatic immunity or
+deal making with the local powers. So far, the Barons
+haven't recognized the threat that Aymes poses. When they
+do, he's as good as dead.
+
+(0
+
+INT 11
+WIL 10
+PER 13
+Action check: 12+/11/5/2
+#Actions: 2
+Last resorts: 0
+
+[(+1]
+(0)
+
+3/1/0 d4s/d4+1s/-
+11/5/2 d6+2s/d8+2s/d8+4s
+
+LI/O
+LI/O

@@ -1,0 +1,222 @@
+{
+  "name": "CF Skinweave Mk 1",
+  "type": "equipment",
+  "system": {
+    "description": {
+      "value": "<p>CF Skinweave imported from core.</p>\n<ul>\n<li>Quality: 1</li>\n<li>Size: 1</li>\n<li>Needs skill: False</li>\n<li>Nano compatible: False</li>\n</ul>\n<h3>Imported Notes</h3>\n<ul>\n<li>CF Skinweave (O) Cyberware: +2 Stun</li>\n</ul>",
+      "chat": "",
+      "short": "",
+      "unidentified": "",
+      "gmNotes": ""
+    },
+    "attributes": {
+      "ac": {
+        "value": ""
+      },
+      "customBuilt": false,
+      "dex": {
+        "mod": ""
+      },
+      "hardness": {
+        "value": ""
+      },
+      "hp": {
+        "max": "",
+        "value": null
+      },
+      "size": "medium",
+      "sturdy": true
+    },
+    "quantity": 1,
+    "bulk": "L",
+    "price": 1000,
+    "level": 7,
+    "slug": "",
+    "modifiers": [],
+    "source": "core",
+    "equippable": true,
+    "equipped": false,
+    "identified": true,
+    "isEquipment": true,
+    "proficient": true,
+    "ability": "",
+    "actionTarget": "",
+    "actionType": "",
+    "attackBonus": null,
+    "critical": {
+      "parts": []
+    },
+    "damage": {
+      "parts": [],
+      "primaryGroup": null
+    },
+    "descriptors": {},
+    "formula": "",
+    "skillCheck": {
+      "dc": "",
+      "type": "",
+      "variable": false
+    },
+    "properties": {},
+    "save": null,
+    "weaponCategory": "uncategorized",
+    "weaponType": "basicM",
+    "activation": {
+      "cost": null,
+      "type": "none",
+      "condition": ""
+    },
+    "area": {
+      "effect": "",
+      "shapable": false,
+      "shape": "",
+      "units": "ft",
+      "value": ""
+    },
+    "duration": {
+      "units": "instantaneous",
+      "value": ""
+    },
+    "isActive": false,
+    "range": {
+      "units": "none",
+      "value": ""
+    },
+    "target": {
+      "value": ""
+    },
+    "uses": {
+      "max": "",
+      "per": "",
+      "value": null
+    },
+    "container": {
+      "contents": [],
+      "includeContentsInWealthCalculation": true,
+      "isOpen": true,
+      "storage": []
+    },
+    "ammunitionType": "",
+    "capacity": {
+      "max": null,
+      "value": null
+    },
+    "usage": {
+      "per": "",
+      "value": null
+    },
+    "magic": false,
+    "quantityPerPack": 1,
+    "specialMaterials": {
+      "abysium": false,
+      "adamantine": false,
+      "coldiron": false,
+      "diatha": false,
+      "djezet": false,
+      "horacalcum": false,
+      "inubrix": false,
+      "khefak": false,
+      "noqual": false,
+      "nyblantine": false,
+      "purplecores": false,
+      "siccatite": false,
+      "silver": false,
+      "voidglass": false
+    },
+    "armor": {
+      "type": "light",
+      "eac": null,
+      "kac": null,
+      "dex": null,
+      "acp": null,
+      "speedAdjust": null
+    },
+    "equippedBulkMultiplier": 1,
+    "speed": {
+      "land": {
+        "base": 30
+      },
+      "flying": {
+        "base": 0,
+        "baseManeuverability": 0
+      },
+      "swimming": {
+        "base": 0
+      },
+      "burrowing": {
+        "base": 0
+      },
+      "climbing": {
+        "base": 0
+      },
+      "special": "",
+      "mainMovement": "land"
+    },
+    "reach": ""
+  },
+  "flags": {
+    "alternityd100-importer": {
+      "importedAt": "2026-06-17T04:40:08.234Z",
+      "importKind": "item-xml",
+      "sourceLabel": "core",
+      "importType": "augmentation",
+      "sourceSystem": "sfrpg",
+      "sourceItemType": "augmentation",
+      "sourceMass": 0,
+      "sourceProgressLevel": "7",
+      "sourceWeaponType": "",
+      "sourceRange": null
+    },
+    "sf-alternity": {
+      "overlay": {
+        "enabled": true,
+        "version": 1
+      },
+      "skillPointCost": {
+        "enabled": false,
+        "category": "equipment",
+        "base": 0,
+        "multiplier": 1,
+        "isFlaw": false
+      },
+      "species": {
+        "maxSkillPointsAdjustment": 0
+      },
+      "spells": {
+        "type": {
+          "fx": false,
+          "psionic": false
+        }
+      },
+      "archetypes": {
+        "fxPowerFactor": 1,
+        "psionicPowerFactor": 1,
+        "fxTalentSkillPointCost": 0,
+        "psionicTalentSkillPointCost": 0
+      }
+    }
+  },
+  "folder": "4aMiwrPyCoTjTFid",
+  "img": "systems/sfrpg/icons/default/kevlar-vest.svg",
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14.363",
+    "systemId": "sfrpg",
+    "systemVersion": "14.0.1",
+    "createdTime": 1781671208518,
+    "modifiedTime": 1781671519019,
+    "lastModifiedBy": "WvOk8EzgQVPbHTCl",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": {
+      "worldId": "sfalternity-test-01",
+      "uuid": "Item.g1eLanNwD0SdJ8hD",
+      "coreVersion": "14.363",
+      "systemId": "sfrpg",
+      "systemVersion": "14.0.1"
+    }
+  },
+  "ownership": {
+    "default": 0
+  }
+}

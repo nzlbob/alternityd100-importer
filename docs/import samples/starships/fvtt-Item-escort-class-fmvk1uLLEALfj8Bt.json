@@ -1,0 +1,177 @@
+{
+  "name": "Escort Class",
+  "type": "starshipFrame",
+  "img": "modules/alt_core/images/Ships/hulls/police_comet-600.webp",
+  "system": {
+    "attributes": {
+      "blank": false,
+      "source": "",
+      "pubnsource": "",
+      "availability": "com",
+      "stu": {
+        "label": "Stun",
+        "min": 0,
+        "base": 0,
+        "value": 0,
+        "temp": 0,
+        "tempmax": 0,
+        "tooltip": []
+      },
+      "wou": {
+        "label": "Wounds",
+        "min": 0,
+        "base": 0,
+        "value": 0,
+        "temp": 0,
+        "tempmax": 0,
+        "tooltip": []
+      },
+      "mor": {
+        "label": "Mortal",
+        "min": 0,
+        "base": 0,
+        "value": 0,
+        "temp": 0,
+        "tempmax": 0,
+        "tooltip": []
+      },
+      "cri": {
+        "label": "Critical",
+        "min": 0,
+        "base": 0,
+        "value": 0,
+        "max": 0,
+        "temp": 0,
+        "tempmax": 100,
+        "tooltip": []
+      },
+      "scanRes": 0
+    },
+    "activeDefense": false,
+    "status": "normal",
+    "cost": 0,
+    "price": "€1,000,000",
+    "pricePerBHP": 0,
+    "costMultipliedBySize": false,
+    "pcu": 0,
+    "pcuBonus": 0,
+    "isPowered": true,
+    "pwrPerBHP": 0,
+    "overPowered": false,
+    "isPCUPerBHP": false,
+    "bhpCost": 0,
+    "location": "F",
+    "progressLevel": "pl0",
+    "targetLockBonus": {
+      "radar": {
+        "value": 0
+      },
+      "laser": {
+        "value": 0
+      },
+      "mass": {
+        "value": 0
+      },
+      "thermal": {
+        "value": 0
+      },
+      "psi": {
+        "value": 0
+      }
+    },
+    "description": {
+      "chat": "",
+      "gmnotes": "",
+      "short": "",
+      "value": "<p>Escort and corvette class vessels stand out as the princes of the small-ship universe. They're generally the largest vessels that a wealthy independent citizen or small corporation can afford, and they may be the largest vessels with any kind of armament that the governments of the day will allow. These princes also serve important roles as a part of a fleet or task force; they can act as picket ships, and despite the modest size in comparison to cruisers and destroyers, they can carry firepower that larger ships can't ignore.</p>",
+      "unidentified": "",
+      "gmNotes": ""
+    },
+    "type": "",
+    "modifiers": [],
+    "size": "small",
+    "maneuverability": 4,
+    "hitpoints": {
+      "base": 0,
+      "increment": 0
+    },
+    "numCompartments": 2,
+    "zones": 0,
+    "zoneLimit": 14,
+    "durability": 10,
+    "damageThreshold": {
+      "base": 0
+    },
+    "hullPoints": {
+      "base": 40,
+      "bonus": 0,
+      "total": 24,
+      "used": 0
+    },
+    "percent05": 1,
+    "percent10": 2,
+    "toughness": "small",
+    "target": 2,
+    "mvr": 4,
+    "weaponMounts": {
+      "forward": {
+        "lightSlots": 0,
+        "heavySlots": 0,
+        "capitalSlots": 0,
+        "spinalSlots": 0
+      },
+      "aft": {
+        "lightSlots": 0,
+        "heavySlots": 0,
+        "capitalSlots": 0,
+        "spinalSlots": 0
+      },
+      "port": {
+        "lightSlots": 0,
+        "heavySlots": 0,
+        "capitalSlots": 0,
+        "spinalSlots": 0
+      },
+      "starboard": {
+        "lightSlots": 0,
+        "heavySlots": 0,
+        "capitalSlots": 0,
+        "spinalSlots": 0
+      },
+      "turret": {
+        "lightSlots": 0,
+        "heavySlots": 0,
+        "capitalSlots": 0,
+        "spinalSlots": 0
+      }
+    },
+    "expansionBays": 0,
+    "crew": {
+      "minimum": null,
+      "maximum": 10
+    }
+  },
+  "effects": [],
+  "folder": "0w4TMxzCxMeKiUgM",
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.365",
+    "systemId": "Alternityd100",
+    "systemVersion": "0.648",
+    "createdTime": 1784940155225,
+    "modifiedTime": 1784940155229,
+    "lastModifiedBy": "NYa3Jyp42ftwPd1O",
+    "exportSource": {
+      "worldId": "echoes-of-volturnus",
+      "uuid": "Item.fmvk1uLLEALfj8Bt",
+      "coreVersion": "14.365",
+      "systemId": "Alternityd100",
+      "systemVersion": "0.648"
+    },
+    "compendiumSource": null,
+    "duplicateSource": null
+  }
+}

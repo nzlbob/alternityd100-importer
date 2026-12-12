@@ -1,0 +1,618 @@
+{
+  "id": "alt-sfa-actor-conversion",
+  "version": 1,
+  "description": "Alternityd100 to SFRPG actor and embedded-item conversion matrix for implementation.",
+  "source": {
+    "systemId": "Alternityd100",
+    "actorTypes": [
+      "character",
+      "npc",
+      "starship"
+    ],
+    "embeddedItemTypes": [
+      "race",
+      "class",
+      "profession"
+    ]
+  },
+  "target": {
+    "systemId": "sfrpg",
+    "actorTypes": [
+      "character",
+      "npc2",
+      "starship"
+    ],
+    "embeddedItemTypes": [
+      "race",
+      "class"
+    ]
+  },
+  "typeMatrix": [
+    {
+      "sourceKind": "actor",
+      "sourceType": "character",
+      "targetKind": "actor",
+      "targetType": "character",
+      "status": "in-scope"
+    },
+    {
+      "sourceKind": "actor",
+      "sourceType": "character",
+      "targetKind": "actor",
+      "targetType": "npc2",
+      "status": "in-scope"
+    },
+    {
+      "sourceKind": "actor",
+      "sourceType": "npc",
+      "targetKind": "actor",
+      "targetType": "npc2",
+      "status": "in-scope"
+    },
+    {
+      "sourceKind": "actor",
+      "sourceType": "starship",
+      "targetKind": "actor",
+      "targetType": "starship",
+      "status": "in-scope"
+    },
+    {
+      "sourceKind": "embeddedItem",
+      "sourceType": "race",
+      "targetKind": "embeddedItem",
+      "targetType": "race",
+      "status": "in-scope"
+    },
+    {
+      "sourceKind": "embeddedItem",
+      "sourceType": "class",
+      "targetKind": "embeddedItem",
+      "targetType": "class",
+      "status": "in-scope"
+    },
+    {
+      "sourceKind": "embeddedItem",
+      "sourceType": "profession",
+      "targetKind": "embeddedItem",
+      "targetType": "class",
+      "status": "in-scope"
+    }
+  ],
+  "sharedMappings": [
+    {
+      "source": "_stats.systemId",
+      "target": null,
+      "rule": "gate only when value is Alternityd100"
+    },
+    {
+      "source": "name",
+      "target": "name",
+      "rule": "copy"
+    },
+    {
+      "source": "img",
+      "target": "img",
+      "rule": "copy"
+    },
+    {
+      "source": "type",
+      "target": "type",
+      "rule": "route-selected target type"
+    },
+    {
+      "source": "system.details.biography.value",
+      "target": "system.details.biography.value",
+      "rule": "copy"
+    },
+    {
+      "source": "system.details.alignment",
+      "target": "system.details.alignment",
+      "rule": "copy if present"
+    },
+    {
+      "source": "system.details.gender",
+      "target": "system.details.biography.genderPronouns",
+      "rule": "copy as plain text"
+    },
+    {
+      "source": "items[]",
+      "target": "items[]",
+      "rule": "convert embedded items through item mappings"
+    }
+  ],
+  "abilityScoreMap": {
+    "keyRenames": {
+      "str": "str",
+      "dex": "dex",
+      "con": "con",
+      "int": "int",
+      "wil": "wis",
+      "per": "cha"
+    },
+    "baseScores": {
+      "4": 4,
+      "5": 5,
+      "6": 6,
+      "7": 7,
+      "8": 8,
+      "9": 9,
+      "10": 10,
+      "11": 11,
+      "12": 12,
+      "13": 13,
+      "14": 14,
+      "15": 15,
+      "16": 16,
+      "17": 17,
+      "18": 18,
+      "19": 19,
+      "20": 20,
+      "21": 21,
+      "22": 22,
+      "23": 23,
+      "24": 24,
+      "25": 25
+    },
+    "mappings": [
+      {
+        "source": "system.abilities.<alt>.base",
+        "target": "system.abilities.<sfrpg>.base",
+        "rule": "convert by table"
+      },
+      {
+        "source": "system.abilities.<alt>.misc",
+        "target": "system.modifiers[]",
+        "rule": "preserve where representable"
+      }
+    ]
+  },
+  "actorRoutes": [
+    {
+      "sourceType": "character",
+      "targetType": "character",
+      "mappings": [
+        {
+          "source": "type=character",
+          "target": "type=character",
+          "rule": "direct target route"
+        },
+        {
+          "source": "system.skills.*",
+          "target": "system.skills.*",
+          "rule": "use named skill crosswalk"
+        },
+        {
+          "source": "items[*].system.broadSkills.meleewe=true",
+          "target": "embeddedClass.system.proficiencies.weapon.bmelee=true",
+          "rule": "set class basic melee proficiency when the Alternity broad melee skill is present"
+        }
+      ]
+    },
+    {
+      "sourceType": "character",
+      "targetType": "npc2",
+      "mappings": [
+        {
+          "source": "type=character",
+          "target": "type=npc2",
+          "rule": "direct target route"
+        },
+        {
+          "source": "system.abilities.*.base",
+          "target": "system.abilities.*.base",
+          "rule": "apply ability key rename and base score conversion"
+        },
+        {
+          "source": "system.attributes.eac/base + system.attributes.kac/base",
+          "target": "system.attributes.eac.base + system.attributes.kac.base",
+          "rule": "derive from imported armor and dex/con modifiers when possible"
+        },
+        {
+          "source": "system.attributes.fort.base + system.attributes.reflex.base + system.attributes.will.base",
+          "target": "system.attributes.fort.base + system.attributes.reflex.base + system.attributes.will.base",
+          "rule": "derive from mapped abilities plus feat/skill modifiers"
+        },
+        {
+          "source": "system.attributes.stu.value / system.attributes.wou.value / system.attributes.mor.value",
+          "target": "flags.sf-alternity.health.*",
+          "rule": "preserve raw Alternity health tracks"
+        },
+        {
+          "source": "system.details.cl.value",
+          "target": "flags.alternityd100-importer.source.level",
+          "rule": "preserve source level reference"
+        },
+        {
+          "source": "system.details.biography.value + npc detail text fields",
+          "target": "system.details.biography.value + npc detail text fields",
+          "rule": "preserve text and parse obvious keys"
+        }
+      ]
+    },
+    {
+      "sourceType": "npc",
+      "targetType": "npc2",
+      "mappings": [
+        {
+          "source": "type=npc",
+          "target": "type=npc2",
+          "rule": "direct target route"
+        },
+        {
+          "source": "system.details.profession.npcQuality",
+          "target": "flags.sf-alternity.npc.quality",
+          "rule": "preserve quality marker"
+        },
+        {
+          "source": "system.abilities.*.base",
+          "target": "system.abilities.*.base",
+          "rule": "apply ability key rename and base score conversion"
+        },
+        {
+          "source": "system.attributes.stu.value / system.attributes.wou.value / system.attributes.mor.value",
+          "target": "flags.sf-alternity.health.*",
+          "rule": "preserve raw Alternity tracks"
+        },
+        {
+          "source": "system.skills.*",
+          "target": "system.skills.*",
+          "rule": "use named skill crosswalk"
+        }
+      ]
+    }
+  ],
+  "embeddedItemRoutes": [
+    {
+      "sourceType": "race",
+      "targetType": "race",
+      "mappings": [
+        {
+          "source": "item.type=race",
+          "target": "item.type=race",
+          "rule": "direct map"
+        },
+        {
+          "source": "item.name",
+          "target": "item.name",
+          "rule": "copy"
+        },
+        {
+          "source": "item.system.description.value",
+          "target": "item.system.description.value",
+          "rule": "copy"
+        },
+        {
+          "source": "item.system.type",
+          "target": "item.system.type",
+          "rule": "normalize capitalization"
+        },
+        {
+          "source": "item.system.size",
+          "target": "item.system.size",
+          "rule": "normalize to sfrpg size enum"
+        },
+        {
+          "source": "item.system.modifiers[]",
+          "target": "item.system.modifiers[]",
+          "rule": "copy and normalize effect keys"
+        },
+        {
+          "source": "item.system.abilities.*",
+          "target": "flags.sf-alternity.species.abilityRanges.*",
+          "rule": "preserve min/max ranges in overlay flags"
+        },
+        {
+          "source": "parsed ability adjustments from modifiers",
+          "target": "item.system.abilityMods.parts[]",
+          "rule": "materialize explicit species ability mods"
+        },
+        {
+          "source": "item.system.broadskillpoints",
+          "target": "flags.sf-alternity.species.maxSkillPointsAdjustment",
+          "rule": "preserve numeric adjustment"
+        }
+      ]
+    },
+    {
+      "sourceType": "class",
+      "targetType": "class",
+      "mappings": [
+        {
+          "source": "item.type=class",
+          "target": "item.type=class",
+          "rule": "direct copy"
+        },
+        {
+          "source": "item.name",
+          "target": "item.name",
+          "rule": "copy"
+        },
+        {
+          "source": "item.system.levels",
+          "target": "item.system.levels",
+          "rule": "copy when present"
+        },
+        {
+          "source": "item.system.kas",
+          "target": "item.system.kas",
+          "rule": "map key ability ids"
+        },
+        {
+          "source": "item.system.bab/fort/ref/will",
+          "target": "item.system.bab/fort/ref/will",
+          "rule": "preserve progression labels where compatible"
+        },
+        {
+          "source": "item.system.skillRanks.value",
+          "target": "item.system.skillRanks.value",
+          "rule": "copy numeric value"
+        },
+        {
+          "source": "item.system.proficiencies.*",
+          "target": "item.system.proficiencies.*",
+          "rule": "direct map for known keys; unknown keys go to flags"
+        },
+        {
+          "source": "item.system.spellsKnown + item.system.spellsPerDay",
+          "target": "item.system.spellsKnown + item.system.spellsPerDay",
+          "rule": "preserve arrays where caster class data exists"
+        }
+      ]
+    },
+    {
+      "sourceType": "profession",
+      "targetType": "class",
+      "mappings": [
+        {
+          "source": "item.type=profession",
+          "target": "item.type=class",
+          "rule": "convert profession shell to SFRPG class shape"
+        },
+        {
+          "source": "item.name",
+          "target": "item.name",
+          "rule": "copy"
+        },
+        {
+          "source": "item.system.levels",
+          "target": "item.system.levels",
+          "rule": "copy when present"
+        },
+        {
+          "source": "item.system.kas",
+          "target": "item.system.kas",
+          "rule": "map key ability ids"
+        },
+        {
+          "source": "item.system.bab/fort/ref/will",
+          "target": "item.system.bab/fort/ref/will",
+          "rule": "preserve progression labels where compatible"
+        },
+        {
+          "source": "item.system.skillRanks.value",
+          "target": "item.system.skillRanks.value",
+          "rule": "copy numeric value"
+        },
+        {
+          "source": "item.system.proficiencies.*",
+          "target": "item.system.proficiencies.*",
+          "rule": "direct map for known keys; unknown keys go to flags"
+        },
+        {
+          "source": "item.system.spellsKnown + item.system.spellsPerDay",
+          "target": "item.system.spellsKnown + item.system.spellsPerDay",
+          "rule": "preserve arrays where caster class data exists"
+        }
+      ]
+    }
+  ],
+  "skillCrosswalk": [
+    {
+      "source": "Athletics / Climb / Jump",
+      "target": "ath",
+      "rule": "aggregate into Athletics",
+      "aggregation": "highest-rank"
+    },
+    {
+      "source": "Acrobatics",
+      "target": "acr",
+      "rule": "direct map"
+    },
+    {
+      "source": "Stealth",
+      "target": "ste",
+      "rule": "direct map"
+    },
+    {
+      "source": "Awareness / Perception-like",
+      "target": "per",
+      "rule": "best label match",
+      "aggregation": "highest-rank"
+    },
+    {
+      "source": "Interaction / Deception",
+      "target": ["dip", "blu", "int"],
+      "rule": "choose by label; unresolved stays in notes"
+    },
+    {
+      "source": "Armor Operation branches",
+      "target": "proficiencies + feat items",
+      "rule": "convert to armor proficiency feat grants first"
+    },
+    {
+      "source": "Weapon broad/narrow skills",
+      "target": "proficiencies + attack items",
+      "rule": "convert to weapon proficiency feats and item proficiency flags"
+    },
+    {
+      "source": "FX / Psionics skills",
+      "target": "spells + overlay flags",
+      "rule": "convert to spell items with sf-alternity spell type flags"
+    }
+  ],
+  "skillConversionPolicy": {
+    "guidanceFile": "docs/SFRPG/skill-convert.md",
+    "defaultAggregation": "highest-rank",
+    "whenMultipleAlternitySkillsMapToOneSfrpgSkill": "use-highest-rank",
+    "broadSkillDerivedClassProficiencies": [
+      {
+        "source": "items[*].system.broadSkills.armorop=true",
+        "target": "embeddedClass.system.proficiencies.armor.lgt=true",
+        "rule": "Armor Operation broad skill grants light armor proficiency"
+      },
+      {
+        "source": "items[*].system.broadSkills.meleewe=true",
+        "target": "embeddedClass.system.proficiencies.weapon.bmelee=true",
+        "rule": "Melee Weapons broad skill grants basic melee proficiency"
+      },
+      {
+        "source": "items[*].system.broadSkills.heavywe=true",
+        "target": "embeddedClass.system.proficiencies.weapon.hweap=true",
+        "rule": "Heavy Weapons broad skill grants heavy weapons proficiency"
+      }
+    ],
+    "referenceMappings": [
+      {
+        "alternity": [
+          "Athletics",
+          "Climb",
+          "Jump",
+          "Movement",
+          "Race",
+          "Swim"
+        ],
+        "sfrpg": "ath",
+        "aggregation": "highest-rank"
+      },
+      {
+        "alternity": [
+          "Computer Science",
+          "Hacking",
+          "Hardware",
+          "Programming",
+          "Computer operation",
+          "Communications",
+          "Sensors"
+        ],
+        "sfrpg": "com",
+        "aggregation": "highest-rank"
+      },
+      {
+        "alternity": [
+          "Demolitions",
+          "Disarm",
+          "Scratch-built",
+          "Set explosives",
+          "Security",
+          "Protection protocols",
+          "Security devices",
+          "Technical Science",
+          "Invention",
+          "Juryrig",
+          "Repair",
+          "Technical knowledge",
+          "Lockpick"
+        ],
+        "sfrpg": "eng",
+        "aggregation": "highest-rank"
+      },
+      {
+        "alternity": [
+          "Medical Science",
+          "Forensics",
+          "Medical knowledge",
+          "Psychology",
+          "Surgery",
+          "Treatment",
+          "Xenomedicine",
+          "First aid"
+        ],
+        "sfrpg": "med",
+        "aggregation": "highest-rank"
+      },
+      {
+        "alternity": [
+          "Vehicle Operation",
+          "Air vehicle",
+          "Land vehicle",
+          "Space vehicle",
+          "Water vehicle",
+          "Astrngation, drivespace",
+          "Astrogation, system",
+          "Navigation, surface"
+        ],
+        "sfrpg": "pil",
+        "aggregation": "highest-rank"
+      },
+      {
+        "alternity": [
+          "Culture",
+          "Language (specific)"
+        ],
+        "sfrpg": "cul",
+        "aggregation": "highest-rank"
+      },
+      {
+        "alternity": [
+          "Diplomacy",
+          "Etiquette",
+          "First Encounter",
+          "Interaction",
+          "Bargain",
+          "Charm",
+          "Interview",
+          "Leadership",
+          "Command",
+          "Inspire",
+          "Bribe",
+          "Seduce"
+        ],
+        "sfrpg": "dip",
+        "aggregation": "highest-rank"
+      },
+      {
+        "alternity": [
+          "Stealth",
+          "Hide",
+          "Shadow",
+          "Sneak"
+        ],
+        "sfrpg": "ste",
+        "aggregation": "highest-rank"
+      }
+    ]
+  },
+  "flagPreservation": [
+    {
+      "source": "system.attributes.stu/wou/mor",
+      "target": "flags.sf-alternity.health.*"
+    },
+    {
+      "source": "system.attributes.speed.*",
+      "target": "flags.sf-alternity.speed.*"
+    },
+    {
+      "source": "Alternity broad-skill booleans and ids",
+      "target": "flags.sf-alternity.skills.alternityBroad.*"
+    },
+    {
+      "source": "Alternity species ability min/max ranges",
+      "target": "flags.sf-alternity.species.abilityRanges.*"
+    },
+    {
+      "source": "Alternity profession code + original ids",
+      "target": "flags.alternityd100-importer.source.*"
+    },
+    {
+      "source": "Unmapped skill/proficiency/class keys",
+      "target": "flags.alternityd100-importer.unmapped.*"
+    }
+  ],
+  "reviewPoints": [
+    "Confirm actor level source of truth for Alternity exports.",
+    "Confirm first-pass HP/SP/RP handling for actor import.",
+    "Confirm species target naming in UI/docs: keep user wording species while writing SFRPG item type race.",
+    "Confirm profession-to-class direct conversion behavior.",
+    "Confirm whether to import embedded non-requested item types in the same pass."
+  ]
+}

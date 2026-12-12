@@ -1,0 +1,112 @@
+{
+  "name": "Multiband Radar Aft",
+  "type": "starshipSensor",
+  "img": "modules/alt_core/images/Ships/systems/74.png",
+  "system": {
+    "attributes": {
+      "blank": false,
+      "source": "",
+      "pubnsource": "",
+      "availability": "com"
+    },
+    "activeDefense": false,
+    "status": "normal",
+    "cost": 0,
+    "price": null,
+    "pricePerBHP": 0,
+    "costMultipliedBySize": false,
+    "pcu": 1,
+    "pcuBonus": 0,
+    "isPowered": false,
+    "pwrPerBHP": 0,
+    "overPowered": false,
+    "isPCUPerBHP": false,
+    "bhpCost": 0.5,
+    "location": "AC",
+    "progressLevel": "7",
+    "targetLockBonus": {
+      "radar": {
+        "value": -1
+      },
+      "laser": {
+        "value": 0
+      },
+      "mass": {
+        "value": 0
+      },
+      "thermal": {
+        "value": 0
+      },
+      "psi": {
+        "value": 0
+      }
+    },
+    "description": {
+      "chat": "",
+      "gmnotes": "",
+      "short": "",
+      "value": "<h1>Multiband Radar (PL 7)</h1>\n<p>This is a more powerful and sophisticated version of the air/space radar.</p>",
+      "unidentified": "",
+      "gmNotes": ""
+    },
+    "type": "",
+    "modifiers": [],
+    "modifier": 0,
+    "range": {
+      "short": 10,
+      "medium": 20,
+      "long": 40
+    },
+    "sensorType": "radar",
+    "sensorMode": "active",
+    "skill": "senso",
+    "targetingStep": 0,
+    "allowTargeting": false,
+    "arcMax": 1,
+    "scanTargets": [],
+    "mount": {
+      "arc": {
+        "front": false,
+        "stbd": false,
+        "aft": true,
+        "port": false
+      }
+    },
+    "source": "",
+    "pubnsource": "",
+    "availability": "",
+    "tech": "",
+    "damage": {
+      "parts": []
+    },
+    "critical": {
+      "parts": []
+    },
+    "abilityMods": {
+      "parts": []
+    }
+  },
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "systemId": "Alternityd100",
+    "systemVersion": "0.648",
+    "coreVersion": "14.365",
+    "createdTime": 1784943638412,
+    "modifiedTime": 1784943638412,
+    "lastModifiedBy": "NYa3Jyp42ftwPd1O",
+    "compendiumSource": "Compendium.alt_core.starshipcomp.Item.xu8EldbdNtf0oFO1",
+    "duplicateSource": null,
+    "exportSource": {
+      "worldId": "echoes-of-volturnus",
+      "uuid": "Item.IKoOsbplF9A3wloW",
+      "coreVersion": "14.365",
+      "systemId": "Alternityd100",
+      "systemVersion": "0.648"
+    }
+  },
+  "folder": null,
+  "ownership": {
+    "default": 0
+  }
+}

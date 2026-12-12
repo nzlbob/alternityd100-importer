@@ -1,0 +1,71 @@
+PYOTR (PETE) SOLOKOV
+BOUNTY HUNTER
+Level 12 human Tech Op
+STR 11 (12)
+DEX 11
+CON 10
+Durability: 10/10/5
+Movement: sprint 22, run 14, walk 4
+Reaction score: Ordinary/2
+
+Attacks
+Unarmed-braw/ 14/7/3 d4+3w/d6+3w/d4+1m LI/0
+Sabot pistol
+1 When using battleklaw, base skill score is 15.
+
+Defenses
+CF softsuit: d6 (LI), d6 (HI), d6-1 (En)
+
+Skills
+Athletics [11 (12)]-climb [13 (14)], throw (13 (14)]; Un-
+armed [11 (12)]-brawl [14 (15)]; Modern [11]-pistol [16],
+Vehicle [11]-space [13); Stamina [10]-endurance /11],
+Computer [11]-hacking (14], hardware [12], programming
+/12], Knowledge [11]-computer (14], first aid [12]; lan-
+guage: Nariac [15], language: Standard (12], Navigation
+[11]-system (12], Security [11]-devices [13], System
+[11]-sensors (12], weapons [12] Awareness [9)-perception
+(11); Investigate [9]-interrogate [10], search [10], track [10];
+Deception (8]-bluff /9), Interaction [8]-bargain [9).
+
+Cyber gear
+Battleklaw (Good); cyber limb: right arm (Good), enhance
+programs: action checks (Ordinary), hacking (Good), Modern
+Ranged Weapons (Good), Unarmed Attack (Amazing);
+nanocomputer (Amazing); reflex wiring (Amazing).
+
+A Nariac expatriate, Pyotr Solokov is a professional bounty
+hunter who uses technology to trap his prey. He's a lean,
+rangy man who's much stronger than he looks. He's also a
+quiet observer who prefers to let his actions speak for him.
+There's more to Solokov than meets the eye, however. He
+possesses many cybernetic enhancements (the Ability
+Scores and skill scores in parenthesis represent Solokov's
+adjustments for his cyberlimb].
+Solokov once served in the Nariac Intelligence Direc-
+torate, but after a failed operation in which he and his team
+were disavowed, he decided to strike out for new territory.
+Since coming to the Verge, Solokov has worked for
+StarMech and VoidCorp, and with various groups of free-
+lancers. He's pragmatic and ruthless, a cold fatalist who
+shows no mercy to anyone who gets in his way. Solokov is
+especially good at cracking computers and security systems
+to find his target's hidden vulnerabilities.
+Solokov is currently working out of the Golden Quarter in
+Port Royal, seeking a new contract. It's a good place for him
+to stay out of sight of his numerous enemies while keeping
+an eye open for new jobs.
+
++1
+
+INT 11
+WIL 9
+PER 8
+Action check: 13+/12/6/3
+#Actions: 2
+Last resorts: 0
+
+(+1)
+(0)
+
+16/8/4 2d4w/2d4+1w/d4+3m HI/0

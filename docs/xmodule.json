@@ -1,0 +1,71 @@
+{
+  "id": "alternityd100-importer",
+  "title": "Alternity d100 Importer",
+  "description": "Imports Alternity character and starship sheets from WAlter XML, WAlter HTML, or OCR text into Alternityd100 actors and items.",
+  "version": "0.1.1",
+  "authors": [
+    {
+      "name": "GitHub Copilot"
+    }
+  ],
+  "relationships": {
+    "systems": [
+      {
+        "id": "Alternityd100",
+        "type": "system"
+      },
+      {
+        "id": "sfrpg",
+        "type": "system"
+      }
+    ]
+  },
+  "esmodules": [
+    "./scripts/main.build20260401b.js"
+  ],
+  "styles": [
+    "./styles/importer.css"
+  ],
+  "packs": [
+    {
+      "name": "importer-items",
+      "label": "Importer Items",
+
+      "type": "Item"
+    },
+    {
+      "name": "importer-actors",
+      "label": "Importer Actors",
+
+      "type": "Actor"
+    },
+    {
+      "name": "importer-scenes",
+      "label": "Importer Scenes",
+
+      "type": "Scene"
+    },
+    {
+      "name": "importer-journals",
+      "label": "Importer Journals",
+
+      "type": "JournalEntry"
+    },
+    {
+      "name": "importer-effects",
+      "label": "Importer Effects",
+
+      "type": "ActiveEffect"
+    },
+    {
+      "name": "importer-macros",
+      "label": "Importer Macros",
+
+      "type": "Macro"
+    }
+  ],
+  "compatibility": {
+    "minimum": "13",
+    "verified": "13"
+  }
+}

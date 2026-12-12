@@ -1,0 +1,86 @@
+{
+  "folder": "Yr16ef0UtoWndxye",
+  "name": "Neutronite, medium",
+  "type": "starshipArmor",
+  "img": "modules/alt_core/images/Ships/systems/armor-neutron.png",
+  "system": {
+    "attributes": {
+      "blank": false,
+      "source": "",
+      "pubnsource": "",
+      "availability": "com"
+    },
+    "activeDefense": false,
+    "status": "normal",
+    "cost": 0,
+    "price": null,
+    "pricePerBHP": 500000,
+    "costMultipliedBySize": false,
+    "pcu": 0,
+    "pcuBonus": 0,
+    "isPowered": true,
+    "pwrPerBHP": 0,
+    "overPowered": false,
+    "isPCUPerBHP": false,
+    "bhpCost": 5,
+    "location": "F",
+    "progressLevel": "pl0",
+    "targetLockBonus": {
+      "radar": {
+        "value": 0
+      },
+      "laser": {
+        "value": 0
+      },
+      "mass": {
+        "value": 0
+      },
+      "thermal": {
+        "value": 0
+      },
+      "psi": {
+        "value": 0
+      }
+    },
+    "description": {
+      "chat": "",
+      "gmnotes": "",
+      "short": "",
+      "value": "<p>Advanced materials technologies lead to the creation of artificially dense materials that can withstand enormous forces. Neutronite is a tough steel alloy into which a “weave” of free neutrons has been pressed. It is incredibly massive, weighing about five times more than a similar volume of lead.</p>",
+      "unidentified": "",
+      "gmNotes": ""
+    },
+    "type": "",
+    "modifiers": [],
+    "armorBonus": 0,
+    "targetLockPenalty": 0,
+    "turnDistancePenalty": 0,
+    "armor": {
+      "LI": "1d6+1",
+      "HI": "1d6+1",
+      "EN": "1d6+1"
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.365",
+    "systemId": "Alternityd100",
+    "systemVersion": "0.648",
+    "createdTime": 1784940158591,
+    "modifiedTime": 1784940158592,
+    "lastModifiedBy": "NYa3Jyp42ftwPd1O",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": {
+      "worldId": "echoes-of-volturnus",
+      "uuid": "Item.H0T9olNRDbCGGXR5",
+      "coreVersion": "14.365",
+      "systemId": "Alternityd100",
+      "systemVersion": "0.648"
+    }
+  }
+}

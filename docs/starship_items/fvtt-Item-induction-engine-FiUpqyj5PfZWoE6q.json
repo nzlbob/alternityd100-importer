@@ -1,0 +1,96 @@
+{
+  "folder": null,
+  "name": "Induction Engine",
+  "type": "starshipEngine",
+  "img": "modules/alt_core/images/Ships/systems/Engine2.png",
+  "system": {
+    "attributes": {
+      "blank": false,
+      "source": "",
+      "pubnsource": "",
+      "availability": "com"
+    },
+    "activeDefense": false,
+    "status": "normal",
+    "cost": 0,
+    "price": null,
+    "pricePerBHP": 0,
+    "costMultipliedBySize": false,
+    "pcu": 1,
+    "pcuBonus": 0,
+    "isPowered": true,
+    "pwrPerBHP": 0,
+    "overPowered": false,
+    "isPCUPerBHP": true,
+    "bhpCost": 2,
+    "location": "F",
+    "progressLevel": "7",
+    "targetLockBonus": {
+      "radar": {
+        "value": 0
+      },
+      "laser": {
+        "value": 0
+      },
+      "mass": {
+        "value": -2
+      },
+      "thermal": {
+        "value": 0
+      },
+      "psi": {
+        "value": 0
+      }
+    },
+    "description": {
+      "chat": "",
+      "gmnotes": "",
+      "short": "",
+      "value": "<p>Hands-down the best engine available at this or any previous Progress Level, the induction engine uses artificial gravity to provide incredible thrust and maneuverability. The induction engine requires no fuel and produces no exhaust; it’s ideal for atmospheric, orbital, or deep-space work</p>",
+      "unidentified": "",
+      "gmNotes": ""
+    },
+    "type": "",
+    "modifiers": [],
+    "supportedSize": 2,
+    "speed": 0,
+    "pilotingModifier": 0,
+    "isFTL": false,
+    "ftlRange": "",
+    "ftlDuration": "",
+    "ftlCooldown": "",
+    "isEnabled": true,
+    "accel": {
+      "five": 1,
+      "ten": 2,
+      "fifteen": 3,
+      "twenty": 4,
+      "thirty": 5,
+      "forty": 6,
+      "fifty": 8
+    },
+    "tech": "G"
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.365",
+    "systemId": "Alternityd100",
+    "systemVersion": "0.648",
+    "createdTime": 1784940163970,
+    "modifiedTime": 1784943636052,
+    "lastModifiedBy": "NYa3Jyp42ftwPd1O",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": {
+      "worldId": "echoes-of-volturnus",
+      "uuid": "Item.FiUpqyj5PfZWoE6q",
+      "coreVersion": "14.365",
+      "systemId": "Alternityd100",
+      "systemVersion": "0.648"
+    }
+  }
+}
